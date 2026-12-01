@@ -536,8 +536,9 @@ export default function ProductDetails() {
             >
                  <ShoppingCart className="mr-2 h-5 w-5" aria-hidden /> {fetchingDetails ? 'Loading…' : 'Add to Cart'}
             </button>
+            {getProductWhatsAppUrl(product, selectedVariant?.attributes?.attribute_pa_peptides || selectedVariant?.display_name) ? (
             <a
-              href={getProductWhatsAppUrl(product, selectedVariant?.attributes?.attribute_pa_peptides || selectedVariant?.display_name)}
+              href={getProductWhatsAppUrl(product, selectedVariant?.attributes?.attribute_pa_peptides || selectedVariant?.display_name) || undefined}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#25D366] hover:bg-[#1ebe5d] text-white py-4 px-5 rounded-xl font-bold flex items-center justify-center transition-all shadow-lg hover:shadow-xl active:scale-95 gap-2 shrink-0"
@@ -547,6 +548,7 @@ export default function ProductDetails() {
               <WhatsAppIcon className="h-5 w-5" />
               <span className="hidden sm:inline text-sm">WhatsApp</span>
             </a>
+            ) : null}
           </div>
         </div>
 

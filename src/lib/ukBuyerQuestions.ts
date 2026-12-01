@@ -88,7 +88,7 @@ const PRODUCT_BUYER_OVERRIDES: Record<string, ProductBuyerOverride> = {
     intro:
       'Researchers looking for semaglutide peptide UK listings often ask how to buy semaglutide in the United Kingdom, where to order research-grade material with batch documentation, and how much semaglutide costs for laboratory use before they add a vial to cart. This page is the main catalogue line for non-clinical GLP-1 pathway work — with COA references, variant sizes, and UK dispatch for qualified buyers.',
     answerCapsule:
-      'How to buy semaglutide in the United Kingdom: browse this listing, confirm the vial size and research-only terms, then checkout or WhatsApp for lab procurement. Where can I buy semaglutide in London or Manchester? Order here for UK-wide dispatch (including Scotland and Wales) — not pharmacy GLP-1 medicines. How much for semaglutide in the UK? The price shown on this page is for this research listing; compare documentation and size before ordering.',
+      'How to buy semaglutide in the United Kingdom: browse this listing, confirm the vial size and research-only terms, then checkout for lab procurement. Where can I buy semaglutide in London or Manchester? Order here for UK-wide dispatch (including Scotland and Wales) — not pharmacy GLP-1 medicines. How much for semaglutide in the UK? The price shown on this page is for this research listing; compare documentation and size before ordering.',
     seoTitleSuffix: 'How to Buy & UK Pricing',
     seoDescription:
       'How to buy semaglutide in the United Kingdom, where UK labs order research-grade GLP-1 peptide, and pricing for this listing — COAs, variants, and UK dispatch.',
@@ -116,7 +116,7 @@ const PRODUCT_BUYER_OVERRIDES: Record<string, ProductBuyerOverride> = {
     intro:
       'Researchers searching tirzepatide in the United Kingdom often ask how to buy tirzepatide for laboratory work, where to order research-grade dual-incretin material with batch documentation, and how much tirzepatide costs on this main catalogue listing. The separate 100mg single-vial page is a size line — not a substitute for this listing.',
     answerCapsule:
-      'How to buy tirzepatide in the United Kingdom: use this main research listing, confirm vial specification and research-only terms, then checkout or WhatsApp for lab procurement. Where can I buy tirzepatide in Birmingham or Leeds? Order here for UK-wide dispatch including Wales and Scotland. How much for tirzepatide in the UK? The price on this page applies to this listing; the 100mg one-vial row is priced separately.',
+      'How to buy tirzepatide in the United Kingdom: use this main research listing, confirm vial specification and research-only terms, then checkout for lab procurement. Where can I buy tirzepatide in Birmingham or Leeds? Order here for UK-wide dispatch including Wales and Scotland. How much for tirzepatide in the UK? The price on this page applies to this listing; the 100mg one-vial row is priced separately.',
     seoTitleSuffix: 'How to Buy & UK Pricing',
     seoDescription:
       'How to buy tirzepatide in the United Kingdom, where UK labs order research-grade tirzepatide, and pricing for this main listing — COAs, variants, and UK dispatch.',
@@ -308,7 +308,7 @@ function buildProductBuyerAnswerCapsule(
     : `How much for ${labelLower} in the United Kingdom? Use the price on this page for this listing and compare variant size and documentation before ordering.`;
 
   return [
-    `How to buy ${labelLower} in the United Kingdom: open this product page, confirm research-only terms and vial specification, then add to cart or WhatsApp for lab procurement.`,
+    `How to buy ${labelLower} in the United Kingdom: open this product page, confirm research-only terms and vial specification, then add to cart for lab procurement.`,
     `Where can I buy ${labelLower} in ${geo.cityA} or ${geo.cityB}? Order through this catalogue for UK-wide dispatch, including ${geo.nation}.`,
     priceSentence,
   ].join(' ');

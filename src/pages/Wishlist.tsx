@@ -218,8 +218,9 @@ export default function Wishlist() {
                              <ProductCardPriceBlock product={product} />
                             
                             <div className="flex gap-2">
+                               {getProductWhatsAppUrl(product) ? (
                                <a
-                                 href={getProductWhatsAppUrl(product)}
+                                 href={getProductWhatsAppUrl(product) || undefined}
                                  target="_blank"
                                  rel="noopener noreferrer"
                                  className="flex items-center justify-center bg-[#25D366] text-white w-12 h-12 rounded-2xl hover:bg-[#1ebe5d] hover:shadow-lg transition-all duration-300 shadow-emerald-100"
@@ -228,6 +229,7 @@ export default function Wishlist() {
                                >
                                  <WhatsAppIcon className="h-5 w-5" />
                                </a>
+                               ) : null}
                                <button 
                                  type="button"
                                  onClick={() => addItem({

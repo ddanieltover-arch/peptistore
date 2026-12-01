@@ -192,13 +192,13 @@ const enhancements = {
   semaglutide: entry(
     'Semaglutide Peptide UK | How to Buy & UK Pricing',
     'How to buy semaglutide in the United Kingdom, where UK labs order research-grade GLP-1 peptide, and pricing for this listing — COAs, variants, and UK dispatch.',
-    'How to buy semaglutide in the United Kingdom: browse this listing, confirm the vial size and research-only terms, then checkout or WhatsApp for lab procurement. Where can I buy semaglutide in London or Manchester? Order here for UK-wide dispatch (including Scotland and Wales) — not pharmacy GLP-1 medicines. How much for semaglutide in the UK? The price shown on this page is for this research listing; compare documentation and size before ordering.',
+    'How to buy semaglutide in the United Kingdom: browse this listing, confirm the vial size and research-only terms, then checkout for lab procurement. Where can I buy semaglutide in London or Manchester? Order here for UK-wide dispatch (including Scotland and Wales) — not pharmacy GLP-1 medicines. How much for semaglutide in the UK? The price shown on this page is for this research listing; compare documentation and size before ordering.',
     'semaglutide peptide uk',
   ),
   tirzepatide: entry(
     'Tirzepatide | How to Buy & UK Pricing',
     'How to buy tirzepatide in the United Kingdom, where UK labs order research-grade tirzepatide, and pricing for this main listing — COAs, variants, and UK dispatch.',
-    'How to buy tirzepatide in the United Kingdom: use this main research listing, confirm vial specification and research-only terms, then checkout or WhatsApp for lab procurement. Where can I buy tirzepatide in Birmingham or Leeds? Order here for UK-wide dispatch including Wales and Scotland. How much for tirzepatide in the UK? The price on this page applies to this listing; the 100mg one-vial row is priced separately.',
+    'How to buy tirzepatide in the United Kingdom: use this main research listing, confirm vial specification and research-only terms, then checkout for lab procurement. Where can I buy tirzepatide in Birmingham or Leeds? Order here for UK-wide dispatch including Wales and Scotland. How much for tirzepatide in the UK? The price on this page applies to this listing; the 100mg one-vial row is priced separately.',
     'tirzepatide',
   ),
 };

@@ -1,8 +1,11 @@
 export const DEFAULT_SITE_URL = 'https://www.researchpeptide.uk';
 export const BRAND_NAME = 'Research Peptides UK';
 export const BRAND_EMAIL = 'info@researchpeptide.uk';
-export const WHATSAPP_NUMBER = '+447447412559';
-export const WHATSAPP_URL = `https://wa.me/${WHATSAPP_NUMBER.replace('+', '')}`;
+/** Leave empty until a WhatsApp contact is provided. Buttons stay hidden when this is blank. */
+export const WHATSAPP_NUMBER = '';
+export const WHATSAPP_URL = WHATSAPP_NUMBER
+  ? `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, '')}`
+  : '';
 export const DEFAULT_OG_IMAGE = '/og-image.png';
 export const SEO_REVISED_DATE = '2026-05-12';
 

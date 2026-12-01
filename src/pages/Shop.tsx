@@ -588,8 +588,9 @@ export default function Shop() {
                         <ProductCardPriceBlock product={product} />
                       </div>
                       <div className="flex items-center gap-1.5 sm:gap-2">
+                        {getProductWhatsAppUrl(product) ? (
                         <a
-                          href={getProductWhatsAppUrl(product)}
+                          href={getProductWhatsAppUrl(product) || undefined}
                           target="_blank"
                           rel="noopener noreferrer"
                           className="bg-[#25D366] hover:bg-[#1ebe5d] text-white p-3.5 rounded-xl transition-all shadow-md hover:shadow-emerald-200/50 active:scale-95 flex items-center justify-center shrink-0"
@@ -598,6 +599,7 @@ export default function Shop() {
                         >
                           <WhatsAppIcon className="h-5 w-5" />
                         </a>
+                        ) : null}
                         <button 
                           type="button"
                           onClick={() => {

@@ -187,8 +187,9 @@ function HomeCatalogCard({
             <ProductCardPriceBlock product={product} />
           </div>
           <div className="flex items-center gap-2">
+            {getProductWhatsAppUrl(product) ? (
             <a
-              href={getProductWhatsAppUrl(product)}
+              href={getProductWhatsAppUrl(product) || undefined}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#25D366] hover:bg-[#1ebe5d] text-white p-5 rounded-2xl hover:shadow-2xl hover:shadow-emerald-200 transition-all active:scale-95 flex items-center justify-center shrink-0"
@@ -197,6 +198,7 @@ function HomeCatalogCard({
             >
               <WhatsAppIcon className="h-6 w-6" />
             </a>
+            ) : null}
             <button
               type="button"
               onClick={onAddToCart}
