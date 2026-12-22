@@ -24,47 +24,51 @@ function matchesSlug(row: ProductRow, slug: string): boolean {
   return slugifyProductName(String(row.title || '')) === slug;
 }
 
+const UUID_PATTERN = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+
 /** Resolve a product by SEO slug, legacy slugified title, or id. */
 export async function fetchProductDetail(slugOrId: string, bySlug = true): Promise<ProductRow | null> {
-  if (bySlug) {
+  if (UUID_PATTERN.test(slugOrId) || !bySlug) {
     const { data, error } = await supabase
       .from('products')
       .select(PRODUCT_DETAIL_COLUMNS)
-      .eq('slug', slugOrId)
+      .eq('id', slugOrId)
       .maybeSingle();
 
     if (error) {
-      console.error('Product slug lookup failed:', error.message);
-      return null;
+      console.error('Product id lookup failed:', error.message);
+      if (!bySlug) return null;
+    } else if (data) {
+      return data;
     }
-    if (data) return data;
-
-    const keyword = slugOrId.split('-').filter(Boolean)[0];
-    if (!keyword) return null;
-
-    const { data: candidates, error: fallbackError } = await supabase
-      .from('products')
-      .select(PRODUCT_DETAIL_COLUMNS)
-      .ilike('title', `%${keyword}%`)
-      .limit(25);
-
-    if (fallbackError) {
-      console.error('Product title fallback lookup failed:', fallbackError.message);
-      return null;
-    }
-
-    return candidates?.find((row) => matchesSlug(row, slugOrId)) ?? null;
+    if (!bySlug) return null;
   }
 
   const { data, error } = await supabase
     .from('products')
     .select(PRODUCT_DETAIL_COLUMNS)
-    .eq('id', slugOrId)
+    .eq('slug', slugOrId)
     .maybeSingle();
 
   if (error) {
-    console.error('Product id lookup failed:', error.message);
+    console.error('Product slug lookup failed:', error.message);
     return null;
   }
-  return data;
+  if (data) return data;
+
+  const keyword = slugOrId.split('-').filter(Boolean)[0];
+  if (!keyword) return null;
+
+  const { data: candidates, error: fallbackError } = await supabase
+    .from('products')
+    .select(PRODUCT_DETAIL_COLUMNS)
+    .ilike('title', `%${keyword}%`)
+    .limit(25);
+
+  if (fallbackError) {
+    console.error('Product title fallback lookup failed:', fallbackError.message);
+    return null;
+  }
+
+  return candidates?.find((row) => matchesSlug(row, slugOrId)) ?? null;
 }

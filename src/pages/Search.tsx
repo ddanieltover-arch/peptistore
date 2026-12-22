@@ -61,17 +61,20 @@ export default function Search() {
     )
   ).sort();
 
+  const normalizeCategoryKey = (value: string) => value.trim().toLowerCase().replace(/\s+/g, '-');
+
   const getFilteredAndSorted = () => {
+    const normalizedSelectedCategory = selectedCategory ? normalizeCategoryKey(selectedCategory) : '';
     let result = allProducts.filter(product => {
       const matchesText =
         product.title?.toLowerCase().includes(searchTerm.toLowerCase()) ||
         product.description?.toLowerCase().includes(searchTerm.toLowerCase());
 
-      if (!selectedCategory) return matchesText;
+      if (!normalizedSelectedCategory) return matchesText;
       return (
         matchesText &&
         Array.isArray(product.categories) &&
-        product.categories.includes(selectedCategory)
+        product.categories.some((c: string) => normalizeCategoryKey(String(c)) === normalizedSelectedCategory)
       );
     });
 

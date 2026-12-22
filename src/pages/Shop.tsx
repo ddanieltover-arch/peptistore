@@ -43,15 +43,32 @@ function getPageNumbers(current: number, total: number): (number | string)[] {
   return [1, '...', current - 1, current, current + 1, '...', total];
 }
 
+type CategoryOption = { name: string; slug: string };
+
+function normalizeCategoryKey(value: string): string {
+  return value.trim().toLowerCase().replace(/\s+/g, '-');
+}
+
+function formatCategorySlugLabel(slug: string): string {
+  return slug
+    .trim()
+    .replace(/[-_]+/g, ' ')
+    .replace(/\b\w/g, (char) => char.toUpperCase());
+}
+
 export default function Shop() {
   const [allProducts, setAllProducts] = useState<any[]>([]);
   const [loading, setLoading] = useState(true);
-  const [categories, setCategories] = useState<string[]>([]);
+  const [fetchError, setFetchError] = useState<string | null>(null);
+  const [categories, setCategories] = useState<CategoryOption[]>([]);
   const [searchParams, setSearchParams] = useSearchParams();
   const catalogTopRef = useRef<HTMLDivElement>(null);
   
   // Filters State
-  const [selectedCategories, setSelectedCategories] = useState<string[]>([]);
+  const [selectedCategories, setSelectedCategories] = useState<string[]>(() => {
+    const param = searchParams.get('category');
+    return param ? [normalizeCategoryKey(param)] : [];
+  });
   const [priceRange, setPriceRange] = useState<number>(500);
   const [sortBy, setSortBy] = useState<CatalogSortKey>('newest');
   const [showMobileFilters, setShowMobileFilters] = useState(false);
@@ -65,42 +82,74 @@ export default function Shop() {
   const { productIds, toggleWishlist } = useWishlistStore();
   const { user } = useAuthStore();
 
-  useEffect(() => {
-    const fetchInitialData = async () => {
-      try {
-        const [prodResult, catResult] = await Promise.all([
-          supabase.from('products').select(SHOP_PRODUCT_COLUMNS).order('created_at', { ascending: false }),
-          supabase.from('categories').select('name').order('name'),
-        ]);
+  const fetchInitialData = async () => {
+    setLoading(true);
+    setFetchError(null);
+    try {
+      const [prodResult, catResult] = await Promise.all([
+        supabase.from('products').select(SHOP_PRODUCT_COLUMNS).order('created_at', { ascending: false }),
+        supabase.from('categories').select('name, slug').order('name'),
+      ]);
 
-        const prodData = prodResult.data;
+      const prodData = prodResult.data;
 
-        if (prodResult.error) {
-          console.error('Error fetching shop products:', prodResult.error);
-        } else if (prodData) {
-          setAllProducts(prodData);
-          setPriceRange(catalogPriceSliderMax(prodData));
-        }
-
-        const catData = catResult.data;
-        if (!catResult.error && catData) {
-          setCategories(catData.map((c) => c.name));
-        }
-      } catch (error) {
-        console.error('Error fetching shop data:', error);
-      } finally {
-        setLoading(false);
+      if (prodResult.error) {
+        console.error('Error fetching shop products:', prodResult.error);
+        setFetchError(prodResult.error.message || 'Unable to load products right now.');
+      } else if (prodData) {
+        setAllProducts(prodData);
+        setPriceRange(catalogPriceSliderMax(prodData));
       }
-    };
+
+      const categoryMap = new Map<string, CategoryOption>();
+      const catData = catResult.data;
+      if (!catResult.error && catData) {
+        for (const c of catData) {
+          const slug = normalizeCategoryKey(c.slug || c.name || '');
+          if (slug) categoryMap.set(slug, { name: c.name, slug });
+        }
+      }
+      if (prodData) {
+        for (const p of prodData) {
+          if (!Array.isArray(p.categories)) continue;
+          for (const raw of p.categories) {
+            const slug = normalizeCategoryKey(String(raw || ''));
+            if (slug && !categoryMap.has(slug)) {
+              categoryMap.set(slug, { name: formatCategorySlugLabel(slug), slug });
+            }
+          }
+        }
+      }
+      setCategories([...categoryMap.values()].sort((a, b) => a.name.localeCompare(b.name)));
+    } catch (error) {
+      console.error('Error fetching shop data:', error);
+      setFetchError(error instanceof Error ? error.message : 'Unable to load products right now.');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
     fetchInitialData();
   }, []);
+
+  const categoryLabelBySlug = useMemo(() => {
+    const map = new Map<string, string>();
+    for (const c of categories) {
+      map.set(c.slug, c.name);
+    }
+    return map;
+  }, [categories]);
 
   const filteredProducts = useMemo(() => {
     let result = [...allProducts];
 
     if (selectedCategories.length > 0) {
+      const selectedSet = new Set(selectedCategories.map(normalizeCategoryKey));
       result = result.filter(
-        (p) => p.categories && p.categories.some((c: string) => selectedCategories.includes(c)),
+        (p) =>
+          Array.isArray(p.categories) &&
+          p.categories.some((c: string) => selectedSet.has(normalizeCategoryKey(String(c)))),
       );
     }
 
@@ -168,9 +217,10 @@ export default function Shop() {
     }
   }, [totalPages, currentPage]);
 
-  const toggleCategory = (cat: string) => {
+  const toggleCategory = (catSlug: string) => {
+    const normalized = normalizeCategoryKey(catSlug);
     setSelectedCategories(prev => 
-      prev.includes(cat) ? prev.filter(c => c !== cat) : [...prev, cat]
+      prev.includes(normalized) ? prev.filter(c => c !== normalized) : [...prev, normalized]
     );
     resetPage();
   };
@@ -333,14 +383,14 @@ export default function Shop() {
             <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-4">Categories</h3>
             <div className="space-y-2">
               {categories.map(cat => (
-                <label key={cat} className="flex items-center group cursor-pointer">
+                <label key={cat.slug} className="flex items-center group cursor-pointer">
                   <input 
                     type="checkbox" 
                     className="h-5 w-5 rounded border-gray-300 text-blue-600 focus:ring-blue-500 cursor-pointer"
-                    checked={selectedCategories.includes(cat)}
-                    onChange={() => toggleCategory(cat)}
+                    checked={selectedCategories.includes(cat.slug)}
+                    onChange={() => toggleCategory(cat.slug)}
                   />
-                  <span className={`ml-3 text-sm font-medium transition-colors ${selectedCategories.includes(cat) ? 'text-blue-600 font-bold' : 'text-gray-600 group-hover:text-gray-900'}`}>{cat}</span>
+                  <span className={`ml-3 text-sm font-medium transition-colors ${selectedCategories.includes(cat.slug) ? 'text-blue-600 font-bold' : 'text-gray-600 group-hover:text-gray-900'}`}>{cat.name}</span>
                 </label>
               ))}
             </div>
@@ -412,14 +462,14 @@ export default function Shop() {
                     <h3 className="text-sm font-bold text-gray-900 uppercase tracking-wider mb-4">Categories</h3>
                     <div className="space-y-3">
                       {categories.map(cat => (
-                        <label key={`mobile-${cat}`} className="flex items-center">
+                        <label key={`mobile-${cat.slug}`} className="flex items-center">
                           <input 
                             type="checkbox" 
                             className="h-6 w-6 rounded border-gray-300 text-blue-600"
-                            checked={selectedCategories.includes(cat)}
-                            onChange={() => toggleCategory(cat)}
+                            checked={selectedCategories.includes(cat.slug)}
+                            onChange={() => toggleCategory(cat.slug)}
                           />
-                          <span className="ml-3 text-base font-medium">{cat}</span>
+                          <span className="ml-3 text-base font-medium">{cat.name}</span>
                         </label>
                       ))}
                     </div>
@@ -481,12 +531,15 @@ export default function Shop() {
                   <button type="button" onClick={() => { setSelectedPathway(null); resetPage(); }} className="ml-2 hover:text-blue-200" aria-label="Remove pathway filter"><X className="h-3 w-3" /></button>
                 </span>
               )}
-              {selectedCategories.map(cat => (
-                <span key={`chip-${cat}`} className="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-100">
-                  {cat}
-                  <button type="button" onClick={() => toggleCategory(cat)} className="ml-2 hover:text-blue-900" aria-label={`Remove ${cat} category filter`}><X className="h-3 w-3" /></button>
+              {selectedCategories.map(catSlug => {
+                const label = categoryLabelBySlug.get(catSlug) || formatCategorySlugLabel(catSlug);
+                return (
+                <span key={`chip-${catSlug}`} className="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-100">
+                  {label}
+                  <button type="button" onClick={() => toggleCategory(catSlug)} className="ml-2 hover:text-blue-900" aria-label={`Remove ${label} category filter`}><X className="h-3 w-3" /></button>
                 </span>
-              ))}
+                );
+              })}
               {priceRange < priceSliderMax && (
                 <span className="inline-flex items-center px-3 py-1 rounded-full bg-blue-50 text-blue-700 text-xs font-bold border border-blue-100">
                   Under {formatCurrency(priceRange)}
@@ -496,7 +549,22 @@ export default function Shop() {
             </div>
           )}
 
-          {filteredProducts.length === 0 ? (
+          {fetchError ? (
+            <div
+              className="bg-red-50 rounded-2xl p-12 text-center border border-red-200"
+              role="alert"
+            >
+              <h3 className="text-xl font-bold text-red-900 mb-2">Unable to load products</h3>
+              <p className="text-red-700 mb-6 text-sm">{fetchError}</p>
+              <button
+                type="button"
+                onClick={fetchInitialData}
+                className="inline-flex items-center px-5 py-2.5 rounded-xl bg-red-600 text-white text-sm font-bold hover:bg-red-700 transition-colors"
+              >
+                Retry
+              </button>
+            </div>
+          ) : filteredProducts.length === 0 ? (
             <div
               className="bg-gray-50 rounded-2xl p-12 text-center border-2 border-dashed border-gray-200"
               role="status"
