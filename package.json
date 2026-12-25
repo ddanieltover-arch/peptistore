@@ -4,10 +4,10 @@
   "version": "0.0.0",
   "type": "module",
   "engines": {
-    "node": "24.x"
+    "node": ">=22"
   },
   "scripts": {
-    "dev": "vite --port=5173 --host=0.0.0.0 --configLoader native",
+    "dev": "vite --port=3000 --host=0.0.0.0 --configLoader native",
     "build": "npm run build:app && npm run seo:generate -- --dist && npm run seo:validate",
     "build:app": "vite build",
     "build:seo": "npm run build",
