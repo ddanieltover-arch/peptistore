@@ -974,7 +974,7 @@ export default function AdminDashboard() {
                                 {ordersError
                                   ? 'Resolve the error above and click Retry.'
                                   : ordersSource === 'client'
-                                    ? 'This view fell back to a browser query, which Supabase RLS may filter. Ensure SUPABASE_SERVICE_ROLE_KEY is available to the server or apply server/migrations/003_admin_rls_orders_products.sql in Supabase.'
+                                    ? 'Could not reach /api/admin/orders, so this view fell back to a browser query that Supabase RLS may filter. Redeploy with the latest api/admin/orders function (with SUPABASE_SERVICE_ROLE_KEY and SUPABASE_URL/VITE_SUPABASE_URL set) or apply server/migrations/003_admin_rls_orders_products.sql in Supabase.'
                                     : 'Completed checkouts will appear here.'}
                               </p>
                             </>
