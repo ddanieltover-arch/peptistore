@@ -11,7 +11,10 @@ export default defineConfig(({ mode }) => {
   const env = loadEnv(mode, '.', '');
   const supabaseOrigin = (() => {
     try {
-      return env.VITE_SUPABASE_URL ? new URL(env.VITE_SUPABASE_URL).origin : '';
+      if (!env.VITE_SUPABASE_URL || /your-project|placeholder|example\.com/i.test(env.VITE_SUPABASE_URL)) {
+        return '';
+      }
+      return new URL(env.VITE_SUPABASE_URL).origin;
     } catch {
       return '';
     }

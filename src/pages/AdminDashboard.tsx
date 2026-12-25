@@ -3,21 +3,69 @@ import { useNavigate, Link } from 'react-router-dom';
 import { supabase } from '../supabase';
 import { useAuthStore, isConfiguredAdminEmail } from '../store/useAuthStore';
 import { formatCurrency } from '../lib/utils';
-import { Plus, Trash2, LayoutDashboard, ShoppingBag, Package, Settings, TrendingUp, AlertTriangle, CheckCircle2, Clock, Pencil, X } from 'lucide-react';
+import { Plus, Trash2, LayoutDashboard, ShoppingBag, Package, Settings, TrendingUp, AlertTriangle, CheckCircle2, Clock, Pencil, X, RefreshCw, Search } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 import { DashboardSkeleton, StatSkeleton } from '../components/DashboardSkeleton';
 import {
-  referenceSeedCategories,
   referenceSeedProducts,
 } from '../data/seedCatalog';
+import { slugifyProductName } from '../lib/productUrl';
 import { useToastStore } from '../store/useToastStore';
 import { postOrderStatusEmail } from '../lib/transactionalEmailApi';
 
+function shortId(value: unknown, length = 8): string {
+  if (value === null || value === undefined) return '—';
+  const str = String(value);
+  return str.length > length ? str.substring(0, length) : str;
+}
+
+function formatOrderDate(value: unknown): string {
+  if (!value) return '—';
+  const d = new Date(String(value));
+  return Number.isNaN(d.getTime()) ? '—' : d.toLocaleDateString();
+}
+
+function formatOrderDateTime(value: unknown): string {
+  if (!value) return '—';
+  const d = new Date(String(value));
+  return Number.isNaN(d.getTime()) ? '—' : d.toLocaleString();
+}
+
+function mapSeedProductToDb(p: (typeof referenceSeedProducts)[number]) {
+  return {
+    slug: slugifyProductName(p.title),
+    title: p.title,
+    description: p.description,
+    price: p.price,
+    compare_at_price: p.compareAtPrice ?? null,
+    inventory: p.inventory,
+    categories: p.categories,
+    specifications: p.specifications,
+    images: p.image ? [p.image] : [],
+    rating: p.rating ?? 5,
+    review_count: p.reviewCount ?? Math.floor(Math.random() * 50) + 10,
+    variants: p.variants ?? [],
+  };
+}
+
+const ORDER_STATUS_BADGE_CLASS: Record<string, string> = {
+  delivered: 'bg-green-100 text-green-700',
+  shipped: 'bg-blue-100 text-blue-700',
+  paid: 'bg-purple-100 text-purple-700',
+  processing: 'bg-indigo-100 text-indigo-700',
+  canceled: 'bg-red-100 text-red-700',
+  pending: 'bg-yellow-100 text-yellow-700',
+};
+
 export default function AdminDashboard() {
-  const { profile, user, isAuthReady } = useAuthStore();
+  const { profile, user, isAuthReady, isProfileLoading, loadedProfileUserId } = useAuthStore();
   const navigate = useNavigate();
   const [products, setProducts] = useState<any[]>([]);
   const [orders, setOrders] = useState<any[]>([]);
+  const [ordersError, setOrdersError] = useState<string | null>(null);
+  const [productsError, setProductsError] = useState<string | null>(null);
+  const [orderSearch, setOrderSearch] = useState('');
+  const [orderStatusFilter, setOrderStatusFilter] = useState<string>('all');
   const [loading, setLoading] = useState(true);
   const [activeTab, setActiveTab] = useState<'overview' | 'products' | 'orders' | 'system'>('overview');
   const addToast = useToastStore(state => state.addToast);
@@ -63,14 +111,8 @@ export default function AdminDashboard() {
     setIsSeeding(true);
     addToast("Starting catalog synchronization...", "info");
     try {
-      // Upsert products from reference data
       const { error: pError } = await supabase.from('products').upsert(
-        referenceSeedProducts.map(p => ({
-          ...p,
-          rating: 5,
-          review_count: Math.floor(Math.random() * 50) + 10,
-          compare_at_price: p.compareAtPrice ?? null,
-        }))
+        referenceSeedProducts.map(mapSeedProductToDb)
       );
       if (pError) throw pError;
       addToast("Catalog synchronized successfully", "success");
@@ -88,16 +130,11 @@ export default function AdminDashboard() {
     setIsSeeding(true);
     addToast("Wiping and re-seeding...", "info");
     try {
-      const { error: dError } = await supabase.from('products').delete().neq('id', '00000000-0000-0000-0000-000000000000'); // Delete everything
+      const { error: dError } = await supabase.from('products').delete().neq('id', '00000000-0000-0000-0000-000000000000');
       if (dError) throw dError;
-      
+
       const { error: iError } = await supabase.from('products').insert(
-        referenceSeedProducts.map(p => ({
-          ...p,
-          rating: 5,
-          review_count: Math.floor(Math.random() * 50) + 10,
-          compare_at_price: p.compareAtPrice ?? null,
-        }))
+        referenceSeedProducts.map(mapSeedProductToDb)
       );
       if (iError) throw iError;
       addToast("Wipe and re-seed complete", "success");
@@ -116,31 +153,81 @@ export default function AdminDashboard() {
     }
   }, [isAuthReady, user, navigate]);
 
+  const isWaitingForProfile =
+    Boolean(user) && (isProfileLoading || loadedProfileUserId !== user?.id);
+
   useEffect(() => {
-    fetchData();
-  }, []);
+    if (!isAuthReady || !user || isWaitingForProfile) return;
+    if (profile?.role !== 'admin') {
+      setLoading(false);
+      return;
+    }
+    void fetchData();
+  }, [isAuthReady, user?.id, isWaitingForProfile, profile?.role]);
+
+  useEffect(() => {
+    if (!orderDetail) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setOrderDetail(null);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [orderDetail]);
+
+  const fetchAllOrders = async () => {
+    const PAGE_SIZE = 1000;
+    const allRows: any[] = [];
+    let from = 0;
+
+    while (true) {
+      const { data, error, count } = await supabase
+        .from('orders')
+        .select('*', { count: 'exact' })
+        .order('created_at', { ascending: false })
+        .range(from, from + PAGE_SIZE - 1);
+
+      if (error) return { data: null, error };
+      const batch = Array.isArray(data) ? data : [];
+      allRows.push(...batch);
+
+      if (batch.length < PAGE_SIZE) break;
+      if (typeof count === 'number' && allRows.length >= count) break;
+      from += PAGE_SIZE;
+    }
+
+    return { data: allRows, error: null };
+  };
 
   const fetchData = async () => {
     setLoading(true);
+    setOrdersError(null);
+    setProductsError(null);
     try {
       const [prodRes, orderRes] = await Promise.all([
         supabase.from('products').select('*').order('created_at', { ascending: false }),
-        supabase.from('orders').select('*').order('created_at', { ascending: false })
+        fetchAllOrders(),
       ]);
       if (prodRes.error) {
         console.error(prodRes.error);
-        addToast(prodRes.error.message || 'Failed to load products', 'error');
+        const msg = prodRes.error.message || 'Failed to load products';
+        setProductsError(msg);
+        addToast(msg, 'error');
       } else if (prodRes.data) {
         setProducts(prodRes.data);
       }
       if (orderRes.error) {
         console.error(orderRes.error);
-        addToast(orderRes.error.message || 'Failed to load orders', 'error');
+        const msg = orderRes.error.message || 'Failed to load orders';
+        setOrdersError(msg);
+        addToast(msg, 'error');
       } else if (orderRes.data) {
         setOrders(orderRes.data);
       }
-    } catch (error) {
+    } catch (error: any) {
       console.error("Error fetching admin data:", error);
+      const msg = error?.message || 'Failed to load admin data';
+      setOrdersError(msg);
+      addToast(msg, 'error');
     } finally {
       setLoading(false);
     }
@@ -151,9 +238,20 @@ export default function AdminDashboard() {
       const { error } = await supabase.from('orders').update({ status }).eq('id', order.id);
       if (error) throw error;
 
-      await postOrderStatusEmail(order.id, status);
+      let emailFailed = false;
+      try {
+        await postOrderStatusEmail(String(order.id), status);
+      } catch (emailErr) {
+        emailFailed = true;
+        console.warn('Order status email failed:', emailErr);
+      }
 
-      addToast(`Order ${order.id.substring(0, 8)} updated to ${status}`);
+      addToast(
+        emailFailed
+          ? `Order #${shortId(order.id)} updated to ${status} (status email could not be sent)`
+          : `Order #${shortId(order.id)} updated to ${status}`,
+        emailFailed ? 'info' : 'success',
+      );
       fetchData();
     } catch (error: any) {
       console.error("Error updating order:", error);
@@ -176,10 +274,10 @@ export default function AdminDashboard() {
     try {
       const { error } = await supabase
         .from('orders')
-        .update({ crypto_tx_hash: txidDraft || null })
+        .update({ crypto_tx_hash: txidDraft.trim() || null })
         .eq('id', orderId);
       if (error) throw error;
-      addToast(`Order ${orderId.substring(0, 8)} metadata updated`, "success");
+      addToast(`Order #${shortId(orderId)} metadata updated`, "success");
       fetchData();
     } catch (error: any) {
       console.error("Error saving order metadata:", error);
@@ -233,11 +331,20 @@ export default function AdminDashboard() {
         .eq('id', orderDetail.id);
       if (error) throw error;
 
+      let emailFailed = false;
       if (orderDraft.status !== orderDetail.status) {
-        await postOrderStatusEmail(orderDetail.id, orderDraft.status);
+        try {
+          await postOrderStatusEmail(String(orderDetail.id), orderDraft.status);
+        } catch (emailErr) {
+          emailFailed = true;
+          console.warn('Order status email failed:', emailErr);
+        }
       }
 
-      addToast('Order saved', 'success');
+      addToast(
+        emailFailed ? 'Order saved (status email could not be sent)' : 'Order saved',
+        emailFailed ? 'info' : 'success',
+      );
       setOrderDetail(null);
       fetchData();
     } catch (error: any) {
@@ -320,13 +427,40 @@ export default function AdminDashboard() {
   };
 
   const stats = {
-    totalRevenue: orders.reduce((acc, curr) => acc + (curr.total_amount || 0), 0),
-    activeOrders: orders.filter(o => o.status === 'paid' || o.status === 'shipped').length,
-    lowStock: products.filter(p => p.inventory < 10).length,
+    totalRevenue: orders.reduce((acc, curr) => acc + (Number(curr.total_amount) || 0), 0),
+    activeOrders: orders.filter(
+      o => o.status === 'processing' || o.status === 'paid' || o.status === 'shipped',
+    ).length,
+    lowStock: products.filter(p => (Number(p.inventory) || 0) < 10).length,
     totalProducts: products.length
   };
 
-  if (!isAuthReady || !user) {
+  const normalizedQuery = orderSearch.trim().toLowerCase();
+  const filteredOrders = orders.filter((order) => {
+    if (orderStatusFilter !== 'all' && order.status !== orderStatusFilter) {
+      return false;
+    }
+    if (!normalizedQuery) return true;
+    const addr = order.shipping_address || {};
+    const haystack = [
+      order.id,
+      order.user_id,
+      order.status,
+      order.crypto_tx_hash,
+      addr.fullName,
+      addr.email,
+      addr.phone,
+      addr.city,
+      addr.country,
+      addr.postalCode,
+    ]
+      .filter((v) => v !== null && v !== undefined)
+      .join(' ')
+      .toLowerCase();
+    return haystack.includes(normalizedQuery);
+  });
+
+  if (!isAuthReady || !user || isWaitingForProfile) {
     return <DashboardSkeleton />;
   }
 
@@ -358,6 +492,14 @@ export default function AdminDashboard() {
     try {
       const priceVal = parseFloat(price);
       const invVal = parseInt(inventory, 10);
+      if (!Number.isFinite(priceVal) || priceVal < 0) {
+        addToast('Please enter a valid price', 'error');
+        return;
+      }
+      if (!Number.isFinite(invVal) || invVal < 0) {
+        addToast('Please enter a valid inventory count', 'error');
+        return;
+      }
       const cRaw = compareAtPrice.trim();
       let compare_at_price: number | null = null;
       if (cRaw !== '') {
@@ -367,6 +509,7 @@ export default function AdminDashboard() {
         }
       }
       const newProduct = {
+        slug: slugifyProductName(title),
         title,
         description,
         price: priceVal,
@@ -380,7 +523,7 @@ export default function AdminDashboard() {
       };
       const { error } = await supabase.from('products').insert([newProduct]);
       if (error) throw error;
-      
+
       setTitle(''); setDescription(''); setPrice(''); setCompareAtPrice(''); setInventory(''); setImageUrl('');
       addToast(`${title} added successfully`);
       fetchData();
@@ -464,26 +607,61 @@ export default function AdminDashboard() {
               {/* Recent Activity */}
               <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
                  <div className="bg-white p-8 rounded-[2rem] border border-gray-100 shadow-sm">
-                   <h3 className="text-xl font-bold mb-6">Recent Orders</h3>
-                   <div className="space-y-4">
-                     {orders.slice(0, 5).map(order => (
-                       <div key={order.id} className="flex items-center justify-between p-4 bg-gray-50 rounded-2xl hover:bg-gray-100 transition-colors">
-                         <div className="flex items-center gap-4">
-                            <div className="w-10 h-10 bg-white rounded-xl flex items-center justify-center border border-gray-200">
-                               <Package className="h-5 w-5 text-gray-400" />
-                            </div>
-                            <div>
-                               <p className="text-sm font-bold text-gray-900">Order #{order.id.substring(0, 8)}</p>
-                               <p className="text-[10px] font-bold text-gray-400 uppercase tracking-tight">{new Date(order.created_at).toLocaleDateString()}</p>
-                            </div>
-                         </div>
-                         <div className="text-right">
-                            <p className="text-sm font-black text-blue-600">{formatCurrency(order.total_amount)}</p>
-                            <span className="text-[10px] font-bold uppercase text-gray-400 tracking-widest">{order.status}</span>
-                         </div>
-                       </div>
-                     ))}
+                   <div className="flex items-center justify-between mb-6 gap-4">
+                     <h3 className="text-xl font-bold">Recent Orders</h3>
+                     <button
+                       type="button"
+                       onClick={() => setActiveTab('orders')}
+                       className="text-xs font-black uppercase tracking-widest text-blue-600 hover:text-blue-700"
+                     >
+                       View all ({orders.length})
+                     </button>
                    </div>
+                   {ordersError ? (
+                     <div className="p-4 rounded-2xl bg-red-50 border border-red-200 text-sm text-red-700 space-y-2">
+                       <p className="font-bold">Could not load orders: {ordersError}</p>
+                       <button
+                         type="button"
+                         onClick={() => void fetchData()}
+                         className="text-xs font-black uppercase tracking-widest underline"
+                       >
+                         Retry
+                       </button>
+                     </div>
+                   ) : orders.length === 0 ? (
+                     <p className="text-sm text-gray-500 py-6">No orders found yet.</p>
+                   ) : (
+                     <div className="space-y-4">
+                       {orders.slice(0, 5).map(order => {
+                         const customerLabel =
+                           order.shipping_address?.fullName ||
+                           order.shipping_address?.email ||
+                           (order.user_id ? shortId(order.user_id) : 'Guest');
+                         return (
+                           <button
+                             type="button"
+                             key={order.id}
+                             onClick={() => openOrderDetail(order)}
+                             className="w-full text-left flex items-center justify-between p-4 bg-gray-50 rounded-2xl hover:bg-gray-100 transition-colors"
+                           >
+                             <div className="flex items-center gap-4 min-w-0">
+                               <div className="w-10 h-10 bg-white rounded-xl flex items-center justify-center border border-gray-200 shrink-0">
+                                 <Package className="h-5 w-5 text-gray-400" />
+                               </div>
+                               <div className="min-w-0">
+                                 <p className="text-sm font-bold text-gray-900 truncate">Order #{shortId(order.id)} — {customerLabel}</p>
+                                 <p className="text-[10px] font-bold text-gray-400 uppercase tracking-tight">{formatOrderDate(order.created_at)}</p>
+                               </div>
+                             </div>
+                             <div className="text-right shrink-0 pl-3">
+                               <p className="text-sm font-black text-blue-600">{formatCurrency(Number(order.total_amount) || 0)}</p>
+                               <span className="text-[10px] font-bold uppercase text-gray-400 tracking-widest">{order.status}</span>
+                             </div>
+                           </button>
+                         );
+                       })}
+                     </div>
+                   )}
                  </div>
                  
                  <div className="bg-gray-900 text-white p-8 rounded-[2rem] shadow-xl relative overflow-hidden">
@@ -539,6 +717,18 @@ export default function AdminDashboard() {
                    <h3 className="text-2xl font-black">Live Inventory</h3>
                    <span className="bg-blue-50 text-blue-600 px-4 py-1.5 rounded-full text-xs font-black uppercase">{products.length} Items</span>
                 </div>
+                {productsError && (
+                  <div className="mx-6 mt-6 p-4 rounded-2xl bg-red-50 border border-red-200 text-sm text-red-800 flex items-center justify-between gap-3">
+                    <span>{productsError}</span>
+                    <button
+                      type="button"
+                      onClick={() => void fetchData()}
+                      className="px-3 py-1.5 rounded-xl bg-red-600 text-white text-xs font-black uppercase tracking-widest hover:bg-red-700 shrink-0"
+                    >
+                      Retry
+                    </button>
+                  </div>
+                )}
                 <div className="divide-y divide-gray-50 max-h-[700px] overflow-y-auto">
                    {products.map(product => (
                      editingProductId === product.id ? (
@@ -608,15 +798,70 @@ export default function AdminDashboard() {
           )}
 
           {activeTab === 'orders' && (
-            <motion.div 
+            <motion.div
               key="orders"
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               className="bg-white rounded-[2rem] border border-gray-100 shadow-sm overflow-hidden"
             >
-               <div className="p-8 border-b border-gray-100">
-                  <h3 className="text-2xl font-black">Order Logistics</h3>
+               <div className="p-6 md:p-8 border-b border-gray-100 flex flex-col lg:flex-row lg:items-center justify-between gap-4">
+                  <div>
+                    <h3 className="text-2xl font-black">Order Logistics</h3>
+                    <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mt-1">
+                      Showing {filteredOrders.length} of {orders.length} orders
+                    </p>
+                  </div>
+                  <div className="flex flex-col sm:flex-row gap-3">
+                    <div className="relative">
+                      <Search className="h-4 w-4 text-gray-400 absolute left-3 top-1/2 -translate-y-1/2" />
+                      <input
+                        type="text"
+                        value={orderSearch}
+                        onChange={(e) => setOrderSearch(e.target.value)}
+                        placeholder="Search ID, name, email, TXID..."
+                        className="pl-9 pr-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm outline-none focus:ring-2 focus:ring-blue-500 w-full sm:w-64"
+                      />
+                    </div>
+                    <select
+                      value={orderStatusFilter}
+                      onChange={(e) => setOrderStatusFilter(e.target.value)}
+                      className="px-4 py-2.5 bg-gray-50 border border-gray-200 rounded-xl text-sm font-bold outline-none focus:ring-2 focus:ring-blue-500"
+                    >
+                      <option value="all">All statuses</option>
+                      <option value="pending">Pending</option>
+                      <option value="processing">Processing</option>
+                      <option value="paid">Paid</option>
+                      <option value="shipped">Shipped</option>
+                      <option value="delivered">Delivered</option>
+                      <option value="canceled">Canceled</option>
+                    </select>
+                    <button
+                      type="button"
+                      onClick={() => void fetchData()}
+                      className="inline-flex items-center justify-center gap-2 px-4 py-2.5 bg-gray-900 text-white rounded-xl text-xs font-black uppercase tracking-widest hover:bg-black transition-colors"
+                    >
+                      <RefreshCw className="h-4 w-4" />
+                      Refresh
+                    </button>
+                  </div>
                </div>
+
+               {ordersError && (
+                 <div className="mx-6 md:mx-8 mt-6 p-4 rounded-2xl bg-red-50 border border-red-200 text-sm text-red-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
+                   <div>
+                     <p className="font-bold">Failed to load orders</p>
+                     <p className="text-xs mt-0.5">{ordersError}</p>
+                   </div>
+                   <button
+                     type="button"
+                     onClick={() => void fetchData()}
+                     className="px-4 py-2 rounded-xl bg-red-600 text-white text-xs font-black uppercase tracking-widest hover:bg-red-700 shrink-0"
+                   >
+                     Retry
+                   </button>
+                 </div>
+               )}
+
                <div className="overflow-x-auto">
                  <table className="w-full text-left">
                    <thead>
@@ -630,25 +875,58 @@ export default function AdminDashboard() {
                      </tr>
                    </thead>
                    <tbody className="divide-y divide-gray-100">
-                    {orders.map(order => (
+                    {filteredOrders.length === 0 ? (
+                      <tr>
+                        <td colSpan={6} className="px-8 py-14 text-center">
+                          <Package className="h-10 w-10 text-gray-300 mx-auto mb-3" />
+                          {orders.length === 0 ? (
+                            <>
+                              <p className="text-sm font-bold text-gray-700">No orders found</p>
+                              <p className="text-xs text-gray-500 mt-1">
+                                {ordersError
+                                  ? 'Resolve the error above and click Retry.'
+                                  : 'Completed checkouts will appear here.'}
+                              </p>
+                            </>
+                          ) : (
+                            <>
+                              <p className="text-sm font-bold text-gray-700">No orders match your filters</p>
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setOrderSearch('');
+                                  setOrderStatusFilter('all');
+                                }}
+                                className="mt-3 text-xs font-black uppercase tracking-widest text-blue-600 hover:underline"
+                              >
+                                Clear filters
+                              </button>
+                            </>
+                          )}
+                        </td>
+                      </tr>
+                    ) : (
+                    filteredOrders.map(order => {
+                      const addr = order.shipping_address || {};
+                      const customerName = addr.fullName || (order.user_id ? `User ${shortId(order.user_id)}` : 'Guest checkout');
+                      const badgeClass = ORDER_STATUS_BADGE_CLASS[order.status] || ORDER_STATUS_BADGE_CLASS.pending;
+                      return (
                       <React.Fragment key={order.id}>
                         <tr className="group hover:bg-gray-50 transition-colors">
-                          <td className="px-8 py-6 font-mono text-sm text-gray-500">#{order.id.substring(0, 8)}</td>
+                          <td className="px-8 py-6 font-mono text-sm text-gray-500">#{shortId(order.id)}</td>
                           <td className="px-8 py-6">
-                             <p className="font-bold text-sm text-gray-900">{order.user_id?.substring(0, 8) || 'Guest'}</p>
-                             <p className="text-[10px] font-bold text-gray-400 uppercase tracking-tight">{new Date(order.created_at).toLocaleDateString()}</p>
+                             <p className="font-bold text-sm text-gray-900">{customerName}</p>
+                             {addr.email && (
+                               <p className="text-xs text-gray-500 truncate max-w-[200px]">{addr.email}</p>
+                             )}
+                             <p className="text-[10px] font-bold text-gray-400 uppercase tracking-tight">{formatOrderDate(order.created_at)}</p>
                           </td>
-                          <td className="px-8 py-6 font-black text-blue-600">{formatCurrency(order.total_amount)}</td>
+                          <td className="px-8 py-6 font-black text-blue-600">{formatCurrency(Number(order.total_amount) || 0)}</td>
                           <td className="px-8 py-6">
-                             <select 
-                                value={order.status}
+                             <select
+                                value={order.status || 'pending'}
                                 onChange={(e) => updateOrderStatus(order, e.target.value)}
-                                className={`px-3 py-1.5 rounded-full text-[10px] font-black uppercase tracking-wider outline-none cursor-pointer border-0
-                                  ${order.status === 'delivered' ? 'bg-green-100 text-green-700' : 
-                                    order.status === 'shipped' ? 'bg-blue-100 text-blue-700' : 
-                                    order.status === 'paid' ? 'bg-purple-100 text-purple-700' : 
-                                    order.status === 'processing' ? 'bg-indigo-100 text-indigo-700' :
-                                    'bg-yellow-100 text-yellow-700'}`}
+                                className={`px-3 py-1.5 rounded-full text-[10px] font-black uppercase tracking-wider outline-none cursor-pointer border-0 ${badgeClass}`}
                              >
                                 <option value="pending">Pending</option>
                                 <option value="processing">Processing</option>
@@ -712,7 +990,9 @@ export default function AdminDashboard() {
                           </tr>
                         )}
                       </React.Fragment>
-                    ))}
+                      );
+                    })
+                    )}
                    </tbody>
                  </table>
                </div>
@@ -765,14 +1045,26 @@ export default function AdminDashboard() {
       )}
 
       {orderDetail && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm">
+        <div
+          className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/50 backdrop-blur-sm"
+          onClick={(e) => {
+            if (e.target === e.currentTarget) setOrderDetail(null);
+          }}
+        >
           <div className="bg-white rounded-[1.75rem] shadow-2xl max-w-2xl w-full max-h-[90vh] overflow-hidden flex flex-col border border-gray-100">
             <div className="flex items-start justify-between gap-4 p-6 border-b border-gray-100">
               <div>
                 <p className="text-[10px] font-black uppercase tracking-widest text-gray-400">Order</p>
-                <h2 className="text-xl font-black text-gray-900 font-mono">#{orderDetail.id}</h2>
-                <p className="text-xs text-gray-500 mt-1">Placed {orderDetail.created_at ? new Date(orderDetail.created_at).toLocaleString() : '—'}</p>
+                <h2 className="text-xl font-black text-gray-900 font-mono">#{String(orderDetail.id ?? '')}</h2>
+                <p className="text-xs text-gray-500 mt-1">Placed {formatOrderDateTime(orderDetail.created_at)}</p>
                 <p className="text-xs text-gray-500 font-mono mt-1">Customer user_id: {orderDetail.user_id || 'Guest checkout'}</p>
+                {(orderDetail.shipping_address?.payment_method || orderDetail.shipping_address?.shipping_method) && (
+                  <p className="text-xs text-gray-500 mt-1">
+                    {orderDetail.shipping_address?.payment_method ? `Payment: ${orderDetail.shipping_address.payment_method}` : ''}
+                    {orderDetail.shipping_address?.payment_method && orderDetail.shipping_address?.shipping_method ? ' • ' : ''}
+                    {orderDetail.shipping_address?.shipping_method ? `Shipping: ${orderDetail.shipping_address.shipping_method}` : ''}
+                  </p>
+                )}
               </div>
               <button type="button" onClick={() => setOrderDetail(null)} className="p-2 rounded-xl hover:bg-gray-100 text-gray-500" aria-label="Close">
                 <X className="h-6 w-6" />

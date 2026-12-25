@@ -5,6 +5,18 @@ import { slugifyProductName } from './lib/productUrl';
 const supabaseUrl = import.meta.env.VITE_SUPABASE_URL;
 const supabaseAnonKey = import.meta.env.VITE_SUPABASE_ANON_KEY;
 
+function hasRealSupabaseConfig(url?: string, key?: string): url is string {
+  const trimmedUrl = (url || '').trim();
+  const trimmedKey = (key || '').trim();
+  if (!trimmedUrl || !trimmedKey) return false;
+  if (!/^https?:\/\//i.test(trimmedUrl)) return false;
+  if (/your-project|placeholder|example\.com/i.test(trimmedUrl)) return false;
+  if (/^your-|^placeholder$/i.test(trimmedKey)) return false;
+  return true;
+}
+
+const isSupabaseConfigured = hasRealSupabaseConfig(supabaseUrl, supabaseAnonKey);
+
 type Row = Record<string, any>;
 
 function createSeededTables(): Record<string, Row[]> {
@@ -46,15 +58,35 @@ function createSeededTables(): Record<string, Row[]> {
     sort_order: index,
   }));
 
+  let persistedOrders: Row[] = [];
+  if (typeof window !== 'undefined') {
+    try {
+      const raw = window.localStorage.getItem('peptistore_local_orders');
+      const parsed = raw ? JSON.parse(raw) : [];
+      if (Array.isArray(parsed)) persistedOrders = parsed;
+    } catch {
+      persistedOrders = [];
+    }
+  }
+
   return {
     products,
     categories,
     blog_posts: [],
     reviews: [],
-    orders: [],
+    orders: persistedOrders,
     wishlist: [],
     users: [],
   };
+}
+
+function persistOrders(rows: Row[]) {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem('peptistore_local_orders', JSON.stringify(rows));
+  } catch {
+    /* ignore storage quota errors */
+  }
 }
 
 function matchesIlike(value: unknown, pattern: string): boolean {
@@ -77,6 +109,8 @@ function createInMemorySupabase(): SupabaseClient {
     const filters: Array<(row: Row) => boolean> = [];
     let orderBy: { column: string; ascending: boolean } | null = null;
     let limitCount: number | null = null;
+    let rangeBounds: { from: number; to: number } | null = null;
+    let wantCount = false;
     let mode: 'many' | 'single' | 'maybeSingle' = 'many';
 
     const getTable = (): Row[] => {
@@ -84,7 +118,7 @@ function createInMemorySupabase(): SupabaseClient {
       return tables[tableName];
     };
 
-    const execute = (): { data: any; error: null } => {
+    const execute = (): { data: any; error: null; count?: number } => {
       const table = getTable();
       let result: Row[] = [];
 
@@ -93,17 +127,18 @@ function createInMemorySupabase(): SupabaseClient {
       } else if (op === 'insert') {
         const rows = Array.isArray(payload) ? payload : payload ? [payload] : [];
         const inserted = rows.map((row) => ({
-          id: row.id ?? `mock-${tableName}-${seq++}`,
+          id: row.id ?? `mock-${tableName}-${Date.now()}-${seq++}`,
           created_at: row.created_at ?? new Date().toISOString(),
           ...row,
         }));
         table.unshift(...inserted);
+        if (tableName === 'orders') persistOrders(table);
         result = inserted;
       } else if (op === 'upsert') {
         const rows = Array.isArray(payload) ? payload : payload ? [payload] : [];
         const upserted: Row[] = [];
         for (const raw of rows) {
-          const id = raw.id ?? (raw.title ? `seed-${slugifyProductName(String(raw.title))}` : `mock-${tableName}-${seq++}`);
+          const id = raw.id ?? (raw.title ? `seed-${slugifyProductName(String(raw.title))}` : `mock-${tableName}-${Date.now()}-${seq++}`);
           const idx = table.findIndex((item) => item.id === id);
           const merged = {
             id,
@@ -114,6 +149,7 @@ function createInMemorySupabase(): SupabaseClient {
           else table.push(merged);
           upserted.push(merged);
         }
+        if (tableName === 'orders') persistOrders(table);
         result = upserted;
       } else if (op === 'update') {
         const patch = (payload || {}) as Row;
@@ -123,6 +159,7 @@ function createInMemorySupabase(): SupabaseClient {
             result.push(table[i]);
           }
         }
+        if (tableName === 'orders') persistOrders(table);
       } else if (op === 'delete') {
         const remaining: Row[] = [];
         for (const row of table) {
@@ -130,7 +167,10 @@ function createInMemorySupabase(): SupabaseClient {
           else remaining.push(row);
         }
         tables[tableName] = remaining;
+        if (tableName === 'orders') persistOrders(remaining);
       }
+
+      const totalCount = result.length;
 
       if (orderBy) {
         const { column, ascending } = orderBy;
@@ -144,20 +184,22 @@ function createInMemorySupabase(): SupabaseClient {
         });
       }
 
-      if (limitCount !== null) {
+      if (rangeBounds !== null) {
+        result = result.slice(rangeBounds.from, rangeBounds.to + 1);
+      } else if (limitCount !== null) {
         result = result.slice(0, limitCount);
       }
 
       if (mode === 'single' || mode === 'maybeSingle') {
-        return { data: result[0] ?? null, error: null };
+        return { data: result[0] ?? null, error: null, ...(wantCount ? { count: totalCount } : {}) };
       }
 
-      return { data: result, error: null };
+      return { data: result, error: null, ...(wantCount ? { count: totalCount } : {}) };
     };
 
     const builder: any = {
-      select(_columns?: string) {
-        if (op === 'select') op = 'select';
+      select(_columns?: string, options?: { count?: string }) {
+        if (options?.count) wantCount = true;
         return builder;
       },
       insert(values: Row | Row[]) {
@@ -210,6 +252,10 @@ function createInMemorySupabase(): SupabaseClient {
         limitCount = count;
         return builder;
       },
+      range(from: number, to: number) {
+        rangeBounds = { from, to };
+        return builder;
+      },
       single() {
         mode = 'single';
         return builder;
@@ -244,17 +290,16 @@ function createInMemorySupabase(): SupabaseClient {
   } as unknown as SupabaseClient;
 }
 
-if (!supabaseUrl || !supabaseAnonKey) {
-  console.warn('[AI Studio] Supabase env vars not configured — using in-memory catalog stub.');
+if (!isSupabaseConfigured) {
+  console.warn('[AI Studio] Supabase env vars not configured (or placeholder) — using in-memory catalog stub.');
 }
 
-export const supabase: SupabaseClient =
-  supabaseUrl && supabaseAnonKey
-    ? createClient(supabaseUrl, supabaseAnonKey, {
-        auth: {
-          flowType: 'pkce',
-          detectSessionInUrl: true,
-        },
-      })
-    : createInMemorySupabase();
+export const supabase: SupabaseClient = isSupabaseConfigured
+  ? createClient(supabaseUrl, supabaseAnonKey, {
+      auth: {
+        flowType: 'pkce',
+        detectSessionInUrl: true,
+      },
+    })
+  : createInMemorySupabase();
 

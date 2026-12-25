@@ -14,6 +14,8 @@ interface AuthState {
   user: User | null;
   profile: UserProfile | null;
   isAuthReady: boolean;
+  isProfileLoading: boolean;
+  loadedProfileUserId: string | null;
   setUser: (user: User | null) => void;
   setProfile: (profile: UserProfile | null) => void;
   setAuthReady: (isReady: boolean) => void;
@@ -60,18 +62,38 @@ export const useAuthStore = create<AuthState>((set) => ({
   user: null,
   profile: null,
   isAuthReady: false,
-  setUser: (user) => set({ user }),
-  setProfile: (profile) => set({ profile }),
+  isProfileLoading: false,
+  loadedProfileUserId: null,
+  setUser: (user) =>
+    set((state) =>
+      user
+        ? {
+            user,
+            isProfileLoading: state.loadedProfileUserId !== user.id,
+          }
+        : {
+            user: null,
+            profile: null,
+            isProfileLoading: false,
+            loadedProfileUserId: null,
+          },
+    ),
+  setProfile: (profile) =>
+    set({
+      profile,
+      ...(profile ? { loadedProfileUserId: profile.id, isProfileLoading: false } : {}),
+    }),
   setAuthReady: (isReady) => set({ isAuthReady: isReady }),
   fetchProfile: async (id, email, displayName, photoURL) => {
+    set({ isProfileLoading: true });
     try {
       const { supabase } = await import('../supabase');
       const { data: existingUser } = await supabase
         .from('users')
         .select('*')
         .eq('id', id)
-        .single();
-        
+        .maybeSingle();
+
       if (existingUser) {
         set({ profile: existingUser });
       } else {
@@ -82,18 +104,20 @@ export const useAuthStore = create<AuthState>((set) => ({
           photo_url: photoURL,
           role: isAdminEmail(email) ? ('admin' as const) : ('customer' as const)
         };
-        const { data: inserted, error: insertError } = await supabase
+        const { data: inserted } = await supabase
           .from('users')
           .insert(newProfile)
           .select()
           .single();
-          
+
         if (inserted) {
           set({ profile: inserted });
         }
       }
     } catch (error) {
       console.error('Error fetching/creating user profile:', error);
+    } finally {
+      set({ isProfileLoading: false, loadedProfileUserId: id });
     }
   },
 }));
