@@ -467,9 +467,11 @@ export default function Layout() {
         </div>
       ) : null}
       <MobileBottomNav />
-      <Suspense fallback={null}>
-        <SalesNotification />
-      </Suspense>
+      {location.pathname !== '/admin' && (
+        <Suspense fallback={null}>
+          <SalesNotification />
+        </Suspense>
+      )}
       {(isCartOpen || mountDeferredUi) && (
         <Suspense fallback={null}>
           <CartDrawer />

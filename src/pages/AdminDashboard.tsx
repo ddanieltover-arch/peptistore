@@ -63,6 +63,7 @@ export default function AdminDashboard() {
   const [products, setProducts] = useState<any[]>([]);
   const [orders, setOrders] = useState<any[]>([]);
   const [ordersError, setOrdersError] = useState<string | null>(null);
+  const [ordersSource, setOrdersSource] = useState<'server' | 'client' | null>(null);
   const [productsError, setProductsError] = useState<string | null>(null);
   const [orderSearch, setOrderSearch] = useState('');
   const [orderStatusFilter, setOrderStatusFilter] = useState<string>('all');
@@ -174,7 +175,49 @@ export default function AdminDashboard() {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [orderDetail]);
 
-  const fetchAllOrders = async () => {
+  const getAdminAuthHeaders = async (): Promise<Record<string, string> | null> => {
+    try {
+      const { data } = await supabase.auth.getSession();
+      const token = data?.session?.access_token;
+      if (!token) return null;
+      return {
+        'Content-Type': 'application/json',
+        Accept: 'application/json',
+        Authorization: `Bearer ${token}`,
+      };
+    } catch {
+      return null;
+    }
+  };
+
+  const fetchAllOrders = async (): Promise<{
+    data: any[] | null;
+    error: { message: string } | null;
+    source: 'server' | 'client';
+  }> => {
+    const headers = await getAdminAuthHeaders();
+    if (headers) {
+      try {
+        const res = await fetch('/api/admin/orders', { method: 'GET', headers });
+        const contentType = res.headers.get('content-type') || '';
+        if (contentType.includes('application/json')) {
+          const body = await res.json();
+          if (res.ok && Array.isArray(body?.orders)) {
+            return { data: body.orders, error: null, source: 'server' };
+          }
+          if (res.status === 401 || res.status === 403 || res.status === 500) {
+            return {
+              data: null,
+              error: { message: body?.error || `Failed to load orders (${res.status})` },
+              source: 'server',
+            };
+          }
+        }
+      } catch {
+        // Fall back to direct Supabase query if server API is unavailable
+      }
+    }
+
     const PAGE_SIZE = 1000;
     const allRows: any[] = [];
     let from = 0;
@@ -186,7 +229,7 @@ export default function AdminDashboard() {
         .order('created_at', { ascending: false })
         .range(from, from + PAGE_SIZE - 1);
 
-      if (error) return { data: null, error };
+      if (error) return { data: null, error, source: 'client' };
       const batch = Array.isArray(data) ? data : [];
       allRows.push(...batch);
 
@@ -195,7 +238,57 @@ export default function AdminDashboard() {
       from += PAGE_SIZE;
     }
 
-    return { data: allRows, error: null };
+    return { data: allRows, error: null, source: 'client' };
+  };
+
+  const mutateOrder = async (
+    orderId: string | number,
+    patch: Record<string, unknown>,
+  ) => {
+    const headers = await getAdminAuthHeaders();
+    if (headers) {
+      try {
+        const res = await fetch(`/api/admin/orders/${encodeURIComponent(String(orderId))}`, {
+          method: 'PATCH',
+          headers,
+          body: JSON.stringify(patch),
+        });
+        const contentType = res.headers.get('content-type') || '';
+        if (contentType.includes('application/json')) {
+          const body = await res.json();
+          if (res.ok) return { error: null };
+          if (res.status !== 404 && res.status !== 503) {
+            return { error: { message: body?.error || `Order update failed (${res.status})` } };
+          }
+        }
+      } catch {
+        // Fall back to direct Supabase mutation
+      }
+    }
+    return supabase.from('orders').update(patch).eq('id', orderId);
+  };
+
+  const removeOrder = async (orderId: string | number) => {
+    const headers = await getAdminAuthHeaders();
+    if (headers) {
+      try {
+        const res = await fetch(`/api/admin/orders/${encodeURIComponent(String(orderId))}`, {
+          method: 'DELETE',
+          headers,
+        });
+        const contentType = res.headers.get('content-type') || '';
+        if (contentType.includes('application/json')) {
+          const body = await res.json();
+          if (res.ok) return { error: null };
+          if (res.status !== 404 && res.status !== 503) {
+            return { error: { message: body?.error || `Order delete failed (${res.status})` } };
+          }
+        }
+      } catch {
+        // Fall back to direct Supabase mutation
+      }
+    }
+    return supabase.from('orders').delete().eq('id', orderId);
   };
 
   const fetchData = async () => {
@@ -215,6 +308,7 @@ export default function AdminDashboard() {
       } else if (prodRes.data) {
         setProducts(prodRes.data);
       }
+      setOrdersSource(orderRes.source);
       if (orderRes.error) {
         console.error(orderRes.error);
         const msg = orderRes.error.message || 'Failed to load orders';
@@ -235,7 +329,7 @@ export default function AdminDashboard() {
 
   const updateOrderStatus = async (order: any, status: string) => {
     try {
-      const { error } = await supabase.from('orders').update({ status }).eq('id', order.id);
+      const { error } = await mutateOrder(order.id, { status });
       if (error) throw error;
 
       let emailFailed = false;
@@ -272,10 +366,7 @@ export default function AdminDashboard() {
   const saveOrderMeta = async (orderId: string) => {
     setIsSavingOrder(true);
     try {
-      const { error } = await supabase
-        .from('orders')
-        .update({ crypto_tx_hash: txidDraft.trim() || null })
-        .eq('id', orderId);
+      const { error } = await mutateOrder(orderId, { crypto_tx_hash: txidDraft.trim() || null });
       if (error) throw error;
       addToast(`Order #${shortId(orderId)} metadata updated`, "success");
       fetchData();
@@ -320,15 +411,12 @@ export default function AdminDashboard() {
         postalCode: orderDraft.postalCode,
       };
       const totalNum = parseFloat(orderDraft.total_amount);
-      const { error } = await supabase
-        .from('orders')
-        .update({
-          status: orderDraft.status,
-          crypto_tx_hash: orderDraft.crypto_tx_hash.trim() || null,
-          total_amount: Number.isFinite(totalNum) ? totalNum : orderDetail.total_amount,
-          shipping_address,
-        })
-        .eq('id', orderDetail.id);
+      const { error } = await mutateOrder(orderDetail.id, {
+        status: orderDraft.status,
+        crypto_tx_hash: orderDraft.crypto_tx_hash.trim() || null,
+        total_amount: Number.isFinite(totalNum) ? totalNum : orderDetail.total_amount,
+        shipping_address,
+      });
       if (error) throw error;
 
       let emailFailed = false;
@@ -358,7 +446,7 @@ export default function AdminDashboard() {
   const deleteOrder = async (orderId: string) => {
     if (!confirm('Permanently delete this order? This cannot be undone.')) return;
     try {
-      const { error } = await supabase.from('orders').delete().eq('id', orderId);
+      const { error } = await removeOrder(orderId);
       if (error) throw error;
       addToast('Order deleted', 'success');
       if (orderDetail?.id === orderId) setOrderDetail(null);
@@ -882,10 +970,12 @@ export default function AdminDashboard() {
                           {orders.length === 0 ? (
                             <>
                               <p className="text-sm font-bold text-gray-700">No orders found</p>
-                              <p className="text-xs text-gray-500 mt-1">
+                              <p className="text-xs text-gray-500 mt-1 max-w-md mx-auto">
                                 {ordersError
                                   ? 'Resolve the error above and click Retry.'
-                                  : 'Completed checkouts will appear here.'}
+                                  : ordersSource === 'client'
+                                    ? 'This view fell back to a browser query, which Supabase RLS may filter. Ensure SUPABASE_SERVICE_ROLE_KEY is available to the server or apply server/migrations/003_admin_rls_orders_products.sql in Supabase.'
+                                    : 'Completed checkouts will appear here.'}
                               </p>
                             </>
                           ) : (

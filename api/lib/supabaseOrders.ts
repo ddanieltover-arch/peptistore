@@ -1,5 +1,5 @@
 export async function fetchOrderById(orderId: string): Promise<Record<string, any> | null> {
-  const url = process.env.SUPABASE_URL;
+  const url = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) throw new Error('SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY is not configured');
 
@@ -21,7 +21,7 @@ export async function fetchOrderById(orderId: string): Promise<Record<string, an
 }
 
 export async function patchOrderShippingAddress(orderId: string, shipping_address: Record<string, unknown>) {
-  const url = process.env.SUPABASE_URL;
+  const url = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) throw new Error('SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY is not configured');
 
@@ -42,7 +42,7 @@ export async function patchOrderShippingAddress(orderId: string, shipping_addres
 }
 
 export async function patchOrderStatus(orderId: string, status: string) {
-  const url = process.env.SUPABASE_URL;
+  const url = process.env.SUPABASE_URL || process.env.VITE_SUPABASE_URL;
   const key = process.env.SUPABASE_SERVICE_ROLE_KEY;
   if (!url || !key) throw new Error('SUPABASE_URL or SUPABASE_SERVICE_ROLE_KEY is not configured');
 
