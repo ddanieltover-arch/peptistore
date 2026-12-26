@@ -10,6 +10,10 @@
   },
   "rewrites": [
     {
+      "source": "/api/admin/orders/:id",
+      "destination": "/api/admin/orders?id=:id"
+    },
+    {
       "source": "/product-feed.xml",
       "destination": "/api/product-feed"
     },

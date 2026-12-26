@@ -10,7 +10,7 @@ import {
   getSupabaseServerConfig,
   updateOrderInSupabase,
   verifyAdminToken,
-} from './api/lib/adminOrders.ts';
+} from './api/_lib/adminOrders.ts';
 
 dotenv.config();
 
