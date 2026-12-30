@@ -1,6 +1,6 @@
 {
   "mode": "provided",
-  "keywordsHash": "0e8f6442260bc76ed5e8295ea734f2e454d1c7f1b67cf516dbe877d2c6791bf3",
+  "keywordsHash": "ee9a3157ccda7f294ba4e337e21ab26ef4aaa326f5a4747e299fa67d07b69caf",
   "pages": {
     "/": {
       "breadcrumbs": [
@@ -39,16 +39,16 @@
           "anchor": "peptide calculator uk"
         },
         {
-          "to": "/product/epo",
-          "anchor": "epo peptide"
+          "to": "/product/dsip",
+          "anchor": "dsip peptide uk"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "hgh fragment 176-191"
+          "to": "/product/epithalon",
+          "anchor": "epithalon"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "igf-1 des"
+          "to": "/product/follistatin",
+          "anchor": "follistatin"
         }
       ],
       "related": [
@@ -66,7 +66,7 @@
         },
         {
           "to": "/product/glutathione",
-          "anchor": "Glutathione"
+          "anchor": "glutathione peptide"
         },
         {
           "to": "/product/gonadorelin-acetate",
@@ -129,16 +129,16 @@
           "anchor": "research peptides faq"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "to": "/product/tirzepatide",
+          "anchor": "tirzepatide"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide peptide uk"
+          "to": "/product/ace-031",
+          "anchor": "ace 031 peptide"
         },
         {
-          "to": "/product/semax",
-          "anchor": "peptides semax"
+          "to": "/product/adipotide",
+          "anchor": "adipotide peptide"
         }
       ],
       "related": [
@@ -156,11 +156,11 @@
         },
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "adamax"
         },
         {
-          "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
         }
       ],
       "outbound": [
@@ -219,16 +219,16 @@
           "anchor": "peptide reconstitution calculator"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "glow peptide"
+          "to": "/product/tesamorelin",
+          "anchor": "tesamorelin peptide"
         },
         {
-          "to": "/product/bpc-tb-blend-powder",
-          "anchor": "bpc157 tb500"
+          "to": "/product/testagen",
+          "anchor": "testagen"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
+          "to": "/product/thymalin",
+          "anchor": "thymalin"
         }
       ],
       "related": [
@@ -250,7 +250,7 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -309,16 +309,16 @@
           "anchor": "peptide calculator uk"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/pt-141",
+          "anchor": "pt141 peptide"
         },
         {
           "to": "/product/retatrutide",
-          "anchor": "retatrutide uk peptides"
+          "anchor": "buy retatrutide uk"
         },
         {
           "to": "/product/semaglutide",
-          "anchor": "semaglutide research peptide"
+          "anchor": "semaglutide peptide uk"
         }
       ],
       "related": [
@@ -336,11 +336,11 @@
         },
         {
           "to": "/product/epo",
-          "anchor": "EPO research compound UK"
+          "anchor": "epo peptide"
         },
         {
           "to": "/product/follistatin",
-          "anchor": "follistatin"
+          "anchor": "follistatin 344"
         }
       ],
       "outbound": [
@@ -399,16 +399,16 @@
           "anchor": "research dilution calculator"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin 344"
+          "to": "/product/tb500-thymosin-beta-4-acetate",
+          "anchor": "buy tb500"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/pe-22-28",
+          "anchor": "pe 22-28 peptide"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 lr3"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
         }
       ],
       "related": [
@@ -430,7 +430,7 @@
         },
         {
           "to": "/product/p21",
-          "anchor": "P21"
+          "anchor": "p21 peptide"
         }
       ],
       "outbound": [
@@ -489,16 +489,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "dsip peptide uk"
+          "to": "/product/mgf",
+          "anchor": "mgf peptide"
         },
         {
-          "to": "/product/epo",
-          "anchor": "EPO laboratory listing"
+          "to": "/product/p21",
+          "anchor": "po21"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "fragment 176-191 10mg"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf"
         }
       ],
       "related": [
@@ -579,16 +579,16 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "HGH Frag 176-191 research peptide"
+          "to": "/product/ghrp-2-acetate",
+          "anchor": "buy ghrp 2"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF-1 DES research listing"
+          "to": "/product/glutathione",
+          "anchor": "l-glutathione research peptide uk"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "mazdutide"
+          "to": "/product/igf-1-lr3",
+          "anchor": "igf-1 lr3"
         }
       ],
       "related": [
@@ -609,8 +609,8 @@
           "anchor": "HGH 191AA (Somatropin)"
         },
         {
-          "to": "/product/hmg",
-          "anchor": "HMG"
+          "to": "/product/hgh-fragment-176-191",
+          "anchor": "hgh fragment 176-191"
         }
       ],
       "outbound": [
@@ -669,16 +669,16 @@
           "anchor": "peptide calculator"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide"
+          "to": "/product/kpv",
+          "anchor": "kpv peptide"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "cjc 1295 dac"
+          "to": "/product/mots-c",
+          "anchor": "mots c peptide"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "DSIP research peptide"
+          "to": "/product/nad",
+          "anchor": "nad peptide"
         }
       ],
       "related": [
@@ -699,8 +699,8 @@
           "anchor": "N-Acetyl Epitalon Amidate"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD+ research compound"
+          "to": "/product/oxytocin-acetate",
+          "anchor": "Oxytocin Acetate"
         }
       ],
       "outbound": [
@@ -759,16 +759,16 @@
           "anchor": "peptide calculator"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "sermorelin acetate"
+          "to": "/product/ghrp-6-acetate",
+          "anchor": "ghrp6"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "to": "/product/hexarelin-acetate",
+          "anchor": "hexarelin"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water"
+          "to": "/product/hgh-fragment-176-191",
+          "anchor": "fragment 176-191 10mg"
         }
       ],
       "related": [
@@ -786,7 +786,7 @@
         },
         {
           "to": "/product/foxo4-dri",
-          "anchor": "FOXO4-DRI"
+          "anchor": "foxo4-dri"
         },
         {
           "to": "/product/gdf-8-myostatin",
@@ -849,22 +849,22 @@
           "anchor": "UK peptide delivery protocols"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide uk buy"
+          "to": "/product/ghrp-6-acetate",
+          "anchor": "ghrp - 6"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "buy semaglutide peptide uk"
+          "to": "/product/hexarelin-acetate",
+          "anchor": "hexarelin acetate research peptide"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax research peptide"
+          "to": "/product/hgh-fragment-176-191",
+          "anchor": "HGH Frag 176-191 research peptide"
         }
       ],
       "related": [
         {
           "to": "/faq",
-          "anchor": "UK peptide ordering FAQ"
+          "anchor": "can you buy peptides in the uk"
         },
         {
           "to": "/about-us",
@@ -916,7 +916,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -939,16 +939,16 @@
           "anchor": "peptide calculator uk"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax UK listing"
+          "to": "/product/selank",
+          "anchor": "selank uk"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "testagen"
+          "to": "/product/sermorelin-acetate",
+          "anchor": "sermorelin acetate"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide research peptide uk"
+          "to": "/product/tb500-thymosin-beta-4-acetate",
+          "anchor": "tb500 5mg"
         }
       ],
       "related": [
@@ -966,7 +966,7 @@
         },
         {
           "to": "/product/mazdutide",
-          "anchor": "Mazdutide research peptide UK"
+          "anchor": "mazdutide"
         },
         {
           "to": "/product/melatonin",
@@ -1022,23 +1022,23 @@
         },
         {
           "to": "/faq",
-          "anchor": "peptide storage and shipping FAQ"
+          "anchor": "UK peptide ordering FAQ"
         },
         {
           "to": "/about-us",
           "anchor": "lab peptides uk"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "CJC-1295 with DAC peptide"
-        },
-        {
-          "to": "/product/dsip",
-          "anchor": "Delta sleep-inducing peptide UK"
-        },
-        {
           "to": "/product/epo",
-          "anchor": "epo peptide"
+          "anchor": "EPO research compound UK"
+        },
+        {
+          "to": "/product/foxo4-dri",
+          "anchor": "fox04 peptide"
+        },
+        {
+          "to": "/product/ghrp-6-acetate",
+          "anchor": "ghrp-6 acetate uk"
         }
       ],
       "related": [
@@ -1056,7 +1056,7 @@
         },
         {
           "to": "/product/cjc-1295-without-dac",
-          "anchor": "CJC-1295 (Without DAC)"
+          "anchor": "cjc 1295 no dac"
         },
         {
           "to": "/product/dermorphin",
@@ -1096,7 +1096,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides for sale"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -1119,16 +1119,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "GHK-Cu BPC-157 TB-500 blend"
-        },
-        {
           "to": "/product/bpc-tb-blend-powder",
-          "anchor": "BPC-157 TB-500 blend"
+          "anchor": "bpc157 tb500"
         },
         {
           "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 No DAC Ipamorelin blend"
+          "anchor": "cjc 1295 ipamorelin"
+        },
+        {
+          "to": "/product/cjc-1295-without-dac",
+          "anchor": "cjc no dac"
         }
       ],
       "related": [
@@ -1138,7 +1138,7 @@
         },
         {
           "to": "/faq",
-          "anchor": "peptide storage and shipping FAQ"
+          "anchor": "UK peptide ordering FAQ"
         },
         {
           "to": "/contact",
@@ -1146,7 +1146,7 @@
         },
         {
           "to": "/product/cagrilintide",
-          "anchor": "Cagrilintide"
+          "anchor": "cagrilintide peptides"
         },
         {
           "to": "/product/cagrilintide-semaglutide-blend",
@@ -1186,7 +1186,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -1209,16 +1209,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "to": "/product/ara-290",
+          "anchor": "ara 290 peptide"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "hospira bacteriostatic water"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide research peptide uk"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "bpc 157 uk"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "cjc 1295 dac"
         }
       ],
       "related": [
@@ -1236,7 +1236,7 @@
         },
         {
           "to": "/product/tesamorelin",
-          "anchor": "Tesamorelin"
+          "anchor": "tesamorelin uk"
         },
         {
           "to": "/product/testagen",
@@ -1299,16 +1299,16 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 Ipamorelin UK"
+          "to": "/product/kisspeptin-10",
+          "anchor": "kisspeptin-10"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "Follistatin research peptide UK"
+          "to": "/product/mazdutide",
+          "anchor": "Mazdutide research peptide UK"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "ghrp-2"
+          "to": "/product/mgf",
+          "anchor": "mechano growth factor research peptide"
         }
       ],
       "related": [
@@ -1322,7 +1322,7 @@
         },
         {
           "to": "/faq",
-          "anchor": "UK peptide ordering FAQ"
+          "anchor": "peptide storage and shipping FAQ"
         },
         {
           "to": "/product/hcg",
@@ -1330,7 +1330,7 @@
         },
         {
           "to": "/product/hexarelin-acetate",
-          "anchor": "Hexarelin Acetate"
+          "anchor": "hexarelin uk"
         }
       ],
       "outbound": [
@@ -1366,7 +1366,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "peptides for sale"
         },
         {
           "to": "/categories",
@@ -1389,16 +1389,16 @@
           "anchor": "peptide reconstitution calculator"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF DES peptide UK"
+          "to": "/product/ghrp-2-acetate",
+          "anchor": "ghrp-2"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide 10mg listing"
+          "to": "/product/glutathione",
+          "anchor": "glutathione vial uk"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin research peptide UK"
+          "to": "/product/igf-1-lr3",
+          "anchor": "igf-1 peptide"
         }
       ],
       "related": [
@@ -1416,11 +1416,11 @@
         },
         {
           "to": "/product/ara-290",
-          "anchor": "Ara-290"
+          "anchor": "ara 290"
         },
         {
           "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water UK lab supply"
+          "anchor": "bacteriostatic water"
         }
       ],
       "outbound": [
@@ -1483,34 +1483,34 @@
           "anchor": "peptide calculator uk"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 peptide"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf peptide"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "to": "/product/pnc-27",
+          "anchor": "pnc 27 peptide"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD research listing UK"
+          "to": "/product/selank",
+          "anchor": "selank peptide uk"
         }
       ],
       "related": [
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         },
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "adamax peptide uk"
         },
         {
           "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "ftpp adipotide uk"
         },
         {
           "to": "/product/ahk-cu",
-          "anchor": "AHK-CU"
+          "anchor": "ahk-cu copper peptide"
         },
         {
           "to": "/product/aicar",
@@ -1550,7 +1550,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "buy peptides uk"
         },
         {
           "to": "/categories",
@@ -1573,34 +1573,34 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
+          "to": "/product/bacteriostatic-water",
+          "anchor": "bac water"
+        },
+        {
           "to": "/product/bpc-157",
-          "anchor": "BPC-157 research peptide"
+          "anchor": "bpc 157 uk"
         },
         {
           "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "Glow research blend 70mg"
-        },
-        {
-          "to": "/product/bpc-tb-blend-powder",
-          "anchor": "BPC + TB research blend"
+          "anchor": "glow peptide"
         }
       ],
       "related": [
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "adamax 5mg"
         },
         {
           "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "adipotide research peptide"
         },
         {
           "to": "/product/ahk-cu",
-          "anchor": "AHK-CU"
+          "anchor": "ahk cu uk"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/aicar",
@@ -1640,7 +1640,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "buy peptides uk"
         },
         {
           "to": "/categories",
@@ -1664,25 +1664,25 @@
         },
         {
           "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
+          "anchor": "CJC-1295 No DAC Ipamorelin blend"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin"
+          "to": "/product/cjc-1295-without-dac",
+          "anchor": "cjc-1295 without dac uk"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "GHRP-2 acetate research peptide"
+          "to": "/product/dsip",
+          "anchor": "dsip"
         }
       ],
       "related": [
         {
           "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "adipotide peptide"
         },
         {
           "to": "/product/ahk-cu",
-          "anchor": "AHK-CU"
+          "anchor": "ahk cu"
         },
         {
           "to": "/product/aicar",
@@ -1690,11 +1690,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -1753,22 +1753,22 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin 344"
+          "to": "/product/testagen",
+          "anchor": "Testagen bioregulator peptide"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/thymalin",
+          "anchor": "thymalin peptide"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "IGF-1 LR3 research peptide"
+          "to": "/product/thymosin-alpha-1",
+          "anchor": "thymosin alpha 1"
         }
       ],
       "related": [
         {
           "to": "/product/ahk-cu",
-          "anchor": "AHK-CU"
+          "anchor": "ahk-cu copper peptide"
         },
         {
           "to": "/product/aicar",
@@ -1780,11 +1780,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -1820,7 +1820,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "buy research peptides uk"
         },
         {
           "to": "/categories",
@@ -1840,19 +1840,19 @@
         },
         {
           "to": "/faq",
-          "anchor": "peptide storage and shipping FAQ"
+          "anchor": "can you buy peptides in the uk"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "CJC-1295 DAC research UK"
+          "to": "/product/epithalon",
+          "anchor": "epitalon peptide"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "dsip peptide uk"
+          "to": "/product/follistatin",
+          "anchor": "Follistatin research peptide UK"
         },
         {
-          "to": "/product/epo",
-          "anchor": "EPO research compound UK"
+          "to": "/product/ghk-cu",
+          "anchor": "ghk-cu peptide"
         }
       ],
       "related": [
@@ -1866,15 +1866,15 @@
         },
         {
           "to": "/product/aod9604",
-          "anchor": "AOD9604"
+          "anchor": "aod-9604"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -1933,16 +1933,16 @@
           "anchor": "peptide calculator"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water"
+          "to": "/product/tirzepatide",
+          "anchor": "tirzepatide research peptide uk"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC 157 acetate UK"
+          "to": "/product/ace-031",
+          "anchor": "ace-031 peptide"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "glow peptide"
+          "to": "/product/adipotide",
+          "anchor": "ftpp adipotide uk"
         }
       ],
       "related": [
@@ -1952,19 +1952,19 @@
         },
         {
           "to": "/product/aod9604",
-          "anchor": "AOD9604"
+          "anchor": "aod9604 peptide"
         },
         {
           "to": "/product/ara-290",
-          "anchor": "Ara-290"
+          "anchor": "ara290"
         },
         {
           "to": "/product/5-amino-1mq",
           "anchor": "5-Amino-1MQ UK"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/adamax",
+          "anchor": "adamax"
         }
       ],
       "outbound": [
@@ -2000,7 +2000,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "peptides buy uk"
         },
         {
           "to": "/categories",
@@ -2023,38 +2023,38 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin acetate listing"
+          "to": "/product/semax",
+          "anchor": "semax"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "to": "/product/tesamorelin",
+          "anchor": "tesa peptide"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "hospira bacteriostatic water"
+          "to": "/product/testagen",
+          "anchor": "testagen"
         }
       ],
       "related": [
         {
           "to": "/product/aod9604",
-          "anchor": "AOD9604"
+          "anchor": "aod-9604 peptide"
         },
         {
           "to": "/product/ara-290",
-          "anchor": "Ara-290"
+          "anchor": "ara 290 peptide"
+        },
+        {
+          "to": "/product/bacteriostatic-water",
+          "anchor": "bac water for peptides"
+        },
+        {
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
-        },
-        {
-          "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -2090,7 +2090,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides for sale"
+          "anchor": "where to buy peptides uk"
         },
         {
           "to": "/categories",
@@ -2113,22 +2113,22 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "ghrp-2"
+          "to": "/product/p21",
+          "anchor": "p21 research peptide uk"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 lr3"
+          "to": "/product/peg-mgf",
+          "anchor": "peg-mgf uk"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV tripeptide research"
+          "to": "/product/pnc-27",
+          "anchor": "pnc 27"
         }
       ],
       "related": [
         {
           "to": "/product/ara-290",
-          "anchor": "Ara-290"
+          "anchor": "ara 290"
         },
         {
           "to": "/product/bacteriostatic-water",
@@ -2140,11 +2140,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -2203,16 +2203,16 @@
           "anchor": "peptide information uk"
         },
         {
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
+        },
+        {
+          "to": "/product/aod9604",
+          "anchor": "aod-9604"
+        },
+        {
           "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water UK lab supply"
-        },
-        {
-          "to": "/product/bpc-157",
-          "anchor": "bpc 157 uk"
-        },
-        {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "GHK-Cu BPC-157 TB-500 blend"
+          "anchor": "bac water uk"
         }
       ],
       "related": [
@@ -2221,20 +2221,20 @@
           "anchor": "Botulinum Toxin (100iu)"
         },
         {
+          "to": "/product/bpc-157",
+          "anchor": "BPC-157 research peptide"
+        },
+        {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         },
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
-        },
-        {
-          "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "adamax peptide uk"
         }
       ],
       "outbound": [
@@ -2270,7 +2270,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -2293,16 +2293,16 @@
           "anchor": "UK peptide ordering FAQ"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV research listing UK"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "CJC-1295 with DAC peptide"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/epo",
+          "anchor": "EPO laboratory listing"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "to": "/product/foxo4-dri",
+          "anchor": "fox04-dri"
         }
       ],
       "related": [
@@ -2312,19 +2312,19 @@
         },
         {
           "to": "/product/bpc-157",
-          "anchor": "BPC-157 research peptide"
+          "anchor": "BPC 157 acetate UK"
         },
         {
           "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "glow peptide"
+          "anchor": "GHK-Cu BPC-157 TB-500 blend"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -2383,16 +2383,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 peptide"
+          "to": "/product/kpv",
+          "anchor": "KPV tripeptide research"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "to": "/product/mots-c",
+          "anchor": "mots-c"
         },
         {
           "to": "/product/nad",
-          "anchor": "NAD+ research compound"
+          "anchor": "buy nad+"
         }
       ],
       "related": [
@@ -2410,11 +2410,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -2450,7 +2450,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -2473,22 +2473,22 @@
           "anchor": "research peptides faq"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV tripeptide research"
+          "to": "/product/hexarelin-acetate",
+          "anchor": "hexarelin"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/hgh-fragment-176-191",
+          "anchor": "hgh fragment 176-191"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide for sale uk"
+          "to": "/product/igf-des",
+          "anchor": "igf-1 des"
         }
       ],
       "related": [
         {
           "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "Glow research blend 70mg"
+          "anchor": "glow peptide"
         },
         {
           "to": "/product/bpc-157-ghk-cu-tb500-kpv-blend-80mg",
@@ -2496,15 +2496,15 @@
         },
         {
           "to": "/product/bpc-tb-blend-powder",
-          "anchor": "bpc157 tb500"
+          "anchor": "BPC-157 TB-500 blend"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -2540,7 +2540,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -2563,16 +2563,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide peptide uk"
+          "to": "/product/thymosin-alpha-1",
+          "anchor": "alpha 1 thymosin"
         },
         {
-          "to": "/product/semax",
-          "anchor": "peptides semax"
+          "to": "/product/tirzepatide",
+          "anchor": "tirzepatide peptide uk"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "Testagen bioregulator peptide"
+          "to": "/product/ace-031",
+          "anchor": "ace 031 peptide"
         }
       ],
       "related": [
@@ -2582,19 +2582,19 @@
         },
         {
           "to": "/product/bpc-tb-blend-powder",
-          "anchor": "BPC-157 TB-500 blend"
+          "anchor": "BPC + TB research blend"
         },
         {
           "to": "/product/cagrilintide",
-          "anchor": "Cagrilintide"
+          "anchor": "cagrilintide 5mg"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/adamax",
+          "anchor": "adamax"
         }
       ],
       "outbound": [
@@ -2653,16 +2653,16 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "DSIP research peptide"
+          "to": "/product/selank",
+          "anchor": "selank research peptide"
         },
         {
-          "to": "/product/epo",
-          "anchor": "epo peptide"
+          "to": "/product/sermorelin-acetate",
+          "anchor": "Sermorelin research peptide UK"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "hgh fragment 176-191"
+          "to": "/product/tb500-thymosin-beta-4-acetate",
+          "anchor": "buy tb 500"
         }
       ],
       "related": [
@@ -2672,7 +2672,7 @@
         },
         {
           "to": "/product/cagrilintide",
-          "anchor": "Cagrilintide"
+          "anchor": "cagrilintide peptides"
         },
         {
           "to": "/product/cagrilintide-semaglutide-blend",
@@ -2680,11 +2680,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -2720,7 +2720,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -2743,23 +2743,19 @@
           "anchor": "UK peptide delivery protocols"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide research peptide"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide research peptide uk"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax research peptide"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "CJC-1295 DAC research UK"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "testagen"
+          "to": "/product/epo",
+          "anchor": "epo peptide"
         }
       ],
       "related": [
-        {
-          "to": "/product/cagrilintide",
-          "anchor": "Cagrilintide"
-        },
         {
           "to": "/product/cagrilintide-semaglutide-blend",
           "anchor": "Cagrilintide + Semaglutide Blend"
@@ -2770,11 +2766,15 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
+        },
+        {
+          "to": "/product/adamax",
+          "anchor": "adamax 5mg"
         }
       ],
       "outbound": [
@@ -2833,16 +2833,16 @@
           "anchor": "oxford peptides"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "fragment 176-191 10mg"
+          "to": "/product/ipamorelin",
+          "anchor": "ipamorelin uk"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "igf-1 des"
+          "to": "/product/kpv",
+          "anchor": "KPV research listing UK"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "mazdutide"
+          "to": "/product/mots-c",
+          "anchor": "mots c peptide uk"
         }
       ],
       "related": [
@@ -2856,7 +2856,7 @@
         },
         {
           "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 No DAC Ipamorelin blend"
+          "anchor": "CJC-1295 Ipamorelin UK"
         },
         {
           "to": "/product/5-amino-1mq",
@@ -2864,7 +2864,7 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -2900,7 +2900,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "peptides for sale"
         },
         {
           "to": "/categories",
@@ -2923,16 +2923,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
+          "anchor": "GHK-Cu BPC-157 TB-500 blend"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water UK lab supply"
+          "to": "/product/bpc-tb-blend-powder",
+          "anchor": "BPC-157 TB-500 blend"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC 157 acetate UK"
+          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
+          "anchor": "cjc 1295 ipamorelin"
         }
       ],
       "related": [
@@ -2941,20 +2941,20 @@
           "anchor": "Cerebrolysin"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
-        },
-        {
           "to": "/product/cjc-1295-with-dac",
           "anchor": "cjc 1295 dac"
         },
         {
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
+        },
+        {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         },
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "adamax 5mg"
         }
       ],
       "outbound": [
@@ -2990,7 +2990,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "buy peptides uk"
         },
         {
           "to": "/categories",
@@ -3013,22 +3013,22 @@
           "anchor": "peptide information uk"
         },
         {
+          "to": "/product/mots-c",
+          "anchor": "mots c peptide"
+        },
+        {
           "to": "/product/nad",
-          "anchor": "NAD research listing UK"
+          "anchor": "buy nad"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
-        },
-        {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide peptide uk"
+          "to": "/product/pinealon",
+          "anchor": "pinealon peptide"
         }
       ],
       "related": [
         {
           "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 Ipamorelin UK"
+          "anchor": "CJC-1295 No DAC Ipamorelin blend"
         },
         {
           "to": "/product/cjc-1295-with-dac",
@@ -3036,15 +3036,15 @@
         },
         {
           "to": "/product/cjc-1295-without-dac",
-          "anchor": "CJC-1295 (Without DAC)"
+          "anchor": "cjc 1295 no dac"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -3103,16 +3103,16 @@
           "anchor": "uk peptide lab"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD research listing UK"
+          "to": "/product/epo",
+          "anchor": "EPO research compound UK"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "research peptides uk retatrutide"
+          "to": "/product/foxo4-dri",
+          "anchor": "foxo4-dri"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "buy semaglutide peptide uk"
+          "to": "/product/ghrp-6-acetate",
+          "anchor": "ghrp6"
         }
       ],
       "related": [
@@ -3122,7 +3122,7 @@
         },
         {
           "to": "/product/cjc-1295-without-dac",
-          "anchor": "CJC-1295 (Without DAC)"
+          "anchor": "cjc no dac"
         },
         {
           "to": "/product/dermorphin",
@@ -3130,11 +3130,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -3170,7 +3170,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides for sale"
+          "anchor": "buy research peptides uk"
         },
         {
           "to": "/categories",
@@ -3193,22 +3193,22 @@
           "anchor": "uk peptide lab"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/selank",
+          "anchor": "selank uk"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 lr3"
+          "to": "/product/sermorelin-acetate",
+          "anchor": "Sermorelin acetate listing"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "to": "/product/tb500-thymosin-beta-4-acetate",
+          "anchor": "buy tb500"
         }
       ],
       "related": [
         {
           "to": "/product/cjc-1295-without-dac",
-          "anchor": "CJC-1295 (Without DAC)"
+          "anchor": "cjc 1295 no dac"
         },
         {
           "to": "/product/dermorphin",
@@ -3216,15 +3216,15 @@
         },
         {
           "to": "/product/dsip",
-          "anchor": "dsip peptide uk"
+          "anchor": "dsip delta sleep-inducing peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -3283,16 +3283,16 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "sermorelin acetate"
+          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
+          "anchor": "glow peptide"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "to": "/product/bpc-tb-blend-powder",
+          "anchor": "bpc157 tb500"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water"
+          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
+          "anchor": "cjc 1295 ipamorelin"
         }
       ],
       "related": [
@@ -3302,19 +3302,19 @@
         },
         {
           "to": "/product/dsip",
-          "anchor": "Delta sleep-inducing peptide UK"
+          "anchor": "dsip peptide uk"
         },
         {
           "to": "/product/epithalon",
-          "anchor": "Epithalon"
+          "anchor": "epithalon peptide"
+        },
+        {
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -3350,7 +3350,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "peptides buy uk"
         },
         {
           "to": "/categories",
@@ -3373,38 +3373,38 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "GHRP-2 acetate research peptide"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "IGF-1 LR3 research peptide"
+          "to": "/product/pnc-27",
+          "anchor": "pnc-27 research peptide"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV research listing UK"
+          "to": "/product/selank",
+          "anchor": "selank peptide uk"
         }
       ],
       "related": [
         {
           "to": "/product/dsip",
-          "anchor": "Delta sleep-inducing peptide UK"
+          "anchor": "DSIP research peptide"
         },
         {
           "to": "/product/epithalon",
-          "anchor": "Epithalon"
+          "anchor": "epithalon"
         },
         {
           "to": "/product/epo",
-          "anchor": "EPO laboratory listing"
+          "anchor": "epo peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -3440,7 +3440,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "peptides buy uk"
         },
         {
           "to": "/categories",
@@ -3463,26 +3463,22 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "GHRP-2 acetate research peptide"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide peptides"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "IGF-1 LR3 research peptide"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "CJC-1295 DAC research UK"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV research listing UK"
+          "to": "/product/epo",
+          "anchor": "EPO laboratory listing"
         }
       ],
       "related": [
         {
           "to": "/product/epithalon",
-          "anchor": "Epithalon"
-        },
-        {
-          "to": "/product/epo",
-          "anchor": "EPO laboratory listing"
+          "anchor": "epitalon peptide uk"
         },
         {
           "to": "/product/follistatin",
@@ -3490,11 +3486,15 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
+        },
+        {
+          "to": "/product/adamax",
+          "anchor": "adamax"
         }
       ],
       "outbound": [
@@ -3553,38 +3553,38 @@
           "anchor": "peptide calculator uk"
         },
         {
+          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
+          "anchor": "Glow research blend 70mg"
+        },
+        {
           "to": "/product/bpc-tb-blend-powder",
           "anchor": "BPC + TB research blend"
         },
         {
           "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
           "anchor": "CJC-1295 Ipamorelin UK"
-        },
-        {
-          "to": "/product/follistatin",
-          "anchor": "Follistatin research peptide UK"
         }
       ],
       "related": [
         {
           "to": "/product/epo",
-          "anchor": "epo peptide"
+          "anchor": "EPO laboratory listing"
+        },
+        {
+          "to": "/product/follistatin",
+          "anchor": "follistatin 344"
         },
         {
           "to": "/product/foxo4-dri",
-          "anchor": "FOXO4-DRI"
+          "anchor": "fox04 peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -3620,7 +3620,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "where to buy peptides uk"
         },
         {
           "to": "/categories",
@@ -3643,38 +3643,38 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "hgh fragment 176-191"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5 amino 1mq"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF-1 DES research listing"
+          "to": "/product/adamax",
+          "anchor": "adamax peptide uk"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide research peptide UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu uk"
         }
       ],
       "related": [
         {
           "to": "/product/follistatin",
-          "anchor": "Follistatin research peptide UK"
+          "anchor": "follistatin"
         },
         {
           "to": "/product/foxo4-dri",
-          "anchor": "FOXO4-DRI"
+          "anchor": "foxo4-dri"
         },
         {
           "to": "/product/gdf-8-myostatin",
           "anchor": "GDF-8 (Myostatin)"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "to": "/product/ace-031",
+          "anchor": "ace 031 peptide"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/adipotide",
+          "anchor": "adipotide peptide"
         }
       ],
       "outbound": [
@@ -3733,22 +3733,22 @@
           "anchor": "UK peptide technical support"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "dsip peptide uk"
+          "to": "/product/pinealon",
+          "anchor": "pinealon research peptide uk"
         },
         {
-          "to": "/product/epo",
-          "anchor": "EPO research compound UK"
+          "to": "/product/pt-141",
+          "anchor": "pt 141 uk"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "HGH Frag 176-191 research peptide"
+          "to": "/product/retatrutide",
+          "anchor": "retatrutide uk peptides"
         }
       ],
       "related": [
         {
           "to": "/product/foxo4-dri",
-          "anchor": "FOXO4-DRI"
+          "anchor": "fox04-dri"
         },
         {
           "to": "/product/gdf-8-myostatin",
@@ -3756,7 +3756,7 @@
         },
         {
           "to": "/product/ghk-cu",
-          "anchor": "GHK-CU"
+          "anchor": "ghkcu"
         },
         {
           "to": "/product/5-amino-1mq",
@@ -3764,7 +3764,7 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -3800,7 +3800,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -3823,16 +3823,16 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/igf-1-lr3",
+          "anchor": "IGF-1 LR3 research peptide"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "research peptides uk retatrutide"
+          "to": "/product/ipamorelin",
+          "anchor": "buy ipamorelin"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "buy semaglutide peptide uk"
+          "to": "/product/kpv",
+          "anchor": "kpv peptide"
         }
       ],
       "related": [
@@ -3842,19 +3842,19 @@
         },
         {
           "to": "/product/ghk-cu",
-          "anchor": "GHK-CU"
+          "anchor": "ghk-cu peptide uk"
         },
         {
           "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "anchor": "GHRP-2 acetate research peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -3890,7 +3890,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -3913,38 +3913,38 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/epo",
-          "anchor": "epo peptide"
+          "to": "/product/epithalon",
+          "anchor": "epithalon"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "HGH Frag 176-191 research peptide"
+          "to": "/product/follistatin",
+          "anchor": "Follistatin research peptide UK"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "igf-1 des"
+          "to": "/product/ghk-cu",
+          "anchor": "ghk-cu peptide"
         }
       ],
       "related": [
         {
-          "to": "/product/ghk-cu",
-          "anchor": "GHK-CU"
-        },
-        {
           "to": "/product/ghrp-2-acetate",
-          "anchor": "ghrp-2"
+          "anchor": "buy ghrp 2"
         },
         {
           "to": "/product/ghrp-6-acetate",
-          "anchor": "GHRP-6 Acetate"
+          "anchor": "ghrp - 6"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
+        },
+        {
+          "to": "/product/adamax",
+          "anchor": "adamax"
         }
       ],
       "outbound": [
@@ -4003,38 +4003,38 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "to": "/product/ara-290",
+          "anchor": "ara 290 peptide"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "hospira bacteriostatic water"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide 5mg"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC 157 acetate UK"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "CJC-1295 DAC research UK"
         }
       ],
       "related": [
         {
           "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "anchor": "ghrp-2"
         },
         {
           "to": "/product/ghrp-6-acetate",
-          "anchor": "GHRP-6 Acetate"
+          "anchor": "ghrp6"
         },
         {
           "to": "/product/glp-1-5mg-vial",
           "anchor": "GLP-1 (5mg/vial)"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "to": "/product/ace-031",
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -4070,7 +4070,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -4093,22 +4093,22 @@
           "anchor": "research dilution calculator"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD+ research compound"
+          "to": "/product/pt-141",
+          "anchor": "pt-141 uk"
         },
         {
           "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "anchor": "retatrutide uk buy"
         },
         {
           "to": "/product/semaglutide",
-          "anchor": "semaglutide peptide uk"
+          "anchor": "semaglutide research peptide"
         }
       ],
       "related": [
         {
           "to": "/product/ghrp-6-acetate",
-          "anchor": "GHRP-6 Acetate"
+          "anchor": "ghrp-6 acetate uk"
         },
         {
           "to": "/product/glp-1-5mg-vial",
@@ -4116,15 +4116,15 @@
         },
         {
           "to": "/product/glutathione",
-          "anchor": "Glutathione"
+          "anchor": "glutathione peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -4183,16 +4183,16 @@
           "anchor": "research dilution calculator"
         },
         {
-          "to": "/product/epo",
-          "anchor": "EPO laboratory listing"
+          "to": "/product/hexarelin-acetate",
+          "anchor": "hexarelin acetate research peptide"
         },
         {
           "to": "/product/hgh-fragment-176-191",
-          "anchor": "hgh fragment 176-191"
+          "anchor": "fragment 176-191 10mg"
         },
         {
           "to": "/product/igf-des",
-          "anchor": "IGF DES peptide UK"
+          "anchor": "IGF-1 DES research listing"
         }
       ],
       "related": [
@@ -4202,7 +4202,7 @@
         },
         {
           "to": "/product/glutathione",
-          "anchor": "Glutathione"
+          "anchor": "l-glutathione research peptide uk"
         },
         {
           "to": "/product/gonadorelin-acetate",
@@ -4210,11 +4210,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -4273,22 +4273,22 @@
           "anchor": "research peptide shipping uk"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 lr3"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide 5mg"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "cjc 1295 dac"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/epo",
+          "anchor": "epo peptide"
         }
       ],
       "related": [
         {
           "to": "/product/glutathione",
-          "anchor": "Glutathione"
+          "anchor": "glutathione peptide"
         },
         {
           "to": "/product/gonadorelin-acetate",
@@ -4300,11 +4300,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -4363,16 +4363,16 @@
           "anchor": "peptide calculator uk"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "CJC-1295 DAC research UK"
+          "to": "/product/ghrp-6-acetate",
+          "anchor": "ghrp-6 acetate uk"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "DSIP research peptide"
+          "to": "/product/hexarelin-acetate",
+          "anchor": "hexarelin"
         },
         {
-          "to": "/product/epo",
-          "anchor": "EPO research compound UK"
+          "to": "/product/hgh-fragment-176-191",
+          "anchor": "hgh fragment 176-191"
         }
       ],
       "related": [
@@ -4385,16 +4385,16 @@
           "anchor": "HCG"
         },
         {
-          "to": "/product/hexarelin-acetate",
-          "anchor": "Hexarelin Acetate"
-        },
-        {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
+        },
+        {
+          "to": "/product/adamax",
+          "anchor": "adamax 5mg"
         }
       ],
       "outbound": [
@@ -4453,16 +4453,16 @@
           "anchor": "peptide calculator"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV tripeptide research"
+          "to": "/product/tb500-thymosin-beta-4-acetate",
+          "anchor": "tb-500 thymosin beta 4 uk"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD research listing UK"
+          "to": "/product/pe-22-28",
+          "anchor": "pe-22-28 uk"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide uk peptides"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ UK"
         }
       ],
       "related": [
@@ -4472,19 +4472,19 @@
         },
         {
           "to": "/product/hexarelin-acetate",
-          "anchor": "Hexarelin Acetate"
+          "anchor": "hexarelin uk"
         },
         {
           "to": "/product/hgh-191aa-somatropin",
           "anchor": "HGH 191AA (Somatropin)"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "to": "/product/ace-031",
+          "anchor": "ace-031 peptide"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/adamax",
+          "anchor": "adamax peptide uk"
         }
       ],
       "outbound": [
@@ -4543,22 +4543,22 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 peptide"
+          "to": "/product/follistatin",
+          "anchor": "Follistatin research peptide UK"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "to": "/product/ghk-cu",
+          "anchor": "ghk cu 50mg"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD+ research compound"
+          "to": "/product/ghrp-2-acetate",
+          "anchor": "buy ghrp 2"
         }
       ],
       "related": [
         {
           "to": "/product/hexarelin-acetate",
-          "anchor": "Hexarelin Acetate"
+          "anchor": "hexarelin uk"
         },
         {
           "to": "/product/hgh-191aa-somatropin",
@@ -4566,15 +4566,15 @@
         },
         {
           "to": "/product/hgh-fragment-176-191",
-          "anchor": "fragment 176-191 10mg"
+          "anchor": "HGH Frag 176-191 research peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -4633,16 +4633,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "bpc 157 uk"
+          "to": "/product/thymalin",
+          "anchor": "thymalin bioregulator uk"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "glow peptide"
+          "to": "/product/thymosin-alpha-1",
+          "anchor": "thymogen alpha-1"
         },
         {
-          "to": "/product/bpc-tb-blend-powder",
-          "anchor": "BPC + TB research blend"
+          "to": "/product/tirzepatide",
+          "anchor": "tirzepatide"
         }
       ],
       "related": [
@@ -4652,7 +4652,7 @@
         },
         {
           "to": "/product/hgh-fragment-176-191",
-          "anchor": "hgh fragment 176-191"
+          "anchor": "HGH Frag 176-191 research peptide"
         },
         {
           "to": "/product/hmg",
@@ -4664,7 +4664,7 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -4716,29 +4716,29 @@
         },
         {
           "to": "/faq",
-          "anchor": "UK peptide ordering FAQ"
+          "anchor": "can you buy peptides in the uk"
         },
         {
           "to": "/about-us",
           "anchor": "about Research Peptides UK"
         },
         {
+          "to": "/product/bacteriostatic-water",
+          "anchor": "bacteriostatic water"
+        },
+        {
+          "to": "/product/bpc-157",
+          "anchor": "BPC-157 research peptide"
+        },
+        {
           "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "GHK-Cu BPC-157 TB-500 blend"
-        },
-        {
-          "to": "/product/bpc-tb-blend-powder",
-          "anchor": "bpc157 tb500"
-        },
-        {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
+          "anchor": "Glow research blend 70mg"
         }
       ],
       "related": [
         {
           "to": "/product/hgh-fragment-176-191",
-          "anchor": "HGH Frag 176-191 research peptide"
+          "anchor": "hgh fragment 176-191"
         },
         {
           "to": "/product/hmg",
@@ -4750,11 +4750,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -4810,19 +4810,19 @@
         },
         {
           "to": "/faq",
-          "anchor": "UK peptide ordering FAQ"
+          "anchor": "can you buy peptides in the uk"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "to": "/product/mazdutide",
+          "anchor": "Mazdutide 10mg listing"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide research peptide"
+          "to": "/product/mgf",
+          "anchor": "mgf 2mg uk"
         },
         {
-          "to": "/product/semax",
-          "anchor": "peptides semax"
+          "to": "/product/p21",
+          "anchor": "p21 peptide"
         }
       ],
       "related": [
@@ -4840,11 +4840,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -4903,16 +4903,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "CJC-1295 DAC research UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu uk"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "dsip peptide uk"
+          "to": "/product/aod9604",
+          "anchor": "aod9604 peptide"
         },
         {
-          "to": "/product/epo",
-          "anchor": "epo peptide"
+          "to": "/product/bacteriostatic-water",
+          "anchor": "10ml bacteriostatic water"
         }
       ],
       "related": [
@@ -4922,7 +4922,7 @@
         },
         {
           "to": "/product/igf-1-lr3",
-          "anchor": "IGF-1 LR3 research peptide"
+          "anchor": "igf-1 peptide"
         },
         {
           "to": "/product/igf-des",
@@ -4930,11 +4930,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -4993,19 +4993,23 @@
           "anchor": "peptide lab uk"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin"
+          "to": "/product/mgf",
+          "anchor": "mgf peptide"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "GHRP-2 acetate research peptide"
+          "to": "/product/p21",
+          "anchor": "po21"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 peptide"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf peptide"
         }
       ],
       "related": [
+        {
+          "to": "/product/igf-1-lr3",
+          "anchor": "igf-1 lr3"
+        },
         {
           "to": "/product/igf-des",
           "anchor": "igf-1 des"
@@ -5016,15 +5020,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -5076,23 +5076,23 @@
         },
         {
           "to": "/faq",
-          "anchor": "peptide storage and shipping FAQ"
+          "anchor": "UK peptide ordering FAQ"
         },
         {
           "to": "/about-us",
           "anchor": "lab peptides uk"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "ghrp-2"
+          "to": "/product/semaglutide",
+          "anchor": "buy semaglutide peptide uk"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV research listing UK"
+          "to": "/product/semax",
+          "anchor": "peptides semax"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/tesamorelin",
+          "anchor": "tesamorelin peptide"
         }
       ],
       "related": [
@@ -5106,15 +5106,15 @@
         },
         {
           "to": "/product/ipamorelin",
-          "anchor": "Ipamorelin"
+          "anchor": "buy ipamorelin uk"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -5150,7 +5150,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -5173,16 +5173,16 @@
           "anchor": "oxford peptides"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV tripeptide research"
+          "to": "/product/adamax",
+          "anchor": "adamax"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD research listing UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide uk buy"
+          "to": "/product/aod9604",
+          "anchor": "aod-9604"
         }
       ],
       "related": [
@@ -5192,19 +5192,19 @@
         },
         {
           "to": "/product/ipamorelin",
-          "anchor": "Ipamorelin"
+          "anchor": "ipamorelin uk"
         },
         {
           "to": "/product/kisspeptin-10",
-          "anchor": "Kisspeptin-10"
+          "anchor": "kisspeptin 10"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -5240,7 +5240,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -5263,38 +5263,38 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "igf-1 des"
+          "to": "/product/ara-290",
+          "anchor": "ara290"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "mazdutide"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide peptides"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin research peptide UK"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "CJC-1295 with DAC peptide"
         }
       ],
       "related": [
         {
           "to": "/product/ipamorelin",
-          "anchor": "Ipamorelin"
+          "anchor": "ipamorelin 5mg"
         },
         {
           "to": "/product/kisspeptin-10",
-          "anchor": "Kisspeptin-10"
+          "anchor": "kiss peptide"
         },
         {
           "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "anchor": "KPV tripeptide research"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -5353,26 +5353,26 @@
           "anchor": "peptide reconstitution calculator"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "glow peptide"
+          "to": "/product/dsip",
+          "anchor": "dsip peptide uk"
         },
         {
-          "to": "/product/bpc-tb-blend-powder",
-          "anchor": "BPC-157 TB-500 blend"
+          "to": "/product/epithalon",
+          "anchor": "epitalon peptide"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 No DAC Ipamorelin blend"
+          "to": "/product/follistatin",
+          "anchor": "follistatin"
         }
       ],
       "related": [
         {
           "to": "/product/kisspeptin-10",
-          "anchor": "Kisspeptin-10"
+          "anchor": "kisspeptin-10"
         },
         {
           "to": "/product/kpv",
-          "anchor": "KPV research listing UK"
+          "anchor": "kpv peptide"
         },
         {
           "to": "/product/lemon-bottle",
@@ -5380,11 +5380,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -5420,7 +5420,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides for sale"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -5443,22 +5443,22 @@
           "anchor": "research dilution calculator"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax UK listing"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk-cu copper peptide"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "Testagen research peptide UK"
+          "to": "/product/aod9604",
+          "anchor": "aod-9604 peptide"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide peptide uk"
+          "to": "/product/bacteriostatic-water",
+          "anchor": "10ml bacteriostatic water"
         }
       ],
       "related": [
         {
           "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "anchor": "KPV research listing UK"
         },
         {
           "to": "/product/lemon-bottle",
@@ -5470,11 +5470,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -5533,16 +5533,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "cjc 1295 dac"
+          "to": "/product/adamax",
+          "anchor": "adamax 5mg"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "Delta sleep-inducing peptide UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
         },
         {
-          "to": "/product/epo",
-          "anchor": "EPO laboratory listing"
+          "to": "/product/aod9604",
+          "anchor": "aod-9604 peptide"
         }
       ],
       "related": [
@@ -5556,7 +5556,7 @@
         },
         {
           "to": "/product/mazdutide",
-          "anchor": "Mazdutide 10mg listing"
+          "anchor": "mazdutide"
         },
         {
           "to": "/product/5-amino-1mq",
@@ -5564,7 +5564,7 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -5600,7 +5600,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -5627,12 +5627,12 @@
           "anchor": "nad peptide"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide for sale uk"
+          "to": "/product/pinealon",
+          "anchor": "pinealon 10mg"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide peptide uk"
+          "to": "/product/pt-141",
+          "anchor": "pt141 peptide"
         }
       ],
       "related": [
@@ -5642,7 +5642,7 @@
         },
         {
           "to": "/product/mazdutide",
-          "anchor": "Mazdutide 10mg listing"
+          "anchor": "Mazdutide research peptide UK"
         },
         {
           "to": "/product/melatonin",
@@ -5650,11 +5650,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -5690,7 +5690,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "peptides for sale"
         },
         {
           "to": "/categories",
@@ -5713,16 +5713,16 @@
           "anchor": "peptide guide"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water"
+          "to": "/product/pe-22-28",
+          "anchor": "pe 22-28 research peptide"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC-157 research peptide"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5 amino 1mq"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "Glow research blend 70mg"
+          "to": "/product/adamax",
+          "anchor": "adamax"
         }
       ],
       "related": [
@@ -5736,15 +5736,15 @@
         },
         {
           "to": "/product/mgf",
-          "anchor": "MGF"
-        },
-        {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "mechano growth factor research peptide"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
+        },
+        {
+          "to": "/product/adipotide",
+          "anchor": "adipotide research peptide"
         }
       ],
       "outbound": [
@@ -5803,16 +5803,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide"
+          "to": "/product/adamax",
+          "anchor": "adamax peptide uk"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "CJC-1295 with DAC peptide"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu uk"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "DSIP research peptide"
+          "to": "/product/aod9604",
+          "anchor": "aod-9604"
         }
       ],
       "related": [
@@ -5822,19 +5822,19 @@
         },
         {
           "to": "/product/mgf",
-          "anchor": "MGF"
+          "anchor": "mgf peptide"
         },
         {
           "to": "/product/mots-c",
-          "anchor": "MOTS-c"
+          "anchor": "mots-c peptide uk"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -5870,7 +5870,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "buy peptides uk"
         },
         {
           "to": "/categories",
@@ -5893,26 +5893,26 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "fragment 176-191 10mg"
+          "to": "/product/epithalon",
+          "anchor": "epitalon peptide"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF DES peptide UK"
+          "to": "/product/follistatin",
+          "anchor": "follistatin 344"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide research peptide UK"
+          "to": "/product/ghk-cu",
+          "anchor": "ghk-cu peptide"
         }
       ],
       "related": [
         {
           "to": "/product/mgf",
-          "anchor": "MGF"
+          "anchor": "mgf 2mg uk"
         },
         {
           "to": "/product/mots-c",
-          "anchor": "MOTS-c"
+          "anchor": "mots c peptide"
         },
         {
           "to": "/product/mt-1",
@@ -5920,11 +5920,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -5976,29 +5976,29 @@
         },
         {
           "to": "/faq",
-          "anchor": "UK peptide ordering FAQ"
+          "anchor": "peptide storage and shipping FAQ"
         },
         {
           "to": "/about-us",
           "anchor": "about Research Peptides UK"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "sermorelin acetate"
-        },
-        {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water UK lab supply"
+          "to": "/product/adamax",
+          "anchor": "adamax peptide uk"
+        },
+        {
+          "to": "/product/ahk-cu",
+          "anchor": "ahk-cu copper peptide"
         }
       ],
       "related": [
         {
           "to": "/product/mots-c",
-          "anchor": "MOTS-c"
+          "anchor": "mots c 10mg"
         },
         {
           "to": "/product/mt-1",
@@ -6010,11 +6010,11 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         },
         {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "to": "/product/adipotide",
+          "anchor": "adipotide research peptide"
         }
       ],
       "outbound": [
@@ -6050,7 +6050,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "buy research peptides uk"
         },
         {
           "to": "/categories",
@@ -6073,16 +6073,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax UK listing"
+          "to": "/product/aod9604",
+          "anchor": "aod9604 peptide"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "testagen"
+          "to": "/product/bacteriostatic-water",
+          "anchor": "bacteriostatic water"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide 100mg vial"
+          "to": "/product/bpc-157",
+          "anchor": "bpc 157 uk"
         }
       ],
       "related": [
@@ -6100,11 +6100,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -6140,7 +6140,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "buy research peptides uk"
         },
         {
           "to": "/categories",
@@ -6163,16 +6163,16 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
+          "to": "/product/ipamorelin",
+          "anchor": "ipamorelin uk"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin 344"
+          "to": "/product/kpv",
+          "anchor": "KPV research listing UK"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/mots-c",
+          "anchor": "mots c 10mg"
         }
       ],
       "related": [
@@ -6190,11 +6190,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -6253,16 +6253,16 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF-1 DES research listing"
+          "to": "/product/ara-290",
+          "anchor": "ara290"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "mazdutide"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide research peptide uk"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin acetate listing"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "cjc 1295 dac"
         }
       ],
       "related": [
@@ -6272,7 +6272,7 @@
         },
         {
           "to": "/product/nad",
-          "anchor": "NAD+ research compound"
+          "anchor": "nad peptide"
         },
         {
           "to": "/product/oxytocin-acetate",
@@ -6280,11 +6280,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -6320,7 +6320,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "peptides buy uk"
         },
         {
           "to": "/categories",
@@ -6343,22 +6343,22 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "buy semaglutide peptide uk"
+          "to": "/product/kisspeptin-10",
+          "anchor": "kisspeptin 10"
         },
         {
-          "to": "/product/semax",
-          "anchor": "peptides semax"
+          "to": "/product/mazdutide",
+          "anchor": "Mazdutide 10mg listing"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "Testagen bioregulator peptide"
+          "to": "/product/mgf",
+          "anchor": "mgf 2mg uk"
         }
       ],
       "related": [
         {
           "to": "/product/nad",
-          "anchor": "nad peptide"
+          "anchor": "NAD research listing UK"
         },
         {
           "to": "/product/oxytocin-acetate",
@@ -6366,15 +6366,15 @@
         },
         {
           "to": "/product/p21",
-          "anchor": "P21"
+          "anchor": "p21 peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -6433,16 +6433,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 Ipamorelin UK"
+          "to": "/product/thymosin-alpha-1",
+          "anchor": "thymosin alpha 1"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin"
+          "to": "/product/tirzepatide",
+          "anchor": "tirzepatide 100mg vial"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "GHRP-2 acetate research peptide"
+          "to": "/product/ace-031",
+          "anchor": "ace 031"
         }
       ],
       "related": [
@@ -6452,19 +6452,19 @@
         },
         {
           "to": "/product/p21",
-          "anchor": "P21"
+          "anchor": "p21 research peptide uk"
         },
         {
           "to": "/product/pe-22-28",
-          "anchor": "PE 22-28"
+          "anchor": "pe 22-28 peptide"
         },
         {
           "to": "/product/5-amino-1mq",
           "anchor": "5-Amino-1MQ research compound"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/adamax",
+          "anchor": "adamax"
         }
       ],
       "outbound": [
@@ -6500,7 +6500,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides for sale"
+          "anchor": "where to buy peptides uk"
         },
         {
           "to": "/categories",
@@ -6523,38 +6523,38 @@
           "anchor": "peptide storage guide UK"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "hospira bacteriostatic water"
+          "to": "/product/bpc-tb-blend-powder",
+          "anchor": "BPC + TB research blend"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "bpc 157 uk"
+          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
+          "anchor": "CJC-1295 Ipamorelin UK"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "GHK-Cu BPC-157 TB-500 blend"
+          "to": "/product/cjc-1295-without-dac",
+          "anchor": "cjc-1295 without dac uk"
         }
       ],
       "related": [
         {
           "to": "/product/p21",
-          "anchor": "P21"
+          "anchor": "p21 research peptide uk"
         },
         {
           "to": "/product/pe-22-28",
-          "anchor": "PE 22-28"
+          "anchor": "pe-22-28 uk"
         },
         {
           "to": "/product/peg-mgf",
-          "anchor": "PEG MGF"
+          "anchor": "peg mgf"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -6590,7 +6590,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -6613,38 +6613,38 @@
           "anchor": "peptide guide uk"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 No DAC Ipamorelin blend"
+          "to": "/product/pe-22-28",
+          "anchor": "pe 22-28 peptide"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "Follistatin research peptide UK"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5 amino 1mq"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/adamax",
+          "anchor": "adamax 5mg"
         }
       ],
       "related": [
         {
-          "to": "/product/pe-22-28",
-          "anchor": "PE 22-28"
-        },
-        {
           "to": "/product/peg-mgf",
-          "anchor": "PEG MGF"
+          "anchor": "peg-mgf uk"
         },
         {
           "to": "/product/pinealon",
-          "anchor": "Pinealon"
-        },
-        {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "pinealon peptide"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
+        },
+        {
+          "to": "/product/adipotide",
+          "anchor": "adipotide peptide"
+        },
+        {
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
         }
       ],
       "outbound": [
@@ -6703,38 +6703,38 @@
           "anchor": "oxford research peptides"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "to": "/product/ipamorelin",
+          "anchor": "buy ipamorelin"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide research peptide"
+          "to": "/product/kpv",
+          "anchor": "kpv peptide"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax research peptide"
+          "to": "/product/mots-c",
+          "anchor": "mots c peptide"
         }
       ],
       "related": [
         {
           "to": "/product/peg-mgf",
-          "anchor": "PEG MGF"
+          "anchor": "peg-mgf uk"
         },
         {
           "to": "/product/pinealon",
-          "anchor": "Pinealon"
+          "anchor": "pinealon research peptide uk"
         },
         {
           "to": "/product/pnc-27",
-          "anchor": "PNC-27"
+          "anchor": "pnc 27 peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -6770,7 +6770,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -6793,38 +6793,38 @@
           "anchor": "oxford peptides"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "cjc 1295 dac"
+          "to": "/product/semax",
+          "anchor": "semax uk"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "dsip peptide uk"
+          "to": "/product/tesamorelin",
+          "anchor": "tesamorelin peptide uk"
         },
         {
-          "to": "/product/epo",
-          "anchor": "epo peptide"
+          "to": "/product/testagen",
+          "anchor": "Testagen research peptide UK"
         }
       ],
       "related": [
         {
           "to": "/product/pinealon",
-          "anchor": "Pinealon"
+          "anchor": "pinealon peptide"
         },
         {
           "to": "/product/pnc-27",
-          "anchor": "PNC-27"
+          "anchor": "pnc 27"
         },
         {
           "to": "/product/pt-141",
-          "anchor": "PT-141"
+          "anchor": "buy pt 141 uk"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -6876,45 +6876,45 @@
         },
         {
           "to": "/faq",
-          "anchor": "peptide storage and shipping FAQ"
+          "anchor": "can you buy peptides in the uk"
         },
         {
           "to": "/about-us",
           "anchor": "lab peptides uk"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin acetate listing"
-        },
-        {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water"
+          "to": "/product/adamax",
+          "anchor": "adamax"
+        },
+        {
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu uk"
         }
       ],
       "related": [
         {
           "to": "/product/pnc-27",
-          "anchor": "PNC-27"
+          "anchor": "pnc 27 peptide"
         },
         {
           "to": "/product/pt-141",
-          "anchor": "PT-141"
+          "anchor": "pt141 peptide"
         },
         {
           "to": "/product/retatrutide",
-          "anchor": "research peptides uk retatrutide"
+          "anchor": "buy retatrutide uk"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         },
         {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "to": "/product/adipotide",
+          "anchor": "ftpp adipotide uk"
         }
       ],
       "outbound": [
@@ -6950,7 +6950,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -6973,26 +6973,26 @@
           "anchor": "peptide guide"
         },
         {
-          "to": "/product/semax",
-          "anchor": "peptides semax"
+          "to": "/product/bpc-tb-blend-powder",
+          "anchor": "bpc157 tb500"
         },
         {
-          "to": "/product/testagen",
-          "anchor": "Testagen bioregulator peptide"
+          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
+          "anchor": "cjc 1295 ipamorelin"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide"
+          "to": "/product/cjc-1295-without-dac",
+          "anchor": "cjc-1295 without dac uk"
         }
       ],
       "related": [
         {
           "to": "/product/pt-141",
-          "anchor": "PT-141"
+          "anchor": "pt 141 uk"
         },
         {
           "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "anchor": "retatrutide for sale uk"
         },
         {
           "to": "/product/retatrutide-cagrilintide-blend",
@@ -7000,11 +7000,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -7040,7 +7040,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -7063,22 +7063,22 @@
           "anchor": "research peptide handling guide"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide 10mg listing"
+          "to": "/product/glutathione",
+          "anchor": "glutathione vial uk"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "sermorelin acetate"
+          "to": "/product/igf-1-lr3",
+          "anchor": "IGF-1 LR3 research peptide"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "to": "/product/ipamorelin",
+          "anchor": "buy ipamorelin"
         }
       ],
       "related": [
         {
           "to": "/product/retatrutide",
-          "anchor": "retatrutide uk peptides"
+          "anchor": "buy retatrutide uk"
         },
         {
           "to": "/product/retatrutide-cagrilintide-blend",
@@ -7086,15 +7086,15 @@
         },
         {
           "to": "/product/selank",
-          "anchor": "Selank"
+          "anchor": "selank uk"
+        },
+        {
+          "to": "/product/5-amino-1mq",
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -7153,16 +7153,16 @@
           "anchor": "UK peptide technical support"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "igf-1 des"
+          "to": "/product/adamax",
+          "anchor": "adamax peptide uk"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide research peptide UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin research peptide UK"
+          "to": "/product/aod9604",
+          "anchor": "aod-9604"
         }
       ],
       "related": [
@@ -7172,7 +7172,7 @@
         },
         {
           "to": "/product/selank",
-          "anchor": "Selank"
+          "anchor": "selank research peptide"
         },
         {
           "to": "/product/semaglutide",
@@ -7180,11 +7180,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -7220,7 +7220,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "peptides for sale"
         },
         {
           "to": "/categories",
@@ -7243,38 +7243,38 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/tirzepatide",
-          "anchor": "tirzepatide research peptide uk"
+          "to": "/product/igf-des",
+          "anchor": "igf-1 des"
         },
         {
-          "to": "/product/cjc-1295-with-dac",
-          "anchor": "CJC-1295 DAC research UK"
+          "to": "/product/kisspeptin-10",
+          "anchor": "kisspeptin-10"
         },
         {
-          "to": "/product/dsip",
-          "anchor": "Delta sleep-inducing peptide UK"
+          "to": "/product/mazdutide",
+          "anchor": "Mazdutide 10mg listing"
         }
       ],
       "related": [
         {
           "to": "/product/selank",
-          "anchor": "Selank"
+          "anchor": "selank research peptide"
         },
         {
           "to": "/product/semaglutide",
-          "anchor": "buy semaglutide peptide uk"
+          "anchor": "semaglutide research peptide"
         },
         {
           "to": "/product/semax",
-          "anchor": "Semax UK listing"
+          "anchor": "semax"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -7334,15 +7334,15 @@
         },
         {
           "to": "/product/ghrp-2-acetate",
-          "anchor": "ghrp-2"
+          "anchor": "GHRP-2 acetate research peptide"
+        },
+        {
+          "to": "/product/glutathione",
+          "anchor": "glutathione vial uk"
         },
         {
           "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 lr3"
-        },
-        {
-          "to": "/product/kpv",
-          "anchor": "KPV tripeptide research"
+          "anchor": "IGF-1 LR3 research peptide"
         }
       ],
       "related": [
@@ -7352,7 +7352,7 @@
         },
         {
           "to": "/product/semax",
-          "anchor": "Semax research peptide"
+          "anchor": "semax peptide uk"
         },
         {
           "to": "/product/sermorelin-acetate",
@@ -7364,7 +7364,7 @@
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -7400,7 +7400,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "buy peptides uk"
         },
         {
           "to": "/categories",
@@ -7423,26 +7423,26 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/bpc-tb-blend-powder",
-          "anchor": "bpc157 tb500"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk-cu copper peptide"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
+          "to": "/product/aod9604",
+          "anchor": "aod-9604 peptide"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin 344"
+          "to": "/product/bacteriostatic-water",
+          "anchor": "buy bacteriostatic water"
         }
       ],
       "related": [
         {
           "to": "/product/semax",
-          "anchor": "peptides semax"
+          "anchor": "semax"
         },
         {
           "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin acetate listing"
+          "anchor": "Sermorelin research peptide UK"
         },
         {
           "to": "/product/slu-pp-332",
@@ -7450,11 +7450,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -7490,7 +7490,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides for sale"
+          "anchor": "buy research peptides uk"
         },
         {
           "to": "/categories",
@@ -7513,22 +7513,22 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "KPV tripeptide research"
+          "to": "/product/hgh-fragment-176-191",
+          "anchor": "fragment 176-191 10mg"
         },
         {
-          "to": "/product/nad",
-          "anchor": "NAD research listing UK"
+          "to": "/product/igf-des",
+          "anchor": "IGF DES peptide UK"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide uk peptides"
+          "to": "/product/kisspeptin-10",
+          "anchor": "kiss peptide"
         }
       ],
       "related": [
         {
           "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin research peptide UK"
+          "anchor": "sermorelin acetate"
         },
         {
           "to": "/product/slu-pp-332",
@@ -7540,11 +7540,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -7603,16 +7603,16 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water UK lab supply"
+          "to": "/product/pnc-27",
+          "anchor": "pnc-27 research peptide"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC 157 acetate UK"
+          "to": "/product/selank",
+          "anchor": "selank uk"
         }
       ],
       "related": [
@@ -7629,12 +7629,12 @@
           "anchor": "SS-31"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "to": "/product/ace-031",
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -7670,7 +7670,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy peptides uk"
+          "anchor": "peptides buy uk"
         },
         {
           "to": "/categories",
@@ -7693,16 +7693,16 @@
           "anchor": "peptide calculator"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf peptide"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "bacteriostatic water"
+          "to": "/product/pnc-27",
+          "anchor": "pnc-27 research peptide"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC-157 research peptide"
+          "to": "/product/selank",
+          "anchor": "selank peptide uk"
         }
       ],
       "related": [
@@ -7719,12 +7719,12 @@
           "anchor": "Survodutide"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5 amino 1mq"
         },
         {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "to": "/product/ace-031",
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -7783,16 +7783,16 @@
           "anchor": "research peptides faq"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "ghrp-2"
+          "to": "/product/ace-031",
+          "anchor": "ace-031 peptide"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "IGF-1 LR3 research peptide"
+          "to": "/product/adipotide",
+          "anchor": "adipotide peptide"
         },
         {
-          "to": "/product/kpv",
-          "anchor": "kpv peptide"
+          "to": "/product/ara-290",
+          "anchor": "ara 290 peptide"
         }
       ],
       "related": [
@@ -7810,11 +7810,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
-          "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "to": "/product/adamax",
+          "anchor": "adamax 5mg"
         }
       ],
       "outbound": [
@@ -7850,7 +7850,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "where to buy peptides uk"
         },
         {
           "to": "/categories",
@@ -7873,16 +7873,16 @@
           "anchor": "UK peptide ordering FAQ"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "hospira bacteriostatic water"
+          "to": "/product/bpc-tb-blend-powder",
+          "anchor": "BPC-157 TB-500 blend"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "bpc 157 uk"
+          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
+          "anchor": "CJC-1295 No DAC Ipamorelin blend"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "glow peptide"
+          "to": "/product/cjc-1295-without-dac",
+          "anchor": "cjc 1295 no dac"
         }
       ],
       "related": [
@@ -7896,15 +7896,15 @@
         },
         {
           "to": "/product/tb500-thymosin-beta-4-acetate",
-          "anchor": "TB500 (Thymosin Beta-4 Acetate)"
+          "anchor": "buy tb500"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -7940,7 +7940,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buy research peptides uk"
+          "anchor": "where to buy peptides uk"
         },
         {
           "to": "/categories",
@@ -7963,16 +7963,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "buy retatrutide uk"
+          "to": "/product/follistatin",
+          "anchor": "follistatin"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide research peptide"
+          "to": "/product/ghk-cu",
+          "anchor": "ghk cu buy"
         },
         {
-          "to": "/product/semax",
-          "anchor": "Semax UK listing"
+          "to": "/product/ghrp-2-acetate",
+          "anchor": "GHRP-2 acetate research peptide"
         }
       ],
       "related": [
@@ -7982,19 +7982,19 @@
         },
         {
           "to": "/product/tb500-thymosin-beta-4-acetate",
-          "anchor": "TB500 (Thymosin Beta-4 Acetate)"
+          "anchor": "tb500 5mg"
         },
         {
           "to": "/product/tesamorelin",
-          "anchor": "Tesamorelin"
+          "anchor": "tesamorelin peptide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -8053,26 +8053,26 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/nad",
-          "anchor": "nad peptide"
+          "to": "/product/cagrilintide",
+          "anchor": "cagrilintide peptides"
         },
         {
-          "to": "/product/retatrutide",
-          "anchor": "retatrutide uk buy"
+          "to": "/product/cjc-1295-with-dac",
+          "anchor": "CJC-1295 DAC research UK"
         },
         {
-          "to": "/product/semaglutide",
-          "anchor": "semaglutide research peptide"
+          "to": "/product/epo",
+          "anchor": "EPO research compound UK"
         }
       ],
       "related": [
         {
           "to": "/product/tb500-thymosin-beta-4-acetate",
-          "anchor": "TB500 (Thymosin Beta-4 Acetate)"
+          "anchor": "tb500 5mg"
         },
         {
           "to": "/product/tesamorelin",
-          "anchor": "Tesamorelin"
+          "anchor": "buy tesamorelin uk"
         },
         {
           "to": "/product/testagen",
@@ -8080,11 +8080,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -8120,7 +8120,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "peptides buy uk"
+          "anchor": "where to buy peptides in uk"
         },
         {
           "to": "/categories",
@@ -8143,38 +8143,38 @@
           "anchor": "custom peptide synthesis"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF DES peptide UK"
+          "to": "/product/p21",
+          "anchor": "p21 peptide"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "mazdutide"
+          "to": "/product/peg-mgf",
+          "anchor": "peg mgf"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "sermorelin acetate"
+          "to": "/product/pnc-27",
+          "anchor": "pnc 27 peptide"
         }
       ],
       "related": [
         {
           "to": "/product/tesamorelin",
-          "anchor": "Tesamorelin"
+          "anchor": "buy tesamorelin uk"
         },
         {
           "to": "/product/testagen",
-          "anchor": "Testagen research peptide UK"
+          "anchor": "Testagen bioregulator peptide"
         },
         {
           "to": "/product/thymalin",
-          "anchor": "Thymalin"
+          "anchor": "thymalin"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -8233,38 +8233,38 @@
           "anchor": "peptide information uk"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide 10mg listing"
+          "to": "/product/glutathione",
+          "anchor": "glutathione peptide"
         },
         {
-          "to": "/product/sermorelin-acetate",
-          "anchor": "Sermorelin acetate listing"
+          "to": "/product/igf-1-lr3",
+          "anchor": "igf-1 lr3"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "to": "/product/ipamorelin",
+          "anchor": "ipamorelin uk"
         }
       ],
       "related": [
         {
           "to": "/product/testagen",
-          "anchor": "testagen"
+          "anchor": "Testagen bioregulator peptide"
         },
         {
           "to": "/product/thymalin",
-          "anchor": "Thymalin"
+          "anchor": "thymalin peptide"
         },
         {
           "to": "/product/thymosin-alpha-1",
-          "anchor": "Thymosin Alpha-1"
+          "anchor": "alpha 1 thymosin"
+        },
+        {
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -8300,7 +8300,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "where to buy peptides uk"
+          "anchor": "best uk peptide supplier"
         },
         {
           "to": "/categories",
@@ -8323,38 +8323,38 @@
           "anchor": "custom peptide synthesis uk"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "hgh fragment 176-191"
+          "to": "/product/ipamorelin",
+          "anchor": "buy ipamorelin uk"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "igf-1 des"
+          "to": "/product/kpv",
+          "anchor": "KPV tripeptide research"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "mazdutide"
+          "to": "/product/mots-c",
+          "anchor": "mots-c buy"
         }
       ],
       "related": [
         {
           "to": "/product/thymalin",
-          "anchor": "Thymalin"
+          "anchor": "thymalin"
         },
         {
           "to": "/product/thymosin-alpha-1",
-          "anchor": "Thymosin Alpha-1"
+          "anchor": "thymosin alpha 1"
         },
         {
           "to": "/product/tirzepatide",
-          "anchor": "tirzepatide research peptide uk"
+          "anchor": "tirzepatide"
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031"
         }
       ],
       "outbound": [
@@ -8390,7 +8390,7 @@
         },
         {
           "to": "/shop",
-          "anchor": "buying peptides uk"
+          "anchor": "buy peptides online uk"
         },
         {
           "to": "/categories",
@@ -8413,26 +8413,26 @@
           "anchor": "UK peptide delivery protocols"
         },
         {
-          "to": "/product/bacteriostatic-water",
-          "anchor": "hospira bacteriostatic water"
+          "to": "/product/pt-141",
+          "anchor": "pt 141 uk"
         },
         {
-          "to": "/product/bpc-157",
-          "anchor": "BPC 157 acetate UK"
+          "to": "/product/retatrutide",
+          "anchor": "research peptides uk retatrutide"
         },
         {
-          "to": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
-          "anchor": "Glow research blend 70mg"
+          "to": "/product/semaglutide",
+          "anchor": "buy semaglutide peptide uk"
         }
       ],
       "related": [
         {
           "to": "/product/thymosin-alpha-1",
-          "anchor": "Thymosin Alpha-1"
+          "anchor": "thymogen alpha-1"
         },
         {
           "to": "/product/tirzepatide",
-          "anchor": "tirzepatide"
+          "anchor": "tirzepatide research peptide uk"
         },
         {
           "to": "/product/vilon",
@@ -8440,11 +8440,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         }
       ],
       "outbound": [
@@ -8503,22 +8503,22 @@
           "anchor": "UK peptide delivery protocols"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "CJC-1295 Ipamorelin UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk-cu copper peptide"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin"
+          "to": "/product/aod9604",
+          "anchor": "aod9604 peptide"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/bacteriostatic-water",
+          "anchor": "bacteriostatic water"
         }
       ],
       "related": [
         {
           "to": "/product/tirzepatide",
-          "anchor": "tirzepatide peptide uk"
+          "anchor": "tirzepatide research peptide uk"
         },
         {
           "to": "/product/vilon",
@@ -8530,11 +8530,11 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         }
       ],
       "outbound": [
@@ -8593,16 +8593,16 @@
           "anchor": "research peptides faq"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "Follistatin research peptide UK"
+          "to": "/product/mazdutide",
+          "anchor": "mazdutide"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "GHRP-2 acetate research peptide"
+          "to": "/product/mgf",
+          "anchor": "mgf peptide"
         },
         {
-          "to": "/product/igf-1-lr3",
-          "anchor": "igf-1 lr3"
+          "to": "/product/p21",
+          "anchor": "po21"
         }
       ],
       "related": [
@@ -8616,15 +8616,15 @@
         },
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ research compound"
+          "anchor": "5 amino 1mq"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace 031 peptide"
         },
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "adamax"
         }
       ],
       "outbound": [
@@ -8683,16 +8683,16 @@
           "anchor": "peptide synthesis uk laboratory"
         },
         {
-          "to": "/product/hgh-fragment-176-191",
-          "anchor": "HGH Frag 176-191 research peptide"
+          "to": "/product/5-amino-1mq",
+          "anchor": "5-Amino-1MQ research compound"
         },
         {
-          "to": "/product/igf-des",
-          "anchor": "IGF-1 DES research listing"
+          "to": "/product/adamax",
+          "anchor": "adamax peptide uk"
         },
         {
-          "to": "/product/mazdutide",
-          "anchor": "Mazdutide research peptide UK"
+          "to": "/product/ahk-cu",
+          "anchor": "ahk cu"
         }
       ],
       "related": [
@@ -8701,20 +8701,20 @@
           "anchor": "VIP"
         },
         {
-          "to": "/product/5-amino-1mq",
-          "anchor": "5-Amino-1MQ UK"
-        },
-        {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
-        },
-        {
-          "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "ace 031"
         },
         {
           "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "adipotide research peptide"
+        },
+        {
+          "to": "/product/aicar",
+          "anchor": "AICAR"
+        },
+        {
+          "to": "/product/alprostadil",
+          "anchor": "Alprostadil"
         }
       ],
       "outbound": [
@@ -8773,38 +8773,38 @@
           "anchor": "oxford peptides uk"
         },
         {
-          "to": "/product/cjc-1295-no-dac-ipamorelin-blend",
-          "anchor": "cjc 1295 ipamorelin"
+          "to": "/product/pinealon",
+          "anchor": "pinealon 10mg"
         },
         {
-          "to": "/product/follistatin",
-          "anchor": "follistatin"
+          "to": "/product/pt-141",
+          "anchor": "pt141 peptide"
         },
         {
-          "to": "/product/ghrp-2-acetate",
-          "anchor": "buy ghrp 2"
+          "to": "/product/retatrutide",
+          "anchor": "research peptides uk retatrutide"
         }
       ],
       "related": [
         {
           "to": "/product/5-amino-1mq",
-          "anchor": "5 amino 1mq"
+          "anchor": "5-Amino-1MQ UK"
         },
         {
           "to": "/product/ace-031",
-          "anchor": "ACE-031"
+          "anchor": "ace-031 peptide"
         },
         {
           "to": "/product/adamax",
-          "anchor": "Adamax"
+          "anchor": "adamax"
         },
         {
           "to": "/product/adipotide",
-          "anchor": "Adipotide"
+          "anchor": "ftpp adipotide uk"
         },
         {
           "to": "/product/ahk-cu",
-          "anchor": "AHK-CU"
+          "anchor": "ahk cu uk"
         }
       ],
       "outbound": [

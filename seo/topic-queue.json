@@ -1,14 +1,14 @@
 {
   "mode": "provided",
-  "keywordsHash": "b0bdef484896527fe10c88bee20c5ad57fae21de810bfd258f71d933bcdd4d44",
-  "lastPlannedAt": "2026-12-30T18:47:06.662Z",
+  "keywordsHash": "90107ed29b3d417a8d53816db65afd36c9af67fc312f43749bbcaca90e9d61e1",
+  "lastPlannedAt": "2026-12-30T18:58:40.337Z",
   "stats": {
-    "totalTopics": 105,
+    "totalTopics": 195,
     "scheduled12Weeks": 36,
-    "queuedBacklog": 69,
+    "queuedBacklog": 141,
     "published": 0,
     "quarantined": 0,
-    "archived": 0
+    "archived": 3
   },
   "topics": [
     {
@@ -604,8 +604,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 6,
-      "publishAt": "2027-02-05T09:00:00Z",
+      "week": 9,
+      "publishAt": "2027-02-26T09:00:00Z",
       "url": "/blog/buy-retatrutide-uk-uk-buying-guide"
     },
     {
@@ -634,8 +634,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 6,
-      "publishAt": "2027-02-08T09:00:00Z",
+      "week": 9,
+      "publishAt": "2027-03-01T09:00:00Z",
       "url": "/blog/buy-retatrutide-uk-storage-handling-explainer"
     },
     {
@@ -664,8 +664,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 6,
-      "publishAt": "2027-02-10T09:00:00Z",
+      "week": 9,
+      "publishAt": "2027-03-03T09:00:00Z",
       "url": "/blog/buy-retatrutide-uk-specifications-comparison"
     },
     {
@@ -930,8 +930,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 3,
-      "publishAt": "2027-01-15T09:00:00Z",
+      "week": 6,
+      "publishAt": "2027-02-05T09:00:00Z",
       "url": "/blog/bpc-157-uk-uk-buying-guide"
     },
     {
@@ -959,8 +959,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 3,
-      "publishAt": "2027-01-18T09:00:00Z",
+      "week": 6,
+      "publishAt": "2027-02-08T09:00:00Z",
       "url": "/blog/bpc-157-uk-storage-handling-explainer"
     },
     {
@@ -988,8 +988,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 3,
-      "publishAt": "2027-01-20T09:00:00Z",
+      "week": 6,
+      "publishAt": "2027-02-10T09:00:00Z",
       "url": "/blog/bpc-157-uk-specifications-comparison"
     },
     {
@@ -1104,8 +1104,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 5,
-      "publishAt": "2027-01-29T09:00:00Z",
+      "week": 8,
+      "publishAt": "2027-02-19T09:00:00Z",
       "url": "/blog/buy-ghrp-2-uk-buying-guide"
     },
     {
@@ -1133,8 +1133,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 5,
-      "publishAt": "2027-02-01T09:00:00Z",
+      "week": 8,
+      "publishAt": "2027-02-22T09:00:00Z",
       "url": "/blog/buy-ghrp-2-storage-handling-explainer"
     },
     {
@@ -1162,8 +1162,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 5,
-      "publishAt": "2027-02-03T09:00:00Z",
+      "week": 8,
+      "publishAt": "2027-02-24T09:00:00Z",
       "url": "/blog/buy-ghrp-2-specifications-comparison"
     },
     {
@@ -1278,8 +1278,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 2,
-      "publishAt": "2027-01-08T09:00:00Z",
+      "week": 5,
+      "publishAt": "2027-01-29T09:00:00Z",
       "url": "/blog/bacteriostatic-water-uk-buying-guide"
     },
     {
@@ -1307,8 +1307,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 2,
-      "publishAt": "2027-01-11T09:00:00Z",
+      "week": 5,
+      "publishAt": "2027-02-01T09:00:00Z",
       "url": "/blog/bacteriostatic-water-storage-handling-explainer"
     },
     {
@@ -1336,8 +1336,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 2,
-      "publishAt": "2027-01-13T09:00:00Z",
+      "week": 5,
+      "publishAt": "2027-02-03T09:00:00Z",
       "url": "/blog/bacteriostatic-water-specifications-comparison"
     },
     {
@@ -1452,8 +1452,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 7,
-      "publishAt": "2027-02-12T09:00:00Z",
+      "week": 10,
+      "publishAt": "2027-03-05T09:00:00Z",
       "url": "/blog/cjc-1295-ipamorelin-uk-buying-guide"
     },
     {
@@ -1481,8 +1481,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 7,
-      "publishAt": "2027-02-15T09:00:00Z",
+      "week": 10,
+      "publishAt": "2027-03-08T09:00:00Z",
       "url": "/blog/cjc-1295-ipamorelin-storage-handling-explainer"
     },
     {
@@ -1510,8 +1510,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 7,
-      "publishAt": "2027-02-17T09:00:00Z",
+      "week": 10,
+      "publishAt": "2027-03-10T09:00:00Z",
       "url": "/blog/cjc-1295-ipamorelin-specifications-comparison"
     },
     {
@@ -1620,7 +1620,7 @@
       ],
       "targetPage": "/product/semax",
       "priority": 1,
-      "status": "queued",
+      "status": "archived",
       "promotionChecklist": [
         "Verify live URL & Quick Answer block after deploy",
         "Share summary link in researcher newsletter",
@@ -1646,7 +1646,7 @@
       ],
       "targetPage": "/product/semax",
       "priority": 1,
-      "status": "queued",
+      "status": "archived",
       "promotionChecklist": [
         "Verify live URL & Quick Answer block after deploy",
         "Share summary link in researcher newsletter",
@@ -1672,7 +1672,7 @@
       ],
       "targetPage": "/product/semax",
       "priority": 1,
-      "status": "queued",
+      "status": "archived",
       "promotionChecklist": [
         "Verify live URL & Quick Answer block after deploy",
         "Share summary link in researcher newsletter",
@@ -1704,8 +1704,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 4,
-      "publishAt": "2027-01-22T09:00:00Z",
+      "week": 7,
+      "publishAt": "2027-02-12T09:00:00Z",
       "url": "/blog/bpc157-tb500-uk-buying-guide"
     },
     {
@@ -1733,8 +1733,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 4,
-      "publishAt": "2027-01-25T09:00:00Z",
+      "week": 7,
+      "publishAt": "2027-02-15T09:00:00Z",
       "url": "/blog/bpc157-tb500-storage-handling-explainer"
     },
     {
@@ -1762,8 +1762,8 @@
         "Share summary link in researcher newsletter",
         "Cross-link from related product & COA pages"
       ],
-      "week": 4,
-      "publishAt": "2027-01-27T09:00:00Z",
+      "week": 7,
+      "publishAt": "2027-02-17T09:00:00Z",
       "url": "/blog/bpc157-tb500-specifications-comparison"
     },
     {
@@ -2877,6 +2877,2415 @@
         "Can UK institutions order research peptide shipping uk in bulk?"
       ],
       "targetPage": "/shipping",
+      "priority": 3,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-semax-1",
+      "keyword": "semax",
+      "secondaryKeywords": [
+        "peptides semax",
+        "semax uk",
+        "semax peptide uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Semax: UK Laboratory Buying & COA Guide",
+      "slug": "semax-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order semax with COA verification?",
+        "What batch purity checks apply to semax?",
+        "How long does tracked UK delivery take for semax?"
+      ],
+      "targetPage": "/product/semax",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-semax-2",
+      "keyword": "semax",
+      "secondaryKeywords": [
+        "peptides semax",
+        "semax uk",
+        "semax peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Semax",
+      "slug": "semax-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should semax be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for semax?",
+        "How do labs calculate dilution volumes for semax?"
+      ],
+      "targetPage": "/product/semax",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-semax-3",
+      "keyword": "semax",
+      "secondaryKeywords": [
+        "peptides semax",
+        "semax uk",
+        "semax peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Semax: Specifications, Variants & Bulk Tiers",
+      "slug": "semax-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which semax specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for semax?",
+        "Can UK institutions order semax in bulk?"
+      ],
+      "targetPage": "/product/semax",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-tesamorelin-peptide-1",
+      "keyword": "tesamorelin peptide",
+      "secondaryKeywords": [
+        "tesamorelin uk",
+        "tesa peptide",
+        "tesamorelin peptide uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Tesamorelin Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "tesamorelin-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order tesamorelin peptide with COA verification?",
+        "What batch purity checks apply to tesamorelin peptide?",
+        "How long does tracked UK delivery take for tesamorelin peptide?"
+      ],
+      "targetPage": "/product/tesamorelin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-tesamorelin-peptide-2",
+      "keyword": "tesamorelin peptide",
+      "secondaryKeywords": [
+        "tesamorelin uk",
+        "tesa peptide",
+        "tesamorelin peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Tesamorelin Peptide",
+      "slug": "tesamorelin-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should tesamorelin peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for tesamorelin peptide?",
+        "How do labs calculate dilution volumes for tesamorelin peptide?"
+      ],
+      "targetPage": "/product/tesamorelin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-tesamorelin-peptide-3",
+      "keyword": "tesamorelin peptide",
+      "secondaryKeywords": [
+        "tesamorelin uk",
+        "tesa peptide",
+        "tesamorelin peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Tesamorelin Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "tesamorelin-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which tesamorelin peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for tesamorelin peptide?",
+        "Can UK institutions order tesamorelin peptide in bulk?"
+      ],
+      "targetPage": "/product/tesamorelin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-mots-c-peptide-1",
+      "keyword": "mots c peptide",
+      "secondaryKeywords": [
+        "mots-c",
+        "mots c peptide uk",
+        "mots-c peptide uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "MOTS C Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "mots-c-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order mots c peptide with COA verification?",
+        "What batch purity checks apply to mots c peptide?",
+        "How long does tracked UK delivery take for mots c peptide?"
+      ],
+      "targetPage": "/product/mots-c",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-mots-c-peptide-2",
+      "keyword": "mots c peptide",
+      "secondaryKeywords": [
+        "mots-c",
+        "mots c peptide uk",
+        "mots-c peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify MOTS C Peptide",
+      "slug": "mots-c-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should mots c peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for mots c peptide?",
+        "How do labs calculate dilution volumes for mots c peptide?"
+      ],
+      "targetPage": "/product/mots-c",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-mots-c-peptide-3",
+      "keyword": "mots c peptide",
+      "secondaryKeywords": [
+        "mots-c",
+        "mots c peptide uk",
+        "mots-c peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "MOTS C Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "mots-c-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which mots c peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for mots c peptide?",
+        "Can UK institutions order mots c peptide in bulk?"
+      ],
+      "targetPage": "/product/mots-c",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ghk-cu-peptide-1",
+      "keyword": "ghk-cu peptide",
+      "secondaryKeywords": [
+        "ghkcu",
+        "ghk-cu peptide uk",
+        "ghk cu 50mg"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "GHK-Cu Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "ghk-cu-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order ghk-cu peptide with COA verification?",
+        "What batch purity checks apply to ghk-cu peptide?",
+        "How long does tracked UK delivery take for ghk-cu peptide?"
+      ],
+      "targetPage": "/product/ghk-cu",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ghk-cu-peptide-2",
+      "keyword": "ghk-cu peptide",
+      "secondaryKeywords": [
+        "ghkcu",
+        "ghk-cu peptide uk",
+        "ghk cu 50mg"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify GHK-Cu Peptide",
+      "slug": "ghk-cu-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should ghk-cu peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for ghk-cu peptide?",
+        "How do labs calculate dilution volumes for ghk-cu peptide?"
+      ],
+      "targetPage": "/product/ghk-cu",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ghk-cu-peptide-3",
+      "keyword": "ghk-cu peptide",
+      "secondaryKeywords": [
+        "ghkcu",
+        "ghk-cu peptide uk",
+        "ghk cu 50mg"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "GHK-Cu Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "ghk-cu-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which ghk-cu peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for ghk-cu peptide?",
+        "Can UK institutions order ghk-cu peptide in bulk?"
+      ],
+      "targetPage": "/product/ghk-cu",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-epithalon-1",
+      "keyword": "epithalon",
+      "secondaryKeywords": [
+        "epitalon peptide",
+        "epithalon peptide",
+        "epitalon peptide uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Epithalon: UK Laboratory Buying & COA Guide",
+      "slug": "epithalon-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order epithalon with COA verification?",
+        "What batch purity checks apply to epithalon?",
+        "How long does tracked UK delivery take for epithalon?"
+      ],
+      "targetPage": "/product/epithalon",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 12,
+      "publishAt": "2027-03-19T09:00:00Z",
+      "url": "/blog/epithalon-uk-buying-guide"
+    },
+    {
+      "id": "topic-epithalon-2",
+      "keyword": "epithalon",
+      "secondaryKeywords": [
+        "epitalon peptide",
+        "epithalon peptide",
+        "epitalon peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Epithalon",
+      "slug": "epithalon-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should epithalon be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for epithalon?",
+        "How do labs calculate dilution volumes for epithalon?"
+      ],
+      "targetPage": "/product/epithalon",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 12,
+      "publishAt": "2027-03-22T09:00:00Z",
+      "url": "/blog/epithalon-storage-handling-explainer"
+    },
+    {
+      "id": "topic-epithalon-3",
+      "keyword": "epithalon",
+      "secondaryKeywords": [
+        "epitalon peptide",
+        "epithalon peptide",
+        "epitalon peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Epithalon: Specifications, Variants & Bulk Tiers",
+      "slug": "epithalon-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which epithalon specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for epithalon?",
+        "Can UK institutions order epithalon in bulk?"
+      ],
+      "targetPage": "/product/epithalon",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 12,
+      "publishAt": "2027-03-24T09:00:00Z",
+      "url": "/blog/epithalon-specifications-comparison"
+    },
+    {
+      "id": "topic-thymosin-alpha-1-1",
+      "keyword": "thymosin alpha 1",
+      "secondaryKeywords": [
+        "alpha 1 thymosin",
+        "thymogen alpha-1"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Thymosin Alpha 1: UK Laboratory Buying & COA Guide",
+      "slug": "thymosin-alpha-1-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order thymosin alpha 1 with COA verification?",
+        "What batch purity checks apply to thymosin alpha 1?",
+        "How long does tracked UK delivery take for thymosin alpha 1?"
+      ],
+      "targetPage": "/product/thymosin-alpha-1",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-thymosin-alpha-1-2",
+      "keyword": "thymosin alpha 1",
+      "secondaryKeywords": [
+        "alpha 1 thymosin",
+        "thymogen alpha-1"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Thymosin Alpha 1",
+      "slug": "thymosin-alpha-1-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should thymosin alpha 1 be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for thymosin alpha 1?",
+        "How do labs calculate dilution volumes for thymosin alpha 1?"
+      ],
+      "targetPage": "/product/thymosin-alpha-1",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-thymosin-alpha-1-3",
+      "keyword": "thymosin alpha 1",
+      "secondaryKeywords": [
+        "alpha 1 thymosin",
+        "thymogen alpha-1"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Thymosin Alpha 1: Specifications, Variants & Bulk Tiers",
+      "slug": "thymosin-alpha-1-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which thymosin alpha 1 specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for thymosin alpha 1?",
+        "Can UK institutions order thymosin alpha 1 in bulk?"
+      ],
+      "targetPage": "/product/thymosin-alpha-1",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pt141-peptide-1",
+      "keyword": "pt141 peptide",
+      "secondaryKeywords": [
+        "pt 141 uk",
+        "pt-141 uk",
+        "buy pt 141 uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "PT-141 Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "pt141-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order pt141 peptide with COA verification?",
+        "What batch purity checks apply to pt141 peptide?",
+        "How long does tracked UK delivery take for pt141 peptide?"
+      ],
+      "targetPage": "/product/pt-141",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pt141-peptide-2",
+      "keyword": "pt141 peptide",
+      "secondaryKeywords": [
+        "pt 141 uk",
+        "pt-141 uk",
+        "buy pt 141 uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify PT-141 Peptide",
+      "slug": "pt141-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should pt141 peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for pt141 peptide?",
+        "How do labs calculate dilution volumes for pt141 peptide?"
+      ],
+      "targetPage": "/product/pt-141",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pt141-peptide-3",
+      "keyword": "pt141 peptide",
+      "secondaryKeywords": [
+        "pt 141 uk",
+        "pt-141 uk",
+        "buy pt 141 uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "PT-141 Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "pt141-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which pt141 peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for pt141 peptide?",
+        "Can UK institutions order pt141 peptide in bulk?"
+      ],
+      "targetPage": "/product/pt-141",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pinealon-peptide-1",
+      "keyword": "pinealon peptide",
+      "secondaryKeywords": [
+        "pinealon research peptide uk",
+        "pinealon 10mg"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Pinealon Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "pinealon-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order pinealon peptide with COA verification?",
+        "What batch purity checks apply to pinealon peptide?",
+        "How long does tracked UK delivery take for pinealon peptide?"
+      ],
+      "targetPage": "/product/pinealon",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pinealon-peptide-2",
+      "keyword": "pinealon peptide",
+      "secondaryKeywords": [
+        "pinealon research peptide uk",
+        "pinealon 10mg"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Pinealon Peptide",
+      "slug": "pinealon-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should pinealon peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for pinealon peptide?",
+        "How do labs calculate dilution volumes for pinealon peptide?"
+      ],
+      "targetPage": "/product/pinealon",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pinealon-peptide-3",
+      "keyword": "pinealon peptide",
+      "secondaryKeywords": [
+        "pinealon research peptide uk",
+        "pinealon 10mg"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Pinealon Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "pinealon-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which pinealon peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for pinealon peptide?",
+        "Can UK institutions order pinealon peptide in bulk?"
+      ],
+      "targetPage": "/product/pinealon",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-aod-9604-1",
+      "keyword": "aod-9604",
+      "secondaryKeywords": [
+        "aod9604 peptide",
+        "aod-9604 peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "AOD-9604: UK Laboratory Buying & COA Guide",
+      "slug": "aod-9604-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order aod-9604 with COA verification?",
+        "What batch purity checks apply to aod-9604?",
+        "How long does tracked UK delivery take for aod-9604?"
+      ],
+      "targetPage": "/product/aod9604",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 4,
+      "publishAt": "2027-01-22T09:00:00Z",
+      "url": "/blog/aod-9604-uk-buying-guide"
+    },
+    {
+      "id": "topic-aod-9604-2",
+      "keyword": "aod-9604",
+      "secondaryKeywords": [
+        "aod9604 peptide",
+        "aod-9604 peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify AOD-9604",
+      "slug": "aod-9604-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should aod-9604 be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for aod-9604?",
+        "How do labs calculate dilution volumes for aod-9604?"
+      ],
+      "targetPage": "/product/aod9604",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 4,
+      "publishAt": "2027-01-25T09:00:00Z",
+      "url": "/blog/aod-9604-storage-handling-explainer"
+    },
+    {
+      "id": "topic-aod-9604-3",
+      "keyword": "aod-9604",
+      "secondaryKeywords": [
+        "aod9604 peptide",
+        "aod-9604 peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "AOD-9604: Specifications, Variants & Bulk Tiers",
+      "slug": "aod-9604-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which aod-9604 specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for aod-9604?",
+        "Can UK institutions order aod-9604 in bulk?"
+      ],
+      "targetPage": "/product/aod9604",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 4,
+      "publishAt": "2027-01-27T09:00:00Z",
+      "url": "/blog/aod-9604-specifications-comparison"
+    },
+    {
+      "id": "topic-glutathione-peptide-1",
+      "keyword": "glutathione peptide",
+      "secondaryKeywords": [
+        "l-glutathione research peptide uk",
+        "glutathione vial uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Glutathione Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "glutathione-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order glutathione peptide with COA verification?",
+        "What batch purity checks apply to glutathione peptide?",
+        "How long does tracked UK delivery take for glutathione peptide?"
+      ],
+      "targetPage": "/product/glutathione",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-glutathione-peptide-2",
+      "keyword": "glutathione peptide",
+      "secondaryKeywords": [
+        "l-glutathione research peptide uk",
+        "glutathione vial uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Glutathione Peptide",
+      "slug": "glutathione-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should glutathione peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for glutathione peptide?",
+        "How do labs calculate dilution volumes for glutathione peptide?"
+      ],
+      "targetPage": "/product/glutathione",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-glutathione-peptide-3",
+      "keyword": "glutathione peptide",
+      "secondaryKeywords": [
+        "l-glutathione research peptide uk",
+        "glutathione vial uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Glutathione Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "glutathione-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which glutathione peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for glutathione peptide?",
+        "Can UK institutions order glutathione peptide in bulk?"
+      ],
+      "targetPage": "/product/glutathione",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-adamax-1",
+      "keyword": "adamax",
+      "secondaryKeywords": [
+        "adamax peptide uk",
+        "adamax 5mg"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Adamax: UK Laboratory Buying & COA Guide",
+      "slug": "adamax-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order adamax with COA verification?",
+        "What batch purity checks apply to adamax?",
+        "How long does tracked UK delivery take for adamax?"
+      ],
+      "targetPage": "/product/adamax",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 2,
+      "publishAt": "2027-01-08T09:00:00Z",
+      "url": "/blog/adamax-uk-buying-guide"
+    },
+    {
+      "id": "topic-adamax-2",
+      "keyword": "adamax",
+      "secondaryKeywords": [
+        "adamax peptide uk",
+        "adamax 5mg"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Adamax",
+      "slug": "adamax-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should adamax be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for adamax?",
+        "How do labs calculate dilution volumes for adamax?"
+      ],
+      "targetPage": "/product/adamax",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 2,
+      "publishAt": "2027-01-11T09:00:00Z",
+      "url": "/blog/adamax-storage-handling-explainer"
+    },
+    {
+      "id": "topic-adamax-3",
+      "keyword": "adamax",
+      "secondaryKeywords": [
+        "adamax peptide uk",
+        "adamax 5mg"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Adamax: Specifications, Variants & Bulk Tiers",
+      "slug": "adamax-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which adamax specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for adamax?",
+        "Can UK institutions order adamax in bulk?"
+      ],
+      "targetPage": "/product/adamax",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 2,
+      "publishAt": "2027-01-13T09:00:00Z",
+      "url": "/blog/adamax-specifications-comparison"
+    },
+    {
+      "id": "topic-ahk-cu-1",
+      "keyword": "ahk cu",
+      "secondaryKeywords": [
+        "ahk-cu copper peptide",
+        "ahk cu uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "AHK Cu: UK Laboratory Buying & COA Guide",
+      "slug": "ahk-cu-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order ahk cu with COA verification?",
+        "What batch purity checks apply to ahk cu?",
+        "How long does tracked UK delivery take for ahk cu?"
+      ],
+      "targetPage": "/product/ahk-cu",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 3,
+      "publishAt": "2027-01-15T09:00:00Z",
+      "url": "/blog/ahk-cu-uk-buying-guide"
+    },
+    {
+      "id": "topic-ahk-cu-2",
+      "keyword": "ahk cu",
+      "secondaryKeywords": [
+        "ahk-cu copper peptide",
+        "ahk cu uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify AHK Cu",
+      "slug": "ahk-cu-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should ahk cu be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for ahk cu?",
+        "How do labs calculate dilution volumes for ahk cu?"
+      ],
+      "targetPage": "/product/ahk-cu",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 3,
+      "publishAt": "2027-01-18T09:00:00Z",
+      "url": "/blog/ahk-cu-storage-handling-explainer"
+    },
+    {
+      "id": "topic-ahk-cu-3",
+      "keyword": "ahk cu",
+      "secondaryKeywords": [
+        "ahk-cu copper peptide",
+        "ahk cu uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "AHK Cu: Specifications, Variants & Bulk Tiers",
+      "slug": "ahk-cu-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which ahk cu specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for ahk cu?",
+        "Can UK institutions order ahk cu in bulk?"
+      ],
+      "targetPage": "/product/ahk-cu",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 3,
+      "publishAt": "2027-01-20T09:00:00Z",
+      "url": "/blog/ahk-cu-specifications-comparison"
+    },
+    {
+      "id": "topic-cjc-1295-no-dac-1",
+      "keyword": "cjc 1295 no dac",
+      "secondaryKeywords": [
+        "cjc no dac",
+        "cjc-1295 without dac uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "CJC 1295 No DAC: UK Laboratory Buying & COA Guide",
+      "slug": "cjc-1295-no-dac-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order cjc 1295 no dac with COA verification?",
+        "What batch purity checks apply to cjc 1295 no dac?",
+        "How long does tracked UK delivery take for cjc 1295 no dac?"
+      ],
+      "targetPage": "/product/cjc-1295-without-dac",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 11,
+      "publishAt": "2027-03-12T09:00:00Z",
+      "url": "/blog/cjc-1295-no-dac-uk-buying-guide"
+    },
+    {
+      "id": "topic-cjc-1295-no-dac-2",
+      "keyword": "cjc 1295 no dac",
+      "secondaryKeywords": [
+        "cjc no dac",
+        "cjc-1295 without dac uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify CJC 1295 No DAC",
+      "slug": "cjc-1295-no-dac-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should cjc 1295 no dac be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for cjc 1295 no dac?",
+        "How do labs calculate dilution volumes for cjc 1295 no dac?"
+      ],
+      "targetPage": "/product/cjc-1295-without-dac",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 11,
+      "publishAt": "2027-03-15T09:00:00Z",
+      "url": "/blog/cjc-1295-no-dac-storage-handling-explainer"
+    },
+    {
+      "id": "topic-cjc-1295-no-dac-3",
+      "keyword": "cjc 1295 no dac",
+      "secondaryKeywords": [
+        "cjc no dac",
+        "cjc-1295 without dac uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "CJC 1295 No DAC: Specifications, Variants & Bulk Tiers",
+      "slug": "cjc-1295-no-dac-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which cjc 1295 no dac specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for cjc 1295 no dac?",
+        "Can UK institutions order cjc 1295 no dac in bulk?"
+      ],
+      "targetPage": "/product/cjc-1295-without-dac",
+      "priority": 1,
+      "status": "scheduled",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ],
+      "week": 11,
+      "publishAt": "2027-03-17T09:00:00Z",
+      "url": "/blog/cjc-1295-no-dac-specifications-comparison"
+    },
+    {
+      "id": "topic-thymalin-1",
+      "keyword": "thymalin",
+      "secondaryKeywords": [
+        "thymalin peptide",
+        "thymalin bioregulator uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Thymalin: UK Laboratory Buying & COA Guide",
+      "slug": "thymalin-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order thymalin with COA verification?",
+        "What batch purity checks apply to thymalin?",
+        "How long does tracked UK delivery take for thymalin?"
+      ],
+      "targetPage": "/product/thymalin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-thymalin-2",
+      "keyword": "thymalin",
+      "secondaryKeywords": [
+        "thymalin peptide",
+        "thymalin bioregulator uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Thymalin",
+      "slug": "thymalin-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should thymalin be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for thymalin?",
+        "How do labs calculate dilution volumes for thymalin?"
+      ],
+      "targetPage": "/product/thymalin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-thymalin-3",
+      "keyword": "thymalin",
+      "secondaryKeywords": [
+        "thymalin peptide",
+        "thymalin bioregulator uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Thymalin: Specifications, Variants & Bulk Tiers",
+      "slug": "thymalin-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which thymalin specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for thymalin?",
+        "Can UK institutions order thymalin in bulk?"
+      ],
+      "targetPage": "/product/thymalin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ipamorelin-uk-1",
+      "keyword": "ipamorelin uk",
+      "secondaryKeywords": [
+        "buy ipamorelin",
+        "buy ipamorelin uk",
+        "ipamorelin 5mg"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Ipamorelin UK: UK Laboratory Buying & COA Guide",
+      "slug": "ipamorelin-uk-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order ipamorelin uk with COA verification?",
+        "What batch purity checks apply to ipamorelin uk?",
+        "How long does tracked UK delivery take for ipamorelin uk?"
+      ],
+      "targetPage": "/product/ipamorelin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ipamorelin-uk-2",
+      "keyword": "ipamorelin uk",
+      "secondaryKeywords": [
+        "buy ipamorelin",
+        "buy ipamorelin uk",
+        "ipamorelin 5mg"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Ipamorelin UK",
+      "slug": "ipamorelin-uk-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should ipamorelin uk be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for ipamorelin uk?",
+        "How do labs calculate dilution volumes for ipamorelin uk?"
+      ],
+      "targetPage": "/product/ipamorelin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ipamorelin-uk-3",
+      "keyword": "ipamorelin uk",
+      "secondaryKeywords": [
+        "buy ipamorelin",
+        "buy ipamorelin uk",
+        "ipamorelin 5mg"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Ipamorelin UK: Specifications, Variants & Bulk Tiers",
+      "slug": "ipamorelin-uk-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which ipamorelin uk specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for ipamorelin uk?",
+        "Can UK institutions order ipamorelin uk in bulk?"
+      ],
+      "targetPage": "/product/ipamorelin",
+      "priority": 1,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-hexarelin-1",
+      "keyword": "hexarelin",
+      "secondaryKeywords": [
+        "hexarelin acetate research peptide",
+        "hexarelin uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Hexarelin: UK Laboratory Buying & COA Guide",
+      "slug": "hexarelin-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order hexarelin with COA verification?",
+        "What batch purity checks apply to hexarelin?",
+        "How long does tracked UK delivery take for hexarelin?"
+      ],
+      "targetPage": "/product/hexarelin-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-hexarelin-2",
+      "keyword": "hexarelin",
+      "secondaryKeywords": [
+        "hexarelin acetate research peptide",
+        "hexarelin uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Hexarelin",
+      "slug": "hexarelin-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should hexarelin be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for hexarelin?",
+        "How do labs calculate dilution volumes for hexarelin?"
+      ],
+      "targetPage": "/product/hexarelin-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-hexarelin-3",
+      "keyword": "hexarelin",
+      "secondaryKeywords": [
+        "hexarelin acetate research peptide",
+        "hexarelin uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Hexarelin: Specifications, Variants & Bulk Tiers",
+      "slug": "hexarelin-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which hexarelin specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for hexarelin?",
+        "Can UK institutions order hexarelin in bulk?"
+      ],
+      "targetPage": "/product/hexarelin-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-p21-peptide-1",
+      "keyword": "p21 peptide",
+      "secondaryKeywords": [
+        "po21",
+        "p21 research peptide uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "P21 Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "p21-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order p21 peptide with COA verification?",
+        "What batch purity checks apply to p21 peptide?",
+        "How long does tracked UK delivery take for p21 peptide?"
+      ],
+      "targetPage": "/product/p21",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-p21-peptide-2",
+      "keyword": "p21 peptide",
+      "secondaryKeywords": [
+        "po21",
+        "p21 research peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify P21 Peptide",
+      "slug": "p21-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should p21 peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for p21 peptide?",
+        "How do labs calculate dilution volumes for p21 peptide?"
+      ],
+      "targetPage": "/product/p21",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-p21-peptide-3",
+      "keyword": "p21 peptide",
+      "secondaryKeywords": [
+        "po21",
+        "p21 research peptide uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "P21 Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "p21-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which p21 peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for p21 peptide?",
+        "Can UK institutions order p21 peptide in bulk?"
+      ],
+      "targetPage": "/product/p21",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-kisspeptin-10-1",
+      "keyword": "kisspeptin-10",
+      "secondaryKeywords": [
+        "kisspeptin 10",
+        "kiss peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Kisspeptin-10: UK Laboratory Buying & COA Guide",
+      "slug": "kisspeptin-10-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order kisspeptin-10 with COA verification?",
+        "What batch purity checks apply to kisspeptin-10?",
+        "How long does tracked UK delivery take for kisspeptin-10?"
+      ],
+      "targetPage": "/product/kisspeptin-10",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-kisspeptin-10-2",
+      "keyword": "kisspeptin-10",
+      "secondaryKeywords": [
+        "kisspeptin 10",
+        "kiss peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Kisspeptin-10",
+      "slug": "kisspeptin-10-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should kisspeptin-10 be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for kisspeptin-10?",
+        "How do labs calculate dilution volumes for kisspeptin-10?"
+      ],
+      "targetPage": "/product/kisspeptin-10",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-kisspeptin-10-3",
+      "keyword": "kisspeptin-10",
+      "secondaryKeywords": [
+        "kisspeptin 10",
+        "kiss peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Kisspeptin-10: Specifications, Variants & Bulk Tiers",
+      "slug": "kisspeptin-10-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which kisspeptin-10 specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for kisspeptin-10?",
+        "Can UK institutions order kisspeptin-10 in bulk?"
+      ],
+      "targetPage": "/product/kisspeptin-10",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ara-290-peptide-1",
+      "keyword": "ara 290 peptide",
+      "secondaryKeywords": [
+        "ara 290",
+        "ara290"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "ARA 290 Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "ara-290-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order ara 290 peptide with COA verification?",
+        "What batch purity checks apply to ara 290 peptide?",
+        "How long does tracked UK delivery take for ara 290 peptide?"
+      ],
+      "targetPage": "/product/ara-290",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ara-290-peptide-2",
+      "keyword": "ara 290 peptide",
+      "secondaryKeywords": [
+        "ara 290",
+        "ara290"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify ARA 290 Peptide",
+      "slug": "ara-290-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should ara 290 peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for ara 290 peptide?",
+        "How do labs calculate dilution volumes for ara 290 peptide?"
+      ],
+      "targetPage": "/product/ara-290",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ara-290-peptide-3",
+      "keyword": "ara 290 peptide",
+      "secondaryKeywords": [
+        "ara 290",
+        "ara290"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "ARA 290 Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "ara-290-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which ara 290 peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for ara 290 peptide?",
+        "Can UK institutions order ara 290 peptide in bulk?"
+      ],
+      "targetPage": "/product/ara-290",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ghrp6-1",
+      "keyword": "ghrp6",
+      "secondaryKeywords": [
+        "ghrp - 6",
+        "ghrp-6 acetate uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "GHRP-6: UK Laboratory Buying & COA Guide",
+      "slug": "ghrp6-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order ghrp6 with COA verification?",
+        "What batch purity checks apply to ghrp6?",
+        "How long does tracked UK delivery take for ghrp6?"
+      ],
+      "targetPage": "/product/ghrp-6-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ghrp6-2",
+      "keyword": "ghrp6",
+      "secondaryKeywords": [
+        "ghrp - 6",
+        "ghrp-6 acetate uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify GHRP-6",
+      "slug": "ghrp6-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should ghrp6 be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for ghrp6?",
+        "How do labs calculate dilution volumes for ghrp6?"
+      ],
+      "targetPage": "/product/ghrp-6-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ghrp6-3",
+      "keyword": "ghrp6",
+      "secondaryKeywords": [
+        "ghrp - 6",
+        "ghrp-6 acetate uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "GHRP-6: Specifications, Variants & Bulk Tiers",
+      "slug": "ghrp6-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which ghrp6 specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for ghrp6?",
+        "Can UK institutions order ghrp6 in bulk?"
+      ],
+      "targetPage": "/product/ghrp-6-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-mgf-peptide-1",
+      "keyword": "mgf peptide",
+      "secondaryKeywords": [
+        "mechano growth factor research peptide",
+        "mgf 2mg uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "MGF Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "mgf-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order mgf peptide with COA verification?",
+        "What batch purity checks apply to mgf peptide?",
+        "How long does tracked UK delivery take for mgf peptide?"
+      ],
+      "targetPage": "/product/mgf",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-mgf-peptide-2",
+      "keyword": "mgf peptide",
+      "secondaryKeywords": [
+        "mechano growth factor research peptide",
+        "mgf 2mg uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify MGF Peptide",
+      "slug": "mgf-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should mgf peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for mgf peptide?",
+        "How do labs calculate dilution volumes for mgf peptide?"
+      ],
+      "targetPage": "/product/mgf",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-mgf-peptide-3",
+      "keyword": "mgf peptide",
+      "secondaryKeywords": [
+        "mechano growth factor research peptide",
+        "mgf 2mg uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "MGF Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "mgf-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which mgf peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for mgf peptide?",
+        "Can UK institutions order mgf peptide in bulk?"
+      ],
+      "targetPage": "/product/mgf",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-peg-mgf-1",
+      "keyword": "peg mgf",
+      "secondaryKeywords": [
+        "peg mgf peptide",
+        "peg-mgf uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "PEG MGF: UK Laboratory Buying & COA Guide",
+      "slug": "peg-mgf-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order peg mgf with COA verification?",
+        "What batch purity checks apply to peg mgf?",
+        "How long does tracked UK delivery take for peg mgf?"
+      ],
+      "targetPage": "/product/peg-mgf",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-peg-mgf-2",
+      "keyword": "peg mgf",
+      "secondaryKeywords": [
+        "peg mgf peptide",
+        "peg-mgf uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify PEG MGF",
+      "slug": "peg-mgf-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should peg mgf be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for peg mgf?",
+        "How do labs calculate dilution volumes for peg mgf?"
+      ],
+      "targetPage": "/product/peg-mgf",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-peg-mgf-3",
+      "keyword": "peg mgf",
+      "secondaryKeywords": [
+        "peg mgf peptide",
+        "peg-mgf uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "PEG MGF: Specifications, Variants & Bulk Tiers",
+      "slug": "peg-mgf-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which peg mgf specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for peg mgf?",
+        "Can UK institutions order peg mgf in bulk?"
+      ],
+      "targetPage": "/product/peg-mgf",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ace-031-peptide-1",
+      "keyword": "ace 031 peptide",
+      "secondaryKeywords": [
+        "ace 031",
+        "ace-031 peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "ACE 031 Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "ace-031-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order ace 031 peptide with COA verification?",
+        "What batch purity checks apply to ace 031 peptide?",
+        "How long does tracked UK delivery take for ace 031 peptide?"
+      ],
+      "targetPage": "/product/ace-031",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ace-031-peptide-2",
+      "keyword": "ace 031 peptide",
+      "secondaryKeywords": [
+        "ace 031",
+        "ace-031 peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify ACE 031 Peptide",
+      "slug": "ace-031-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should ace 031 peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for ace 031 peptide?",
+        "How do labs calculate dilution volumes for ace 031 peptide?"
+      ],
+      "targetPage": "/product/ace-031",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-ace-031-peptide-3",
+      "keyword": "ace 031 peptide",
+      "secondaryKeywords": [
+        "ace 031",
+        "ace-031 peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "ACE 031 Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "ace-031-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which ace 031 peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for ace 031 peptide?",
+        "Can UK institutions order ace 031 peptide in bulk?"
+      ],
+      "targetPage": "/product/ace-031",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-foxo4-dri-1",
+      "keyword": "foxo4-dri",
+      "secondaryKeywords": [
+        "fox04 peptide",
+        "fox04-dri"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "FOXO4-DRI: UK Laboratory Buying & COA Guide",
+      "slug": "foxo4-dri-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order foxo4-dri with COA verification?",
+        "What batch purity checks apply to foxo4-dri?",
+        "How long does tracked UK delivery take for foxo4-dri?"
+      ],
+      "targetPage": "/product/foxo4-dri",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-foxo4-dri-2",
+      "keyword": "foxo4-dri",
+      "secondaryKeywords": [
+        "fox04 peptide",
+        "fox04-dri"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify FOXO4-DRI",
+      "slug": "foxo4-dri-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should foxo4-dri be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for foxo4-dri?",
+        "How do labs calculate dilution volumes for foxo4-dri?"
+      ],
+      "targetPage": "/product/foxo4-dri",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-foxo4-dri-3",
+      "keyword": "foxo4-dri",
+      "secondaryKeywords": [
+        "fox04 peptide",
+        "fox04-dri"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "FOXO4-DRI: Specifications, Variants & Bulk Tiers",
+      "slug": "foxo4-dri-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which foxo4-dri specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for foxo4-dri?",
+        "Can UK institutions order foxo4-dri in bulk?"
+      ],
+      "targetPage": "/product/foxo4-dri",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-adipotide-peptide-1",
+      "keyword": "adipotide peptide",
+      "secondaryKeywords": [
+        "ftpp adipotide uk",
+        "adipotide research peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Adipotide Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "adipotide-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order adipotide peptide with COA verification?",
+        "What batch purity checks apply to adipotide peptide?",
+        "How long does tracked UK delivery take for adipotide peptide?"
+      ],
+      "targetPage": "/product/adipotide",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-adipotide-peptide-2",
+      "keyword": "adipotide peptide",
+      "secondaryKeywords": [
+        "ftpp adipotide uk",
+        "adipotide research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Adipotide Peptide",
+      "slug": "adipotide-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should adipotide peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for adipotide peptide?",
+        "How do labs calculate dilution volumes for adipotide peptide?"
+      ],
+      "targetPage": "/product/adipotide",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-adipotide-peptide-3",
+      "keyword": "adipotide peptide",
+      "secondaryKeywords": [
+        "ftpp adipotide uk",
+        "adipotide research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Adipotide Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "adipotide-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which adipotide peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for adipotide peptide?",
+        "Can UK institutions order adipotide peptide in bulk?"
+      ],
+      "targetPage": "/product/adipotide",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-buy-tb500-1",
+      "keyword": "buy tb500",
+      "secondaryKeywords": [
+        "tb500 5mg",
+        "buy tb 500",
+        "tb-500 thymosin beta 4 uk"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Buy TB-500: UK Laboratory Buying & COA Guide",
+      "slug": "buy-tb500-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order buy tb500 with COA verification?",
+        "What batch purity checks apply to buy tb500?",
+        "How long does tracked UK delivery take for buy tb500?"
+      ],
+      "targetPage": "/product/tb500-thymosin-beta-4-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-buy-tb500-2",
+      "keyword": "buy tb500",
+      "secondaryKeywords": [
+        "tb500 5mg",
+        "buy tb 500",
+        "tb-500 thymosin beta 4 uk"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Buy TB-500",
+      "slug": "buy-tb500-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should buy tb500 be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for buy tb500?",
+        "How do labs calculate dilution volumes for buy tb500?"
+      ],
+      "targetPage": "/product/tb500-thymosin-beta-4-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-buy-tb500-3",
+      "keyword": "buy tb500",
+      "secondaryKeywords": [
+        "tb500 5mg",
+        "buy tb 500",
+        "tb-500 thymosin beta 4 uk"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Buy TB-500: Specifications, Variants & Bulk Tiers",
+      "slug": "buy-tb500-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which buy tb500 specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for buy tb500?",
+        "Can UK institutions order buy tb500 in bulk?"
+      ],
+      "targetPage": "/product/tb500-thymosin-beta-4-acetate",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pnc-27-peptide-1",
+      "keyword": "pnc 27 peptide",
+      "secondaryKeywords": [
+        "pnc 27",
+        "pnc-27 research peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "PNC 27 Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "pnc-27-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order pnc 27 peptide with COA verification?",
+        "What batch purity checks apply to pnc 27 peptide?",
+        "How long does tracked UK delivery take for pnc 27 peptide?"
+      ],
+      "targetPage": "/product/pnc-27",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pnc-27-peptide-2",
+      "keyword": "pnc 27 peptide",
+      "secondaryKeywords": [
+        "pnc 27",
+        "pnc-27 research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify PNC 27 Peptide",
+      "slug": "pnc-27-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should pnc 27 peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for pnc 27 peptide?",
+        "How do labs calculate dilution volumes for pnc 27 peptide?"
+      ],
+      "targetPage": "/product/pnc-27",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pnc-27-peptide-3",
+      "keyword": "pnc 27 peptide",
+      "secondaryKeywords": [
+        "pnc 27",
+        "pnc-27 research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "PNC 27 Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "pnc-27-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which pnc 27 peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for pnc 27 peptide?",
+        "Can UK institutions order pnc 27 peptide in bulk?"
+      ],
+      "targetPage": "/product/pnc-27",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-cagrilintide-peptides-1",
+      "keyword": "cagrilintide peptides",
+      "secondaryKeywords": [
+        "cagrilintide research peptide uk",
+        "cagrilintide 5mg"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Cagrilintide Peptides: UK Laboratory Buying & COA Guide",
+      "slug": "cagrilintide-peptides-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order cagrilintide peptides with COA verification?",
+        "What batch purity checks apply to cagrilintide peptides?",
+        "How long does tracked UK delivery take for cagrilintide peptides?"
+      ],
+      "targetPage": "/product/cagrilintide",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-cagrilintide-peptides-2",
+      "keyword": "cagrilintide peptides",
+      "secondaryKeywords": [
+        "cagrilintide research peptide uk",
+        "cagrilintide 5mg"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Cagrilintide Peptides",
+      "slug": "cagrilintide-peptides-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should cagrilintide peptides be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for cagrilintide peptides?",
+        "How do labs calculate dilution volumes for cagrilintide peptides?"
+      ],
+      "targetPage": "/product/cagrilintide",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-cagrilintide-peptides-3",
+      "keyword": "cagrilintide peptides",
+      "secondaryKeywords": [
+        "cagrilintide research peptide uk",
+        "cagrilintide 5mg"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Cagrilintide Peptides: Specifications, Variants & Bulk Tiers",
+      "slug": "cagrilintide-peptides-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which cagrilintide peptides specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for cagrilintide peptides?",
+        "Can UK institutions order cagrilintide peptides in bulk?"
+      ],
+      "targetPage": "/product/cagrilintide",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-selank-uk-1",
+      "keyword": "selank uk",
+      "secondaryKeywords": [
+        "selank peptide uk",
+        "selank research peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "Selank UK: UK Laboratory Buying & COA Guide",
+      "slug": "selank-uk-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order selank uk with COA verification?",
+        "What batch purity checks apply to selank uk?",
+        "How long does tracked UK delivery take for selank uk?"
+      ],
+      "targetPage": "/product/selank",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-selank-uk-2",
+      "keyword": "selank uk",
+      "secondaryKeywords": [
+        "selank peptide uk",
+        "selank research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify Selank UK",
+      "slug": "selank-uk-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should selank uk be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for selank uk?",
+        "How do labs calculate dilution volumes for selank uk?"
+      ],
+      "targetPage": "/product/selank",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-selank-uk-3",
+      "keyword": "selank uk",
+      "secondaryKeywords": [
+        "selank peptide uk",
+        "selank research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "Selank UK: Specifications, Variants & Bulk Tiers",
+      "slug": "selank-uk-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which selank uk specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for selank uk?",
+        "Can UK institutions order selank uk in bulk?"
+      ],
+      "targetPage": "/product/selank",
+      "priority": 2,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pe-22-28-peptide-1",
+      "keyword": "pe 22-28 peptide",
+      "secondaryKeywords": [
+        "pe-22-28 uk",
+        "pe 22-28 research peptide"
+      ],
+      "intent": "commercial",
+      "contentType": "buying-guide",
+      "workingTitle": "PE 22-28 Peptide: UK Laboratory Buying & COA Guide",
+      "slug": "pe-22-28-peptide-uk-buying-guide",
+      "angle": "Commercial procurement checklist, GBP variant pricing, bulk tiers, and UK dispatch.",
+      "questionsToAnswer": [
+        "How can UK laboratories order pe 22-28 peptide with COA verification?",
+        "What batch purity checks apply to pe 22-28 peptide?",
+        "How long does tracked UK delivery take for pe 22-28 peptide?"
+      ],
+      "targetPage": "/product/pe-22-28",
+      "priority": 3,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pe-22-28-peptide-2",
+      "keyword": "pe 22-28 peptide",
+      "secondaryKeywords": [
+        "pe-22-28 uk",
+        "pe 22-28 research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "how-to",
+      "workingTitle": "How UK Labs Store & Verify PE 22-28 Peptide",
+      "slug": "pe-22-28-peptide-storage-handling-explainer",
+      "angle": "Lyophilized cold-storage fundamentals, HPLC/MS COA review, and reconstitution planning.",
+      "questionsToAnswer": [
+        "How should pe 22-28 peptide be stored in a UK laboratory?",
+        "How do researchers verify HPLC and Mass Spec data for pe 22-28 peptide?",
+        "How do labs calculate dilution volumes for pe 22-28 peptide?"
+      ],
+      "targetPage": "/product/pe-22-28",
+      "priority": 3,
+      "status": "queued",
+      "promotionChecklist": [
+        "Verify live URL & Quick Answer block after deploy",
+        "Share summary link in researcher newsletter",
+        "Cross-link from related product & COA pages"
+      ]
+    },
+    {
+      "id": "topic-pe-22-28-peptide-3",
+      "keyword": "pe 22-28 peptide",
+      "secondaryKeywords": [
+        "pe-22-28 uk",
+        "pe 22-28 research peptide"
+      ],
+      "intent": "informational",
+      "contentType": "comparison",
+      "workingTitle": "PE 22-28 Peptide: Specifications, Variants & Bulk Tiers",
+      "slug": "pe-22-28-peptide-specifications-comparison",
+      "angle": "Comparing vial specifications, single vs blend listings, and institutional tier savings.",
+      "questionsToAnswer": [
+        "Which pe 22-28 peptide specification fits non-clinical lab workflows?",
+        "What is the difference between single vials and blends for pe 22-28 peptide?",
+        "Can UK institutions order pe 22-28 peptide in bulk?"
+      ],
+      "targetPage": "/product/pe-22-28",
       "priority": 3,
       "status": "queued",
       "promotionChecklist": [

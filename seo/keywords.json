@@ -1,6 +1,6 @@
 {
   "mode": "provided",
-  "updatedAt": "2026-12-30T18:55:00.000Z",
+  "updatedAt": "2026-12-30T19:58:00.000Z",
   "keywords": [
     {
       "keyword": "research peptides uk",
@@ -25,7 +25,9 @@
         "buy research peptides uk",
         "peptides buy uk",
         "where to buy peptides uk",
-        "buying peptides uk",
+        "where to buy peptides in uk",
+        "best uk peptide supplier",
+        "buy peptides online uk",
         "peptides for sale"
       ],
       "priority": 1,
@@ -152,7 +154,8 @@
       "keyword": "research peptides faq",
       "variants": [
         "UK peptide ordering FAQ",
-        "peptide storage and shipping FAQ"
+        "peptide storage and shipping FAQ",
+        "can you buy peptides in the uk"
       ],
       "priority": 2,
       "intent": "informational",
@@ -297,15 +300,20 @@
     {
       "keyword": "bacteriostatic water",
       "variants": [
-        "hospira bacteriostatic water",
-        "bacteriostatic water UK lab supply"
+        "bac water",
+        "bac water for peptides",
+        "bac water uk",
+        "10ml bacteriostatic water",
+        "buy bacteriostatic water",
+        "where to buy bacteriostatic water uk",
+        "hospira bacteriostatic water"
       ],
       "priority": 1,
       "intent": "informational",
       "target": "/product/bacteriostatic-water",
       "pages": [],
       "source": "provided",
-      "notes": "6,600/mo UK volume"
+      "notes": "8,100/mo UK volume (Semrush oplabs.co.uk export: bac water 8,100, bac water for peptides 1,000 KD 11, bac water uk 590 KD 5, 10ml bacteriostatic water 210 KD 4)"
     },
     {
       "keyword": "glow peptide",
@@ -360,17 +368,19 @@
       "notes": "1,600/mo UK volume, KD 14"
     },
     {
-      "keyword": "peptides semax",
+      "keyword": "semax",
       "variants": [
-        "Semax research peptide",
-        "Semax UK listing"
+        "peptides semax",
+        "semax uk",
+        "semax peptide uk",
+        "Semax research peptide"
       ],
       "priority": 1,
       "intent": "informational",
       "target": "/product/semax",
       "pages": [],
       "source": "provided",
-      "notes": "1,300/mo UK volume"
+      "notes": "6,600/mo UK volume KD 26 (oplabs.co.uk export: semax 6,600, semax uk 390 KD 8, semax peptide uk 110 KD 5)"
     },
     {
       "keyword": "bpc157 tb500",
@@ -401,6 +411,8 @@
     {
       "keyword": "nad peptide",
       "variants": [
+        "buy nad+",
+        "buy nad",
         "NAD+ research compound",
         "NAD research listing UK"
       ],
@@ -409,7 +421,7 @@
       "target": "/product/nad",
       "pages": [],
       "source": "provided",
-      "notes": "1,000/mo UK volume"
+      "notes": "1,000/mo UK volume + buy nad+ 320/mo KD 18 (oplabs.co.uk export)"
     },
     {
       "keyword": "hgh fragment 176-191",
@@ -440,15 +452,16 @@
     {
       "keyword": "dsip peptide uk",
       "variants": [
-        "DSIP research peptide",
-        "Delta sleep-inducing peptide UK"
+        "dsip",
+        "dsip delta sleep-inducing peptide",
+        "DSIP research peptide"
       ],
-      "priority": 2,
+      "priority": 1,
       "intent": "informational",
       "target": "/product/dsip",
       "pages": [],
       "source": "provided",
-      "notes": "GSC query: dsip peptide uk (pos 10)"
+      "notes": "GSC pos 10 + oplabs.co.uk export: dsip 1,300/mo KD 28, dsip delta sleep-inducing peptide 1,900/mo"
     },
     {
       "keyword": "epo peptide",
@@ -475,6 +488,397 @@
       "pages": [],
       "source": "provided",
       "notes": "GSC pos 4.73–9.40 across mazdutide listings"
+    },
+    {
+      "keyword": "tesamorelin peptide",
+      "variants": [
+        "tesamorelin uk",
+        "tesa peptide",
+        "tesamorelin peptide uk",
+        "buy tesamorelin uk",
+        "tesamorelin cost"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/tesamorelin",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk #1 traffic driver: tesamorelin peptide 8,100/mo, tesamorelin uk 1,300/mo KD 9, buy tesamorelin 260/mo KD 8"
+    },
+    {
+      "keyword": "mots c peptide",
+      "variants": [
+        "mots-c",
+        "mots c peptide uk",
+        "mots-c peptide uk",
+        "mots c 10mg",
+        "mots-c buy"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/mots-c",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk #3 traffic driver: mots c peptide 4,400/mo KD 33, mots-c 6,600/mo, mots c peptide uk 260/mo KD 18"
+    },
+    {
+      "keyword": "ghk-cu peptide",
+      "variants": [
+        "ghkcu",
+        "ghk-cu peptide uk",
+        "ghk cu 50mg",
+        "ghk cu buy",
+        "buy ghk-cu",
+        "ghk cu uk"
+      ],
+      "priority": 1,
+      "intent": "transactional",
+      "target": "/product/ghk-cu",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: ghkcu 12,100/mo, ghk-cu peptide 4,400/mo KD 34, ghk cu 50mg 320/mo KD 2, ghk cu buy 170/mo KD 12"
+    },
+    {
+      "keyword": "epithalon",
+      "variants": [
+        "epitalon peptide",
+        "epithalon peptide",
+        "epitalon peptide uk"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/epithalon",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: epitalon peptide 1,900/mo, epithalon 1,300/mo KD 5, epitalon peptide uk 140/mo KD 5"
+    },
+    {
+      "keyword": "thymosin alpha 1",
+      "variants": [
+        "alpha 1 thymosin",
+        "thymogen alpha-1"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/thymosin-alpha-1",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: thymosin alpha 1 1,600/mo KD 36, alpha 1 thymosin 1,000/mo"
+    },
+    {
+      "keyword": "pt141 peptide",
+      "variants": [
+        "pt 141 uk",
+        "pt-141 uk",
+        "buy pt 141 uk"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/pt-141",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: pt141 peptide 1,600/mo KD 24, pt 141 uk 320/mo KD 16, buy pt 141 uk 110/mo KD 6"
+    },
+    {
+      "keyword": "pinealon peptide",
+      "variants": [
+        "pinealon research peptide uk",
+        "pinealon 10mg"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/pinealon",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: pinealon peptide 1,000/mo KD 24"
+    },
+    {
+      "keyword": "aod-9604",
+      "variants": [
+        "aod9604 peptide",
+        "aod-9604 peptide"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/aod9604",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: aod-9604 1,000/mo KD 28, aod9604 peptide 590/mo KD 26"
+    },
+    {
+      "keyword": "hexarelin",
+      "variants": [
+        "hexarelin acetate research peptide",
+        "hexarelin uk"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/hexarelin-acetate",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: hexarelin 880/mo"
+    },
+    {
+      "keyword": "p21 peptide",
+      "variants": [
+        "po21",
+        "p21 research peptide uk"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/p21",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: po21 880/mo KD 24"
+    },
+    {
+      "keyword": "glutathione peptide",
+      "variants": [
+        "l-glutathione research peptide uk",
+        "glutathione vial uk"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/glutathione",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: glutathione peptide 590/mo KD 24 (#1 on oplabs)"
+    },
+    {
+      "keyword": "adamax",
+      "variants": [
+        "adamax peptide uk",
+        "adamax 5mg"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/adamax",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: adamax 590/mo KD 15"
+    },
+    {
+      "keyword": "kisspeptin-10",
+      "variants": [
+        "kisspeptin 10",
+        "kiss peptide"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/kisspeptin-10",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: kisspeptin-10 590/mo, kiss peptide 320/mo"
+    },
+    {
+      "keyword": "ahk cu",
+      "variants": [
+        "ahk-cu copper peptide",
+        "ahk cu uk"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/ahk-cu",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: ahk cu 480/mo KD 13 (#1 on oplabs)"
+    },
+    {
+      "keyword": "ara 290 peptide",
+      "variants": [
+        "ara 290",
+        "ara290"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/ara-290",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: ara 290 peptide 480/mo KD 22, ara 290 260/mo"
+    },
+    {
+      "keyword": "ghrp6",
+      "variants": [
+        "ghrp - 6",
+        "ghrp-6 acetate uk"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/ghrp-6-acetate",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: ghrp6 390/mo KD 34"
+    },
+    {
+      "keyword": "cjc 1295 no dac",
+      "variants": [
+        "cjc no dac",
+        "cjc-1295 without dac uk"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/cjc-1295-without-dac",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: cjc 1295 no dac 260/mo KD 17, cjc no dac 210/mo KD 16"
+    },
+    {
+      "keyword": "thymalin",
+      "variants": [
+        "thymalin peptide",
+        "thymalin bioregulator uk"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/thymalin",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: thymalin 260/mo KD 5, thymalin peptide 210/mo KD 8"
+    },
+    {
+      "keyword": "mgf peptide",
+      "variants": [
+        "mechano growth factor research peptide",
+        "mgf 2mg uk"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/mgf",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: mgf peptide 260/mo KD 32"
+    },
+    {
+      "keyword": "ipamorelin uk",
+      "variants": [
+        "buy ipamorelin",
+        "buy ipamorelin uk",
+        "ipamorelin 5mg"
+      ],
+      "priority": 1,
+      "intent": "transactional",
+      "target": "/product/ipamorelin",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: ipamorelin uk 210/mo KD 11, buy ipamorelin 170/mo KD 14 (#1 on oplabs)"
+    },
+    {
+      "keyword": "peg mgf",
+      "variants": [
+        "peg mgf peptide",
+        "peg-mgf uk"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/peg-mgf",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: peg mgf 210/mo KD 13, peg mgf peptide 140/mo"
+    },
+    {
+      "keyword": "ace 031 peptide",
+      "variants": [
+        "ace 031",
+        "ace-031 peptide"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/ace-031",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: ace 031 peptide 210/mo KD 17, ace 031 210/mo KD 9"
+    },
+    {
+      "keyword": "foxo4-dri",
+      "variants": [
+        "fox04 peptide",
+        "fox04-dri"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/foxo4-dri",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: fox04 peptide 210/mo KD 22, fox04-dri 110/mo"
+    },
+    {
+      "keyword": "adipotide peptide",
+      "variants": [
+        "ftpp adipotide uk",
+        "adipotide research peptide"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/adipotide",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: adipotide peptide 170/mo KD 19"
+    },
+    {
+      "keyword": "buy tb500",
+      "variants": [
+        "tb500 5mg",
+        "buy tb 500",
+        "tb-500 thymosin beta 4 uk"
+      ],
+      "priority": 2,
+      "intent": "transactional",
+      "target": "/product/tb500-thymosin-beta-4-acetate",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: tb500 5mg 140/mo, buy tb500 110/mo KD 22"
+    },
+    {
+      "keyword": "pnc 27 peptide",
+      "variants": [
+        "pnc 27",
+        "pnc-27 research peptide"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/pnc-27",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: pnc 27 140/mo KD 27, pnc 27 peptide 140/mo KD 18"
+    },
+    {
+      "keyword": "cagrilintide peptides",
+      "variants": [
+        "cagrilintide research peptide uk",
+        "cagrilintide 5mg"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/cagrilintide",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: cagrilintide peptides 140/mo KD 21"
+    },
+    {
+      "keyword": "selank uk",
+      "variants": [
+        "selank peptide uk",
+        "selank research peptide"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/selank",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: selank uk 110/mo KD 14, selank peptide uk 110/mo KD 11"
+    },
+    {
+      "keyword": "pe 22-28 peptide",
+      "variants": [
+        "pe-22-28 uk",
+        "pe 22-28 research peptide"
+      ],
+      "priority": 3,
+      "intent": "informational",
+      "target": "/product/pe-22-28",
+      "pages": [],
+      "source": "provided",
+      "notes": "oplabs.co.uk export: pe 22-28 peptide 110/mo KD 24"
     }
   ],
   "contentGaps": [

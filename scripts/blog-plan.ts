@@ -61,10 +61,64 @@ function nextPublishSlots(count: number, publishDays: string[], publishTime: str
   return slots;
 }
 
+function formatTitleKeyword(kw: string): string {
+  const acronymMap: Record<string, string> = {
+    uk: 'UK',
+    coa: 'COA',
+    coas: 'COAs',
+    faq: 'FAQ',
+    ghk: 'GHK',
+    cu: 'Cu',
+    ghkcu: 'GHK-Cu',
+    ahk: 'AHK',
+    mots: 'MOTS',
+    c: 'C',
+    bpc: 'BPC',
+    tb: 'TB',
+    tb500: 'TB-500',
+    bpc157: 'BPC-157',
+    igf: 'IGF',
+    lr3: 'LR3',
+    des: 'DES',
+    hgh: 'HGH',
+    ghrp: 'GHRP',
+    ghrp6: 'GHRP-6',
+    cjc: 'CJC',
+    dac: 'DAC',
+    dsip: 'DSIP',
+    nad: 'NAD+',
+    kpv: 'KPV',
+    epo: 'EPO',
+    pt: 'PT',
+    pt141: 'PT-141',
+    aod: 'AOD',
+    aod9604: 'AOD-9604',
+    mgf: 'MGF',
+    peg: 'PEG',
+    ace: 'ACE',
+    ara: 'ARA',
+    pnc: 'PNC',
+    foxo4: 'FOXO4',
+    dri: 'DRI',
+    pe: 'PE',
+    p21: 'P21',
+    '1mq': '1MQ',
+  };
+  return kw
+    .split(/(\s+|-)/)
+    .map((part) => {
+      if (!part || /^\s+$/.test(part) || part === '-') return part;
+      const lower = part.toLowerCase();
+      if (acronymMap[lower]) return acronymMap[lower];
+      return lower.charAt(0).toUpperCase() + lower.slice(1);
+    })
+    .join('');
+}
+
 function expandTopicsForKeyword(entry: KeywordEntry): TopicItem[] {
   const kw = entry.keyword.trim();
   const baseSlug = slugify(kw);
-  const titleKw = kw.replace(/\b\w/g, (c) => c.toUpperCase());
+  const titleKw = formatTitleKeyword(kw);
   const variants = entry.variants || [];
 
   const angles: Array<{
