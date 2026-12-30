@@ -9,6 +9,8 @@ const requiredFiles = [
   'public/robots.txt',
   'public/sitemap.xml',
   'public/llms.txt',
+  'public/og-image.png',
+  'public/manifest.webmanifest',
   'seo/audit_report.json',
   'seo/crawl_inventory.csv',
   'seo/keyword_map.csv',
@@ -47,6 +49,12 @@ if (existsSync('public/sitemap.xml')) {
       errors.push('Sitemap must not include noindex route: ' + route.path);
     }
   }
+  const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const seenLocs = new Set<string>();
+  for (const loc of locs) {
+    if (seenLocs.has(loc)) errors.push('Duplicate URL in sitemap.xml: ' + loc);
+    seenLocs.add(loc);
+  }
 }
 
 if (existsSync('public/robots.txt')) {
@@ -60,8 +68,8 @@ if (existsSync('public/robots.txt')) {
       warnings.push('robots.txt may not block private route: ' + route.path);
     }
   }
-  for (const bot of ['GPTBot', 'ClaudeBot', 'PerplexityBot', 'Googlebot-Extended']) {
-    if (!robots.includes('User-agent: ' + bot)) warnings.push('robots.txt missing AI crawler rule: ' + bot);
+  for (const bot of ['OAI-SearchBot', 'PerplexityBot', 'Claude-SearchBot', 'GPTBot', 'ClaudeBot', 'Google-Extended']) {
+    if (!robots.includes('User-agent: ' + bot)) errors.push('robots.txt missing AI crawler rule: ' + bot);
   }
 }
 
@@ -108,6 +116,9 @@ if (existsSync('dist/index.html') && existsSync('seo/prerender_manifest.json')) 
     if (!paths.includes(route.path)) errors.push('Prerender manifest missing noindex route: ' + route.path);
   }
 
+  if (!existsSync('dist/404.html')) {
+    errors.push('Missing custom 404 page: dist/404.html');
+  }
   const samplePaths = [
     '/',
     '/shop',

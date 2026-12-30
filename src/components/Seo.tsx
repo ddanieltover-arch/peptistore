@@ -7,6 +7,7 @@ import {
   absoluteUrl,
   buildBreadcrumbJsonLd,
   buildOrganizationJsonLd,
+  buildWebPageJsonLd,
   buildWebsiteJsonLd,
   getSeoForPath,
   normalizePath,
@@ -52,8 +53,8 @@ function upsertLink(selector: string, attrs: Record<string, string>) {
 }
 
 function applyJsonLd(items: unknown[]) {
-  document.head.querySelectorAll('script[data-managed-seo]').forEach((script) => {
-    if (script.getAttribute(MANAGED) === 'jsonld') script.remove();
+  document.head.querySelectorAll('script[type="application/ld+json"]').forEach((script) => {
+    script.remove();
   });
   items.filter(Boolean).forEach((item) => {
     const script = document.createElement('script');
@@ -94,9 +95,14 @@ export default function Seo(props: SeoProps) {
     upsertMeta('meta[name="twitter:title"]', { name: 'twitter:title', content: title });
     upsertMeta('meta[name="twitter:description"]', { name: 'twitter:description', content: description });
     upsertMeta('meta[name="twitter:image"]', { name: 'twitter:image', content: image });
-    upsertMeta('meta[name="twitter:site"]', { name: 'twitter:site', content: '@researchpeptideuk' });
+    document.head.querySelectorAll('meta[name="twitter:site"]').forEach((node) => node.remove());
     upsertLink('link[rel="canonical"]', { rel: 'canonical', href: canonical });
-    upsertLink('link[rel="alternate"][hreflang="en-GB"]', { rel: 'alternate', hreflang: 'en-GB', href: canonical });
+    if (robots.includes('noindex')) {
+      document.head.querySelectorAll('link[rel="alternate"][hreflang]').forEach((node) => node.remove());
+    } else {
+      upsertLink('link[rel="alternate"][hreflang="en-GB"]', { rel: 'alternate', hreflang: 'en-GB', href: canonical });
+      upsertLink('link[rel="alternate"][hreflang="x-default"]', { rel: 'alternate', hreflang: 'x-default', href: canonical });
+    }
 
     document.head.querySelectorAll('link[data-managed-seo="preload-image"]').forEach((node) => node.remove());
     if (props.preloadImage) {
@@ -110,9 +116,12 @@ export default function Seo(props: SeoProps) {
     }
 
     const breadcrumb = buildBreadcrumbJsonLd(path, title, base);
+    const webPage = robots.includes('noindex')
+      ? null
+      : buildWebPageJsonLd(path, title, description, route.pageType, base, revised);
     const pageJson = Array.isArray(props.jsonLd) ? props.jsonLd : props.jsonLd ? [props.jsonLd] : [];
-    applyJsonLd([buildOrganizationJsonLd(base), buildWebsiteJsonLd(base), breadcrumb, ...pageJson]);
-  }, [base, canonical, description, image, path, props.jsonLd, props.preloadImage, revised, robots, title, type]);
+    applyJsonLd([buildOrganizationJsonLd(base), buildWebsiteJsonLd(base), webPage, breadcrumb, ...pageJson]);
+  }, [base, canonical, description, image, path, props.jsonLd, props.preloadImage, revised, robots, route.pageType, title, type]);
 
   return null;
 }

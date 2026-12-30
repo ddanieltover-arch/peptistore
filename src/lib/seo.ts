@@ -7,7 +7,7 @@ export const WHATSAPP_URL = WHATSAPP_NUMBER
   ? `https://wa.me/${WHATSAPP_NUMBER.replace(/\D/g, '')}`
   : '';
 export const DEFAULT_OG_IMAGE = '/og-image.png';
-export const SEO_REVISED_DATE = '2026-05-12';
+export const SEO_REVISED_DATE = '2026-12-30';
 
 export type SeoPageType =
   | 'Homepage'
@@ -137,7 +137,20 @@ export function getSeoForPath(pathname: string): SeoRoute {
   if (normalized.startsWith('/blog/')) {
     return route(normalized, 'Peptide Research Article | Research Peptides UK', 'Read a peptide research article from Research Peptides UK covering laboratory-use peptide concepts and protocol planning.', 'Peptide Research Article', 'peptide research article', ['research peptides', 'uk research peptides'], 'Article', 0.7, 'monthly', 'Research articles explain peptide science topics for laboratory education and protocol planning, while avoiding medical or consumer-use claims.');
   }
-  return staticSeoRoutes[0];
+  return {
+    path: normalized,
+    title: 'Page Not Found | ' + BRAND_NAME,
+    description: 'The requested ' + BRAND_NAME + ' page could not be found.',
+    h1: 'Page not found',
+    primaryKeyword: 'page not found',
+    secondaryKeywords: [],
+    pageType: 'Private',
+    priority: 0,
+    changefreq: 'yearly',
+    index: false,
+    answer: 'This URL is not part of the current catalog or research library.',
+    revised: SEO_REVISED_DATE,
+  };
 }
 
 export function absoluteUrl(path = '/', siteUrl = DEFAULT_SITE_URL): string {
@@ -159,10 +172,50 @@ export function buildOrganizationJsonLd(siteUrl = DEFAULT_SITE_URL) {
     name: BRAND_NAME,
     url: siteUrl,
     email: BRAND_EMAIL,
-    logo: assetUrl('/favicon.webp', siteUrl),
+    logo: {
+      '@type': 'ImageObject',
+      url: assetUrl('/favicon.webp', siteUrl),
+    },
     areaServed: [{ '@type': 'Country', name: 'United Kingdom' }, { '@type': 'Place', name: 'Global research logistics' }],
     contactPoint: { '@type': 'ContactPoint', email: BRAND_EMAIL, contactType: 'Technical support', availableLanguage: 'English' },
     knowsAbout: seedKeywords,
+  };
+}
+
+export function buildWebPageJsonLd(
+  pathname: string,
+  title: string,
+  description: string,
+  pageType: SeoPageType = 'Utility',
+  siteUrl = DEFAULT_SITE_URL,
+  revised = SEO_REVISED_DATE,
+) {
+  const normalized = normalizePath(pathname);
+  const canonical = absoluteUrl(normalized, siteUrl);
+  let schemaType: 'WebPage' | 'AboutPage' | 'ContactPage' | 'CollectionPage' = 'WebPage';
+  if (normalized === '/about-us') schemaType = 'AboutPage';
+  else if (normalized === '/contact') schemaType = 'ContactPage';
+  else if (
+    normalized === '/shop' ||
+    normalized === '/categories' ||
+    normalized === '/blog' ||
+    pageType === 'Product Listing' ||
+    pageType === 'Category Hub' ||
+    pageType === 'Blog Hub'
+  ) {
+    schemaType = 'CollectionPage';
+  }
+  return {
+    '@context': 'https://schema.org',
+    '@type': schemaType,
+    '@id': canonical + '#webpage',
+    url: canonical,
+    name: title,
+    description,
+    inLanguage: 'en-GB',
+    isPartOf: { '@id': siteUrl + '#website' },
+    about: { '@id': siteUrl + '#organization' },
+    dateModified: revised,
   };
 }
 
@@ -186,6 +239,7 @@ export function buildBreadcrumbJsonLd(pathname: string, title: string, siteUrl =
   return {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
+    '@id': absoluteUrl(normalized, siteUrl) + '#breadcrumb',
     itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl },
       ...segments.map((segment, index) => {
@@ -208,21 +262,96 @@ export function buildFaqPageJsonLd(questions: Array<{ q: string; a: string }>, s
 
 export function buildProductJsonLd(product: any, reviews: any[] = [], siteUrl = DEFAULT_SITE_URL) {
   const path = '/product/' + (product?.slug || slugify(String(product?.title || 'product')));
-  const ratings = reviews.map((review) => Number(review.rating)).filter(Number.isFinite);
-  const averageRating = ratings.length > 0 ? Math.round((ratings.reduce((sum, rating) => sum + rating, 0) / ratings.length) * 10) / 10 : undefined;
+  const url = absoluteUrl(path, siteUrl);
+  const availability = Number(product?.inventory || 0) > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock';
+  const variantPrices = Array.isArray(product?.variants)
+    ? product.variants
+        .map((v: any) => Number(v?.display_price))
+        .filter((n: number) => Number.isFinite(n) && n > 0)
+    : [];
+  const basePrice = Number(product?.price || 0);
+  const validPrices = variantPrices.length > 0 ? variantPrices : basePrice > 0 ? [basePrice] : [0];
+  const minPrice = Math.min(...validPrices);
+  const maxPrice = Math.max(...validPrices);
+
+  const sharedOfferMeta = {
+    priceCurrency: 'GBP',
+    availability,
+    url,
+    seller: { '@id': siteUrl + '#organization' },
+    shippingDetails: {
+      '@type': 'OfferShippingDetails',
+      shippingDestination: { '@type': 'DefinedRegion', addressCountry: 'GB' },
+      deliveryTime: {
+        '@type': 'ShippingDeliveryTime',
+        handlingTime: { '@type': 'QuantitativeValue', minValue: 0, maxValue: 1, unitCode: 'DAY' },
+        transitTime: { '@type': 'QuantitativeValue', minValue: 1, maxValue: 3, unitCode: 'DAY' },
+      },
+    },
+    hasMerchantReturnPolicy: {
+      '@type': 'MerchantReturnPolicy',
+      applicableCountry: 'GB',
+      returnPolicyCategory: 'https://schema.org/MerchantReturnNotPermitted',
+    },
+  };
+
+  const offers =
+    variantPrices.length > 1 && minPrice < maxPrice
+      ? {
+          '@type': 'AggregateOffer',
+          lowPrice: minPrice.toFixed(2),
+          highPrice: maxPrice.toFixed(2),
+          offerCount: String(variantPrices.length),
+          ...sharedOfferMeta,
+        }
+      : {
+          '@type': 'Offer',
+          price: minPrice.toFixed(2),
+          itemCondition: 'https://schema.org/NewCondition',
+          ...sharedOfferMeta,
+        };
+
+  const validReviews = Array.isArray(reviews)
+    ? reviews.filter((r) => Number.isFinite(Number(r?.rating)) && Number(r?.rating) > 0)
+    : [];
+  const averageRating =
+    validReviews.length > 0
+      ? Math.round((validReviews.reduce((sum, review) => sum + Number(review.rating), 0) / validReviews.length) * 10) / 10
+      : undefined;
+
   return {
     '@context': 'https://schema.org',
     '@type': 'Product',
-    '@id': absoluteUrl(path, siteUrl) + '#product',
+    '@id': url + '#product',
     name: product?.title || 'Research peptide',
     image: Array.isArray(product?.images) ? product.images.filter(Boolean) : [],
     description: product?.description || 'Research-use peptide product listing.',
     sku: String(product?.sku || product?.id || ''),
     brand: { '@type': 'Brand', name: BRAND_NAME },
     category: Array.isArray(product?.categories) ? product.categories.join(', ') : 'Research peptides',
-    url: absoluteUrl(path, siteUrl),
-    offers: { '@type': 'Offer', priceCurrency: 'GBP', price: String(Number(product?.price || 0).toFixed(2)), availability: Number(product?.inventory || 0) > 0 ? 'https://schema.org/InStock' : 'https://schema.org/OutOfStock', url: absoluteUrl(path, siteUrl), itemCondition: 'https://schema.org/NewCondition' },
-    ...(averageRating ? { aggregateRating: { '@type': 'AggregateRating', ratingValue: String(averageRating), reviewCount: String(ratings.length) } } : {}),
+    url,
+    offers,
+    ...(averageRating
+      ? {
+          aggregateRating: {
+            '@type': 'AggregateRating',
+            ratingValue: String(averageRating),
+            reviewCount: String(validReviews.length),
+          },
+          review: validReviews.slice(0, 10).map((r) => ({
+            '@type': 'Review',
+            author: { '@type': 'Person', name: String(r.author_name || 'Verified Researcher') },
+            datePublished: r.created_at ? new Date(r.created_at).toISOString().slice(0, 10) : SEO_REVISED_DATE,
+            reviewBody: String(r.comment || ''),
+            reviewRating: {
+              '@type': 'Rating',
+              ratingValue: String(Number(r.rating)),
+              bestRating: '5',
+              worstRating: '1',
+            },
+          })),
+        }
+      : {}),
   };
 }
 

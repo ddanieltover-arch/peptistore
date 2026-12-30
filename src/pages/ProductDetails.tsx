@@ -596,58 +596,110 @@ export default function ProductDetails() {
         </Suspense>
       </div>
 
-      {/* Verified Researcher Reviews Section */}
+      {/* Researcher Reviews Section (real database reviews only) */}
       <section className="mt-16 bg-white rounded-[2.5rem] border border-gray-100 p-8 md:p-12 shadow-sm">
-         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+         <div className="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-10">
             <div>
                <div className="flex items-center gap-2 mb-2">
                   <div className="h-1 w-8 bg-blue-600 rounded-full" />
                   <span className="text-xs font-black text-blue-600 uppercase tracking-widest">Scientific Community</span>
                </div>
-               <h2 className="text-3xl font-black text-gray-900">Verified Researcher Reviews</h2>
+               <h2 className="text-3xl font-black text-gray-900">Researcher Reviews</h2>
             </div>
-            <div className="flex items-center gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
-               <div className="text-right">
-                  <p className="text-sm font-black text-gray-900">4.9 / 5.0</p>
-                  <p className="text-[10px] font-bold text-gray-400 uppercase">Community Rating</p>
-               </div>
-               <div className="h-10 w-[1px] bg-gray-200" />
-               <div className="flex text-yellow-400">
-                  {[...Array(5)].map((_, i) => <Star key={i} className="h-4 w-4 fill-current" />)}
-               </div>
-            </div>
+            {reviews.length > 0 ? (() => {
+              const validRatings = reviews.map((r) => Number(r.rating)).filter((n) => Number.isFinite(n) && n > 0);
+              const avg = validRatings.length > 0
+                ? validRatings.reduce((sum, n) => sum + n, 0) / validRatings.length
+                : 0;
+              return (
+                <div className="flex items-center gap-4 p-4 bg-gray-50 rounded-2xl border border-gray-100">
+                   <div className="text-right">
+                      <p className="text-sm font-black text-gray-900">{avg.toFixed(1)} / 5.0</p>
+                      <p className="text-[10px] font-bold text-gray-400 uppercase">{reviews.length} {reviews.length === 1 ? 'Review' : 'Reviews'}</p>
+                   </div>
+                   <div className="h-10 w-[1px] bg-gray-200" />
+                   <div className="flex text-yellow-400" aria-hidden>
+                      {[...Array(5)].map((_, i) => (
+                        <Star key={i} className={`h-4 w-4 ${i < Math.round(avg) ? 'fill-current' : 'text-gray-300'}`} />
+                      ))}
+                   </div>
+                </div>
+              );
+            })() : null}
          </div>
 
-         <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
-            {[
-               {
-                  name: "Dr. Alexander V.",
-                  role: "Clinical Researcher",
-                  content: "The purity levels of this batch exceeded our laboratory requirements. We observed consistent results across all test groups. The vacuum sealing remained intact during transit.",
-                  date: "2 Days Ago"
-               },
-               {
-                  name: "Sarah M.",
-                  role: "Biotech Analyst",
-                  content: "Highly impressed with the structural integrity of the lyophilized powder. Reconstitution was immediate and clear. Will be using this as our primary reference material.",
-                  date: "1 Week Ago"
-               }
-            ].map((review, i) => (
-               <div key={i} className="space-y-4 p-6 rounded-[2rem] bg-gray-50 border border-gray-100 italic font-medium text-gray-700 relative">
-                  <span className="absolute -top-4 -left-2 text-6xl text-blue-100 font-serif">"</span>
-                  <p className="relative z-10 leading-relaxed">
-                     {review.content}
-                  </p>
-                  <div className="flex justify-between items-center pt-4 border-t border-gray-200/50 not-italic">
-                     <div>
-                        <p className="text-sm font-black text-gray-900">{review.name}</p>
-                        <p className="text-[10px] font-bold text-gray-400 uppercase">{review.role}</p>
-                     </div>
-                     <span className="text-[10px] font-black text-blue-600 uppercase bg-blue-50 px-3 py-1 rounded-full">{review.date}</span>
+         {reviews.length > 0 ? (
+           <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
+              {reviews.map((review, i) => {
+                const reviewRating = Math.min(5, Math.max(0, Math.round(Number(review.rating) || 0)));
+                const dateLabel = review.created_at
+                  ? new Date(review.created_at).toLocaleDateString('en-GB', { year: 'numeric', month: 'short', day: 'numeric' })
+                  : '';
+                return (
+                  <div key={review.id || i} className="space-y-4 p-6 rounded-[2rem] bg-gray-50 border border-gray-100 text-gray-700">
+                    <div className="flex items-center gap-1 text-yellow-400" aria-label={`Rated ${reviewRating} out of 5`}>
+                      {[...Array(5)].map((_, starIdx) => (
+                        <Star key={starIdx} className={`h-4 w-4 ${starIdx < reviewRating ? 'fill-current' : 'text-gray-300'}`} aria-hidden />
+                      ))}
+                    </div>
+                    <p className="leading-relaxed font-medium text-sm">{review.comment}</p>
+                    <div className="flex justify-between items-center pt-4 border-t border-gray-200/50">
+                      <p className="text-sm font-black text-gray-900">{review.author_name || 'Verified Researcher'}</p>
+                      {dateLabel ? (
+                        <span className="text-[10px] font-black text-blue-600 uppercase bg-blue-50 px-3 py-1 rounded-full">{dateLabel}</span>
+                      ) : null}
+                    </div>
                   </div>
+                );
+              })}
+           </div>
+         ) : (
+           <div className="rounded-2xl border border-dashed border-gray-200 bg-gray-50 p-8 text-center mb-10">
+             <p className="text-sm font-medium text-gray-600">No researcher reviews submitted for {product.title} yet.</p>
+           </div>
+         )}
+
+         {user ? (
+           <form onSubmit={submitReview} className="space-y-4 p-6 rounded-2xl bg-gray-50 border border-gray-100">
+             <h3 className="text-sm font-black uppercase tracking-wider text-gray-900">Submit a Research Review</h3>
+             <div className="flex items-center gap-2">
+               <span className="text-xs font-bold text-gray-600">Rating:</span>
+               <div className="flex items-center gap-1">
+                 {[1, 2, 3, 4, 5].map((n) => (
+                   <button
+                     key={n}
+                     type="button"
+                     onClick={() => setRating(n)}
+                     aria-label={`Set rating to ${n} stars`}
+                     className="p-1 text-yellow-400"
+                   >
+                     <Star className={`h-5 w-5 ${n <= rating ? 'fill-current' : 'text-gray-300'}`} />
+                   </button>
+                 ))}
                </div>
-            ))}
-         </div>
+             </div>
+             <label htmlFor="product-review-comment" className="sr-only">Review comment</label>
+             <textarea
+               id="product-review-comment"
+               value={reviewText}
+               onChange={(e) => setReviewText(e.target.value)}
+               required
+               rows={3}
+               placeholder="Share your laboratory observation (handling, packaging, documentation)..."
+               className="w-full rounded-xl border border-gray-200 bg-white px-4 py-3 text-sm text-gray-900 focus:outline-none focus:ring-2 focus:ring-blue-500"
+             />
+             <button
+               type="submit"
+               className="inline-flex items-center justify-center rounded-xl bg-blue-600 px-6 py-3 text-sm font-bold text-white hover:bg-blue-700 transition-colors"
+             >
+               Post Review
+             </button>
+           </form>
+         ) : (
+           <p className="text-sm text-gray-500">
+             <Link to="/login" className="text-blue-600 font-semibold hover:underline">Sign in</Link> to submit a review for this research listing.
+           </p>
+         )}
       </section>
 
       {recommended.length > 0 && (

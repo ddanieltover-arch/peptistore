@@ -1,0 +1,502 @@
+{
+  "mode": "provided",
+  "updatedAt": "2026-12-30T18:55:00.000Z",
+  "keywords": [
+    {
+      "keyword": "research peptides uk",
+      "variants": [
+        "research peptides",
+        "peptide suppliers uk",
+        "peptides labs uk",
+        "uk peptides",
+        "research peptide uk"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC + Semrush 2026-12-30: research peptides uk (1771 impr), uk peptides (1261 impr), peptide suppliers uk (#3), peptides labs uk (#1)"
+    },
+    {
+      "keyword": "peptides uk",
+      "variants": [
+        "buy peptides uk",
+        "buy research peptides uk",
+        "peptides buy uk",
+        "where to buy peptides uk",
+        "buying peptides uk",
+        "peptides for sale"
+      ],
+      "priority": 1,
+      "intent": "transactional",
+      "target": "/shop",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC #1 query (56 clicks, 2443 impr, 22,200/mo UK vol, #16 on /shop); consolidates transactional UK buying terms on /shop to fix / vs /shop cannibalization"
+    },
+    {
+      "keyword": "uk research peptides",
+      "variants": [
+        "UK research peptide categories",
+        "research peptide classes UK",
+        "peptides in uk"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/categories",
+      "pages": [],
+      "source": "provided",
+      "notes": "Category hub landing page (Semrush uk research peptides 320/mo)"
+    },
+    {
+      "keyword": "peptide research uk",
+      "variants": [
+        "peptide research",
+        "peptide science uk",
+        "glp-3"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/peptide-research",
+      "pages": [],
+      "source": "provided",
+      "notes": "Pathway and research briefs hub (GSC 114 impr, 4 clicks)"
+    },
+    {
+      "keyword": "tested peptides uk",
+      "variants": [
+        "tested peptides",
+        "peptide coa",
+        "peptide testing uk",
+        "peptide coa library"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/coas",
+      "pages": [],
+      "source": "provided",
+      "notes": "Semrush #3-#9 on /coas (260/mo, KD 6); GSC 16 clicks, 1654 impr on /coas"
+    },
+    {
+      "keyword": "oxford peptides",
+      "variants": [
+        "oxford peptides uk",
+        "oxford research peptides",
+        "UK peptide technical support"
+      ],
+      "priority": 1,
+      "intent": "navigational",
+      "target": "/contact",
+      "pages": [],
+      "source": "provided",
+      "notes": "Semrush #8 for oxford peptides (4400/mo, KD 11) and #4 for oxford peptides uk (210/mo) on /contact; GSC 18 clicks, 2200 impr"
+    },
+    {
+      "keyword": "peptide lab uk",
+      "variants": [
+        "uk peptide lab",
+        "about Research Peptides UK",
+        "lab peptides uk"
+      ],
+      "priority": 2,
+      "intent": "commercial",
+      "target": "/about-us",
+      "pages": [],
+      "source": "provided",
+      "notes": "Brand entity and quality standards page (GSC uk peptide lab pos 14.08)"
+    },
+    {
+      "keyword": "peptide guide",
+      "variants": [
+        "peptide guide uk",
+        "research peptide handling guide",
+        "peptide storage guide UK"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/peptide-guide",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC #3 top page (23 clicks, 478 impr; query 'peptide guide' 11 clicks, pos 7.48)"
+    },
+    {
+      "keyword": "custom peptide synthesis uk",
+      "variants": [
+        "custom peptide synthesis",
+        "peptide information uk",
+        "peptide synthesis uk laboratory"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/peptide-information",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC queries: best custom peptide synthesis uk (pos 9.5), custom peptide synthesis uk (pos 15.5)"
+    },
+    {
+      "keyword": "peptide calculator uk",
+      "variants": [
+        "peptide calculator",
+        "peptide reconstitution calculator",
+        "research dilution calculator"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/peptide-calculator",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC query: peptide calculator uk (pos 5.67, 33.3% CTR)"
+    },
+    {
+      "keyword": "research peptides faq",
+      "variants": [
+        "UK peptide ordering FAQ",
+        "peptide storage and shipping FAQ"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/faq",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC 3 clicks, 229 impr on /faq"
+    },
+    {
+      "keyword": "research peptide shipping uk",
+      "variants": [
+        "UK peptide delivery protocols",
+        "international peptide shipping uk"
+      ],
+      "priority": 3,
+      "intent": "informational",
+      "target": "/shipping",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC 59 impr on /shipping (pos 14.59)"
+    },
+    {
+      "keyword": "buy retatrutide uk",
+      "variants": [
+        "retatrutide uk peptides",
+        "retatrutide uk buy",
+        "retatrutide for sale uk",
+        "research peptides uk retatrutide"
+      ],
+      "priority": 1,
+      "intent": "transactional",
+      "target": "/product/retatrutide",
+      "pages": [],
+      "source": "provided",
+      "notes": "Top breakout GSC product cluster: 14 clicks (28.57% CTR) on 'research peptides uk retatrutide', Semrush 390/mo KD 10"
+    },
+    {
+      "keyword": "tirzepatide",
+      "variants": [
+        "tirzepatide research peptide uk",
+        "tirzepatide peptide uk",
+        "tirzepatide 100mg vial"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/tirzepatide",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC strong clicks: research peptides uk tirzepatide (8 clicks, 11.9% CTR), tirzepatide 100mg vial (3 clicks, pos 5.63)"
+    },
+    {
+      "keyword": "semaglutide peptide uk",
+      "variants": [
+        "semaglutide research peptide",
+        "buy semaglutide peptide uk"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/semaglutide",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC 237 impr on /product/semaglutide + 2 clicks on semaglutide research peptide"
+    },
+    {
+      "keyword": "testagen",
+      "variants": [
+        "Testagen research peptide UK",
+        "Testagen bioregulator peptide"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/testagen",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC #8 top page on site: 6 clicks, 375 impr, query 'testagen' pos 4.55"
+    },
+    {
+      "keyword": "bpc 157 uk",
+      "variants": [
+        "BPC-157 research peptide",
+        "BPC 157 acetate UK"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/bpc-157",
+      "pages": [],
+      "source": "provided",
+      "notes": "Core repair peptide in live catalog & competitor broad-match exports"
+    },
+    {
+      "keyword": "kpv peptide",
+      "variants": [
+        "KPV tripeptide research",
+        "KPV research listing UK"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/kpv",
+      "pages": [],
+      "source": "provided",
+      "notes": "3,600/mo UK volume, KD 18"
+    },
+    {
+      "keyword": "buy ghrp 2",
+      "variants": [
+        "ghrp-2",
+        "GHRP-2 acetate research peptide"
+      ],
+      "priority": 1,
+      "intent": "transactional",
+      "target": "/product/ghrp-2-acetate",
+      "pages": [],
+      "source": "provided",
+      "notes": "GHRP-2 secretagogue product page (590/mo)"
+    },
+    {
+      "keyword": "igf-1 lr3",
+      "variants": [
+        "igf-1 peptide",
+        "IGF-1 LR3 research peptide"
+      ],
+      "priority": 1,
+      "intent": "commercial",
+      "target": "/product/igf-1-lr3",
+      "pages": [],
+      "source": "provided",
+      "notes": "1,900/mo UK volume"
+    },
+    {
+      "keyword": "igf-1 des",
+      "variants": [
+        "IGF-1 DES research listing",
+        "IGF DES peptide UK"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/igf-des",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC pos 4.0 on /product/igf-des"
+    },
+    {
+      "keyword": "bacteriostatic water",
+      "variants": [
+        "hospira bacteriostatic water",
+        "bacteriostatic water UK lab supply"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/bacteriostatic-water",
+      "pages": [],
+      "source": "provided",
+      "notes": "6,600/mo UK volume"
+    },
+    {
+      "keyword": "glow peptide",
+      "variants": [
+        "GHK-Cu BPC-157 TB-500 blend",
+        "Glow research blend 70mg"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/bpc-157-ghk-cu-tb500-blend-70mg",
+      "pages": [],
+      "source": "provided",
+      "notes": "4,400/mo UK volume, KD 16"
+    },
+    {
+      "keyword": "cjc 1295 ipamorelin",
+      "variants": [
+        "CJC-1295 No DAC Ipamorelin blend",
+        "CJC-1295 Ipamorelin UK"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/cjc-1295-no-dac-ipamorelin-blend",
+      "pages": [],
+      "source": "provided",
+      "notes": "2,900/mo UK volume"
+    },
+    {
+      "keyword": "cjc 1295 dac",
+      "variants": [
+        "CJC-1295 with DAC peptide",
+        "CJC-1295 DAC research UK"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/cjc-1295-with-dac",
+      "pages": [],
+      "source": "provided",
+      "notes": "480/mo UK volume, KD 11"
+    },
+    {
+      "keyword": "5 amino 1mq",
+      "variants": [
+        "5-Amino-1MQ research compound",
+        "5-Amino-1MQ UK"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/5-amino-1mq",
+      "pages": [],
+      "source": "provided",
+      "notes": "1,600/mo UK volume, KD 14"
+    },
+    {
+      "keyword": "peptides semax",
+      "variants": [
+        "Semax research peptide",
+        "Semax UK listing"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/semax",
+      "pages": [],
+      "source": "provided",
+      "notes": "1,300/mo UK volume"
+    },
+    {
+      "keyword": "bpc157 tb500",
+      "variants": [
+        "BPC-157 TB-500 blend",
+        "BPC + TB research blend"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/bpc-tb-blend-powder",
+      "pages": [],
+      "source": "provided",
+      "notes": "1,300/mo UK volume, KD 13"
+    },
+    {
+      "keyword": "follistatin",
+      "variants": [
+        "follistatin 344",
+        "Follistatin research peptide UK"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/follistatin",
+      "pages": [],
+      "source": "provided",
+      "notes": "1,000/mo UK volume"
+    },
+    {
+      "keyword": "nad peptide",
+      "variants": [
+        "NAD+ research compound",
+        "NAD research listing UK"
+      ],
+      "priority": 1,
+      "intent": "informational",
+      "target": "/product/nad",
+      "pages": [],
+      "source": "provided",
+      "notes": "1,000/mo UK volume"
+    },
+    {
+      "keyword": "hgh fragment 176-191",
+      "variants": [
+        "fragment 176-191 10mg",
+        "HGH Frag 176-191 research peptide"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/hgh-fragment-176-191",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC 73 impr, 1 click on fragment 176-191 10mg (pos 6.33)"
+    },
+    {
+      "keyword": "sermorelin acetate",
+      "variants": [
+        "Sermorelin research peptide UK",
+        "Sermorelin acetate listing"
+      ],
+      "priority": 2,
+      "intent": "commercial",
+      "target": "/product/sermorelin-acetate",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC 261 impr, 1 click on /product/sermorelin-acetate"
+    },
+    {
+      "keyword": "dsip peptide uk",
+      "variants": [
+        "DSIP research peptide",
+        "Delta sleep-inducing peptide UK"
+      ],
+      "priority": 2,
+      "intent": "informational",
+      "target": "/product/dsip",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC query: dsip peptide uk (pos 10)"
+    },
+    {
+      "keyword": "epo peptide",
+      "variants": [
+        "EPO research compound UK",
+        "EPO laboratory listing"
+      ],
+      "priority": 2,
+      "intent": "commercial",
+      "target": "/product/epo",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC 2 clicks, 54 impr, pos 4.57 on /product/epo"
+    },
+    {
+      "keyword": "mazdutide",
+      "variants": [
+        "Mazdutide research peptide UK",
+        "Mazdutide 10mg listing"
+      ],
+      "priority": 2,
+      "intent": "commercial",
+      "target": "/product/mazdutide",
+      "pages": [],
+      "source": "provided",
+      "notes": "GSC pos 4.73–9.40 across mazdutide listings"
+    }
+  ],
+  "contentGaps": [
+    {
+      "keyword": "tirzepatide 100mg vial",
+      "recommendedPath": "/blog/tirzepatide-catalogue-listing-and-the-100mg-vial",
+      "notes": "URGENT: #2 top click-driving page in GSC (32 clicks, 241 impr, 13.28% CTR) currently returns 404 because public.blog_posts has 0 rows."
+    },
+    {
+      "keyword": "semaglutide tirzepatide retatrutide",
+      "recommendedPath": "/blog/semaglutide-tirzepatide-and-retatrutide-as-separate-research-listings",
+      "notes": "URGENT: #7 top click-driving page in GSC (16 clicks, 125 impr, 12.80% CTR) currently returns 404 because public.blog_posts has 0 rows."
+    },
+    {
+      "keyword": "glp-3",
+      "recommendedPath": "/blog/glp-3-triple-agonist-research-overview",
+      "notes": "Currently assigned to /peptide-research; create dedicated GLP-3 brief when blog_posts is restored."
+    },
+    {
+      "keyword": "peptide testing uk",
+      "recommendedPath": "/blog/how-uk-laboratories-review-peptide-coa-references",
+      "notes": "Currently mapped to /coas; restore COA review blog article."
+    }
+  ]
+}

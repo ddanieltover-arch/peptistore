@@ -9,9 +9,11 @@
   "scripts": {
     "dev": "tsx server.ts",
     "start": "node server.ts",
-    "build": "npm run build:app && npm run seo:generate -- --dist && npm run seo:validate",
+    "build": "npm run links:build && npm run build:app && npm run seo:generate -- --dist && npm run seo:validate && npm run links:check",
     "build:app": "vite build",
     "build:seo": "npm run build",
+    "links:build": "tsx scripts/build-internal-links.ts",
+    "links:check": "tsx scripts/check-internal-links.ts",
     "preview": "vite preview",
     "clean": "rm -rf dist",
     "lint": "tsc --noEmit",

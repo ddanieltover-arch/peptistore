@@ -39,7 +39,7 @@ function siteOriginFromRequest(req: any): string {
   const host = req?.headers?.['x-forwarded-host'] || req?.headers?.host;
   const proto = req?.headers?.['x-forwarded-proto'] || 'https';
   if (host) return `${proto}://${host}`;
-  return 'https://researchpeptide.uk';
+  return 'https://www.researchpeptide.uk';
 }
 
 async function fetchProducts(): Promise<ProductRow[]> {
@@ -74,7 +74,7 @@ function buildFeedXml(origin: string, products: ProductRow[]): string {
       const link = productLink(origin, p);
       const title = p.title || 'Untitled product';
       const description = p.description || 'Research-use product listing.';
-      const image = p.images?.[0] || '';
+      const image = p.images?.[0] || `${origin}/og-image.png`;
       const price = Number(p.price || 0);
       const updated = p.created_at ? new Date(p.created_at).toUTCString() : now;
       const availability = (p.inventory || 0) > 0 ? 'in stock' : 'out of stock';
@@ -86,13 +86,14 @@ function buildFeedXml(origin: string, products: ProductRow[]): string {
         `<title>${xmlEscape(title)}</title>`,
         `<description>${xmlEscape(description)}</description>`,
         `<link>${xmlEscape(link)}</link>`,
-        image ? `<g:image_link>${xmlEscape(image)}</g:image_link>` : '',
+        `<g:image_link>${xmlEscape(image)}</g:image_link>`,
         `<g:availability>${xmlEscape(availability)}</g:availability>`,
         `<g:price>${xmlEscape(price.toFixed(2))} GBP</g:price>`,
         `<g:condition>new</g:condition>`,
         `<g:brand>Research Peptides UK</g:brand>`,
         `<g:identifier_exists>no</g:identifier_exists>`,
         `<g:product_type>${xmlEscape(productType)}</g:product_type>`,
+        `<g:shipping><g:country>GB</g:country><g:service>UK Tracked Dispatch</g:service></g:shipping>`,
         '</item>',
       ]
         .filter(Boolean)

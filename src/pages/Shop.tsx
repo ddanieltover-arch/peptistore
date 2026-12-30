@@ -367,6 +367,10 @@ export default function Shop() {
         <img
           src={brandLabOperationsWide}
           alt="Research Peptides operations laboratory — purity, precision, performance"
+          width={1200}
+          height={224}
+          loading="lazy"
+          decoding="async"
           className="w-full h-40 sm:h-48 md:h-56 object-cover"
         />
         <figcaption className="sr-only">

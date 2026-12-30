@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-10-14T11:00:42.362Z",
+  "generatedAt": "2026-12-30T17:57:32.595Z",
   "status": "Local JSON-LD validation passed; run Google Rich Results Test on live URLs before release.",
   "schemasGenerated": [
     "Organization",
@@ -24,249 +24,280 @@
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "@id": "https://www.researchpeptide.uk/product/tb500-frag#product",
-      "name": "TB500 (Frag)",
+      "@id": "https://www.researchpeptide.uk/product/hgh-191aa-somatropin#product",
+      "name": "HGH 191AA (Somatropin)",
       "image": [
-        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/tb500-frag/0.webp"
+        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/hgh-191aa-somatropin/0.webp"
       ],
-      "description": "Thymosin beta fragment scaffold.",
-      "sku": "8f603fa2-15e9-419d-9e25-0aea9415e1e8",
+      "description": "Lyophilized somatropin-class reference material (191 AA). For qualified laboratory research only.",
+      "sku": "1a7f6041-506e-4882-b2e4-c2585d5fcf72",
       "brand": {
         "@type": "Brand",
         "name": "Research Peptides UK"
       },
       "category": "peptides, peptide-powder",
-      "url": "https://www.researchpeptide.uk/product/tb500-frag",
+      "url": "https://www.researchpeptide.uk/product/hgh-191aa-somatropin",
       "offers": {
-        "@type": "Offer",
+        "@type": "AggregateOffer",
+        "lowPrice": "36.34",
+        "highPrice": "155.63",
+        "offerCount": "7",
         "priceCurrency": "GBP",
-        "price": "77.26",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.researchpeptide.uk/product/tb500-frag",
-        "itemCondition": "https://schema.org/NewCondition"
+        "url": "https://www.researchpeptide.uk/product/hgh-191aa-somatropin",
+        "seller": {
+          "@id": "https://www.researchpeptide.uk#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "GB"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "GB",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
       }
     },
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "@id": "https://www.researchpeptide.uk/product/hgh-fragment-176-191#product",
-      "name": "HGH Fragment 176-191",
+      "@id": "https://www.researchpeptide.uk/product/mt-1#product",
+      "name": "MT-1",
       "image": [
-        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/hgh-fragment-176-191/0.webp"
+        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/mt-1/0.webp"
       ],
-      "description": "Isolated C-terminal fragment reference material.",
-      "sku": "e56d6913-086a-4b49-abe7-865b6a3054aa",
+      "description": "Synthetic melanotropic peptide.",
+      "sku": "8b24955f-91e1-4abb-b87d-ac28b7e736a1",
       "brand": {
         "@type": "Brand",
         "name": "Research Peptides UK"
       },
-      "category": "peptides, peptide-powder",
-      "url": "https://www.researchpeptide.uk/product/hgh-fragment-176-191",
+      "category": "melanotan-peptides, peptides, peptide-powder",
+      "url": "https://www.researchpeptide.uk/product/mt-1",
       "offers": {
         "@type": "Offer",
+        "price": "40.29",
+        "itemCondition": "https://schema.org/NewCondition",
         "priceCurrency": "GBP",
-        "price": "39.00",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.researchpeptide.uk/product/hgh-fragment-176-191",
-        "itemCondition": "https://schema.org/NewCondition"
+        "url": "https://www.researchpeptide.uk/product/mt-1",
+        "seller": {
+          "@id": "https://www.researchpeptide.uk#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "GB"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "GB",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
       }
     },
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "@id": "https://www.researchpeptide.uk/product/dsip#product",
-      "name": "DSIP",
+      "@id": "https://www.researchpeptide.uk/product/mt-2-melanotan-2-acetate#product",
+      "name": "MT-2 (Melanotan 2 Acetate)",
       "image": [
-        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/dsip/0.webp"
+        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/mt-2-melanotan-2-acetate/0.webp"
       ],
-      "description": "Delta sleep-inducing peptide reference standard.",
-      "sku": "1ff5e995-80ca-438b-b256-ab3bc89f66ca",
+      "description": "Melanocortin receptor agonist (acetate salt). Research use only.",
+      "sku": "c2de2cb6-d701-41ef-812e-798a95ec7714",
       "brand": {
         "@type": "Brand",
         "name": "Research Peptides UK"
       },
-      "category": "peptides, peptide-powder",
-      "url": "https://www.researchpeptide.uk/product/dsip",
+      "category": "melanotan-peptides, peptides, peptide-powder",
+      "url": "https://www.researchpeptide.uk/product/mt-2-melanotan-2-acetate",
       "offers": {
-        "@type": "Offer",
+        "@type": "AggregateOffer",
+        "lowPrice": "24.49",
+        "highPrice": "40.29",
+        "offerCount": "2",
         "priceCurrency": "GBP",
-        "price": "19.87",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.researchpeptide.uk/product/dsip",
-        "itemCondition": "https://schema.org/NewCondition"
+        "url": "https://www.researchpeptide.uk/product/mt-2-melanotan-2-acetate",
+        "seller": {
+          "@id": "https://www.researchpeptide.uk#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "GB"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "GB",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
       }
     },
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "@id": "https://www.researchpeptide.uk/product/selank#product",
-      "name": "Selank",
+      "@id": "https://www.researchpeptide.uk/product/pt-141#product",
+      "name": "PT-141",
       "image": [
-        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/selank/0.webp"
+        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/pt-141/0.webp"
       ],
-      "description": "Anxiolytic peptide nootropic scaffold for neurochemical studies.",
-      "sku": "09891dc6-cea1-422d-a3dc-f66f75d9239a",
+      "description": "Melanocortin receptor agonist.",
+      "sku": "f4ba2f9f-db9e-4729-9282-1237a76bdc8e",
       "brand": {
         "@type": "Brand",
         "name": "Research Peptides UK"
       },
-      "category": "peptides, peptide-powder",
-      "url": "https://www.researchpeptide.uk/product/selank",
+      "category": "melanotan-peptides, peptides, peptide-powder",
+      "url": "https://www.researchpeptide.uk/product/pt-141",
       "offers": {
         "@type": "Offer",
+        "price": "56.09",
+        "itemCondition": "https://schema.org/NewCondition",
         "priceCurrency": "GBP",
-        "price": "30.17",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.researchpeptide.uk/product/selank",
-        "itemCondition": "https://schema.org/NewCondition"
+        "url": "https://www.researchpeptide.uk/product/pt-141",
+        "seller": {
+          "@id": "https://www.researchpeptide.uk#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "GB"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "GB",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
       }
     },
     {
       "@context": "https://schema.org",
       "@type": "Product",
-      "@id": "https://www.researchpeptide.uk/product/snap-8#product",
-      "name": "SNAP-8",
+      "@id": "https://www.researchpeptide.uk/product/gonadorelin-acetate#product",
+      "name": "Gonadorelin Acetate",
       "image": [
-        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/snap-8/0.webp"
+        "https://bepzxmukveqobaqffqop.supabase.co/storage/v1/object/public/products/catalog/gonadorelin-acetate/0.webp"
       ],
-      "description": "Neurotransmitter-snare mimetic cosmetic-research peptide.",
-      "sku": "cd1eb6ab-d1c2-4cc3-a0db-b50de4cc0d1e",
+      "description": "GnRH analog peptide.",
+      "sku": "96810a07-b293-4b70-ae20-cbffde658f13",
       "brand": {
         "@type": "Brand",
         "name": "Research Peptides UK"
       },
       "category": "peptides, peptide-powder",
-      "url": "https://www.researchpeptide.uk/product/snap-8",
+      "url": "https://www.researchpeptide.uk/product/gonadorelin-acetate",
       "offers": {
         "@type": "Offer",
+        "price": "26.07",
+        "itemCondition": "https://schema.org/NewCondition",
         "priceCurrency": "GBP",
-        "price": "39.73",
         "availability": "https://schema.org/InStock",
-        "url": "https://www.researchpeptide.uk/product/snap-8",
-        "itemCondition": "https://schema.org/NewCondition"
+        "url": "https://www.researchpeptide.uk/product/gonadorelin-acetate",
+        "seller": {
+          "@id": "https://www.researchpeptide.uk#organization"
+        },
+        "shippingDetails": {
+          "@type": "OfferShippingDetails",
+          "shippingDestination": {
+            "@type": "DefinedRegion",
+            "addressCountry": "GB"
+          },
+          "deliveryTime": {
+            "@type": "ShippingDeliveryTime",
+            "handlingTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 0,
+              "maxValue": 1,
+              "unitCode": "DAY"
+            },
+            "transitTime": {
+              "@type": "QuantitativeValue",
+              "minValue": 1,
+              "maxValue": 3,
+              "unitCode": "DAY"
+            }
+          }
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "GB",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
       }
     }
   ],
-  "sampleArticleSchemas": [
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": "https://www.researchpeptide.uk/blog/nad-500mg-and-nad-250mg-research-vial-sizes#article",
-      "headline": "NAD 500mg and NAD 250mg Research Vial Sizes",
-      "description": "**Quick Answer:** The NAD peptide listing for general catalogue searches is the 500mg research vial. The 250mg vial is a smaller size with its own page....",
-      "image": [
-        "https://www.researchpeptide.uk/blog/storefront-night.png"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Research Peptides UK Editorial Board",
-        "url": "https://www.researchpeptide.uk"
-      },
-      "publisher": {
-        "@id": "https://www.researchpeptide.uk#organization"
-      },
-      "datePublished": "2026-10-08T08:50:00+00:00",
-      "dateModified": "2026-10-08T08:50:00+00:00",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.researchpeptide.uk/blog/nad-500mg-and-nad-250mg-research-vial-sizes"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": "https://www.researchpeptide.uk/blog/ghk-cu-bpc-157-and-tb-500-in-a-glow-research-blend#article",
-      "headline": "GHK-Cu, BPC-157 and TB-500 in a Glow Research Blend",
-      "description": "**Quick Answer:** The glow peptide listing is a research blend of GHK-Cu, BPC-157 and TB-500 in one vial. It is not a general name for every copper pept...",
-      "image": [
-        "https://www.researchpeptide.uk/blog/kpv-peptide.png"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Research Peptides UK Editorial Board",
-        "url": "https://www.researchpeptide.uk"
-      },
-      "publisher": {
-        "@id": "https://www.researchpeptide.uk#organization"
-      },
-      "datePublished": "2026-09-29T16:30:00+00:00",
-      "dateModified": "2026-09-29T16:30:00+00:00",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.researchpeptide.uk/blog/ghk-cu-bpc-157-and-tb-500-in-a-glow-research-blend"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": "https://www.researchpeptide.uk/blog/igf-1-lr3-and-igf-1-des-separate-research-listings#article",
-      "headline": "IGF-1 LR3 and IGF-1 DES: Separate Research Listings",
-      "description": "**Quick Answer:** IGF-1 LR3 and IGF-1 DES are different research listings. LR3 is not a spelling of DES, and a 1mg vial is a size of one of those listin...",
-      "image": [
-        "https://www.researchpeptide.uk/blog/igf-1-peptide.png"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Research Peptides UK Editorial Board",
-        "url": "https://www.researchpeptide.uk"
-      },
-      "publisher": {
-        "@id": "https://www.researchpeptide.uk#organization"
-      },
-      "datePublished": "2026-09-18T10:20:00+00:00",
-      "dateModified": "2026-09-18T10:20:00+00:00",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.researchpeptide.uk/blog/igf-1-lr3-and-igf-1-des-separate-research-listings"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": "https://www.researchpeptide.uk/blog/cjc-1295-with-dac-compared-with-the-no-dac-ipamorelin-blend#article",
-      "headline": "CJC-1295 with DAC Compared with the No-DAC Ipamorelin Blend",
-      "description": "**Quick Answer:** CJC-1295 with DAC and the CJC-1295 no-DAC plus ipamorelin blend are different catalogue entries. DAC is a compound form. The blend is...",
-      "image": [
-        "https://www.researchpeptide.uk/blog/reception-wide.png"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Research Peptides UK Editorial Board",
-        "url": "https://www.researchpeptide.uk"
-      },
-      "publisher": {
-        "@id": "https://www.researchpeptide.uk#organization"
-      },
-      "datePublished": "2026-09-08T14:05:00+00:00",
-      "dateModified": "2026-09-08T14:05:00+00:00",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.researchpeptide.uk/blog/cjc-1295-with-dac-compared-with-the-no-dac-ipamorelin-blend"
-      }
-    },
-    {
-      "@context": "https://schema.org",
-      "@type": "BlogPosting",
-      "@id": "https://www.researchpeptide.uk/blog/bacteriostatic-water-and-bacteriostatic-saline-for-laboratory-dilution#article",
-      "headline": "Bacteriostatic Water and Bacteriostatic Saline for Laboratory Dilution",
-      "description": "**Quick Answer:** Bacteriostatic water and bacteriostatic saline are different laboratory diluents. The water listing is the benzyl-alcohol research dil...",
-      "image": [
-        "https://www.researchpeptide.uk/blog/reception-lobby.png"
-      ],
-      "author": {
-        "@type": "Organization",
-        "name": "Research Peptides UK Editorial Board",
-        "url": "https://www.researchpeptide.uk"
-      },
-      "publisher": {
-        "@id": "https://www.researchpeptide.uk#organization"
-      },
-      "datePublished": "2026-08-28T11:40:00+00:00",
-      "dateModified": "2026-08-28T11:40:00+00:00",
-      "mainEntityOfPage": {
-        "@type": "WebPage",
-        "@id": "https://www.researchpeptide.uk/blog/bacteriostatic-water-and-bacteriostatic-saline-for-laboratory-dilution"
-      }
-    }
-  ]
+  "sampleArticleSchemas": []
 }

@@ -10,17 +10,26 @@
   "indexedPages": "monitor in GSC → Pages",
   "domainAuthority": "pending Ahrefs/Moz access",
   "semrushSnapshot": {
-    "date": "2026-07-04",
+    "date": "2026-12-29",
     "country": "UK",
     "device": "desktop",
-    "organicKeywords": 10,
-    "organicTraffic": 0,
-    "trafficCostUsd": 0,
-    "notes": "All rankings page 2+ (pos 39–92); homepage cannibalization addressed in Phases 2–6"
+    "organicKeywords": 55,
+    "organicTraffic": 256,
+    "trafficCostUsd": 248,
+    "topRankings": [
+      "peptides labs uk (#1, /)",
+      "advanced peptides uk (#1, /)",
+      "peptide suppliers uk (#3, /)",
+      "tested peptides uk (#3-#9, /coas)",
+      "oxford peptides uk (#4, /contact)",
+      "oxford peptides (#8, /contact, 4400/mo)",
+      "peptides uk (#16, /shop, 22200/mo)"
+    ],
+    "notes": "Grew from 10 keywords / 0 traffic (2026-07-04) to 55 rankings / 256 est. monthly traffic. Main competitor oxfordpeptides.com holds 134 UK rankings / ~1,400 traffic (mostly branded)."
   },
   "organicSessions": null,
-  "searchClicks": "~43 (May 2026 snapshot)",
-  "ctr": "monitor in GSC Performance — see seo/gsc_weekly_tracker.csv",
+  "searchClicks": "457+ clicks across top pages (GSC export 2026-04-19 to 2026-12-28)",
+  "ctr": "Top queries: peptides uk (56 clicks, 2.29% CTR), research peptides uk retatrutide (14 clicks, 28.57% CTR), oxford peptides (12 clicks), peptide guide (11 clicks, 6.32% CTR)",
   "offPage": {
     "linkBuildingCrm": "seo/link_building_crm.csv — 15 prospects seeded",
     "guestPosts": "seo/guest_post_pipeline.csv — 5 targets queued",

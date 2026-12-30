@@ -56,8 +56,9 @@ export default function Contact() {
             alt="Research Peptides UK contact — Oxford and UK research peptide support"
             width={1280}
             height={320}
-            loading="lazy"
-            decoding="async"
+            loading="eager"
+            fetchPriority="high"
+            decoding="sync"
             className="w-full h-52 sm:h-64 md:h-80 object-cover"
           />
         </motion.div>

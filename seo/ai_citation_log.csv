@@ -1,6 +1,26 @@
-Check Date,Engine,Query,Brand Cited (Y/N),URL Cited,Competitors Cited,Notes
-2026-07-06,Perplexity,What are research peptides UK,,,,Monthly spot-check — log after manual query
-2026-07-06,Perplexity,How to buy research peptides in the UK,,,,
-2026-07-06,ChatGPT,custom peptide synthesis UK,,,,
-2026-07-06,Google AI Overview,research peptides uk,,,,
-2026-07-06,Gemini,peptide science uk laboratory,,,,
+Check Date,Engine,Query,Brand Mentioned (Y/N),Brand Cited with Link (Y/N),URL Cited,Factually Accurate (Y/N),Competitors Cited,Notes
+2026-12-30,Google AI Overview,best research peptides uk supplier,,,,,,Baseline prompt — test manually
+2026-12-30,Google AI Overview,where to buy research peptides in the uk,,,,,,Baseline prompt — test manually
+2026-12-30,Google AI Overview,buy tirzepatide research peptide uk,,,,,,Baseline prompt — test manually
+2026-12-30,Google AI Overview,semaglutide peptide uk laboratory supply,,,,,,Baseline prompt — test manually
+2026-12-30,Google AI Overview,bpc-157 tb-500 blend uk research,,,,,,Baseline prompt — test manually
+2026-12-30,ChatGPT Search,where can UK laboratories order research peptides with COA,,,,,,Baseline prompt — test manually
+2026-12-30,ChatGPT Search,how to verify research peptide purity HPLC UK,,,,,,Baseline prompt — test manually
+2026-12-30,ChatGPT Search,custom peptide synthesis UK suppliers,,,,,,Baseline prompt — test manually
+2026-12-30,ChatGPT Search,igf-1 lr3 vs igf-1 des research peptide,,,,,,Baseline prompt — test manually
+2026-12-30,ChatGPT Search,research peptides uk reviews and reliability,,,,,,Baseline prompt — test manually
+2026-12-30,Perplexity,what are research peptides UK,,,,,,Baseline prompt — test manually
+2026-12-30,Perplexity,how to buy research peptides in the UK,,,,,,Baseline prompt — test manually
+2026-12-30,Perplexity,kpv peptide research supplier UK,,,,,,Baseline prompt — test manually
+2026-12-30,Perplexity,retatrutide research peptide UK pricing,,,,,,Baseline prompt — test manually
+2026-12-30,Perplexity,cjc-1295 no dac ipamorelin blend UK,,,,,,Baseline prompt — test manually
+2026-12-30,Gemini,peptide science uk laboratory suppliers,,,,,,Baseline prompt — test manually
+2026-12-30,Gemini,oxford peptides research supply UK,,,,,,Baseline prompt — test manually
+2026-12-30,Gemini,bacteriostatic water for peptide reconstitution UK,,,,,,Baseline prompt — test manually
+2026-12-30,Gemini,hgh fragment 176-191 research peptide UK,,,,,,Baseline prompt — test manually
+2026-12-30,Claude,ghrp-2 vs ghrp-6 research peptide UK,,,,,,Baseline prompt — test manually
+2026-12-30,Claude,how to store lyophilized research peptides,,,,,,Baseline prompt — test manually
+2026-12-30,Claude,are research peptides legal to buy for lab use in the UK,,,,,,Baseline prompt — test manually
+2026-12-30,Copilot,buy research peptides uk discreet shipping,,,,,,Baseline prompt — test manually
+2026-12-30,Copilot,nad+ 500mg research vial UK,,,,,,Baseline prompt — test manually
+2026-12-30,Copilot,research peptides uk COA library,,,,,,Baseline prompt — test manually

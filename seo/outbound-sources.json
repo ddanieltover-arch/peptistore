@@ -1,0 +1,257 @@
+{
+  "updatedAt": "2026-12-30T00:00:00.000Z",
+  "sources": [
+    {
+      "id": "pubchem-home",
+      "domain": "pubchem.ncbi.nlm.nih.gov",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/",
+      "topic": "Chemical compound structures, molecular weights, and identifiers",
+      "tags": ["chemistry", "peptides", "general", "products", "catalog"],
+      "anchors": [
+        "NCBI PubChem compound database",
+        "PubChem molecular structure repository",
+        "NIH PubChem chemical reference"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "pubchem-semaglutide",
+      "domain": "pubchem.ncbi.nlm.nih.gov",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Semaglutide",
+      "topic": "Semaglutide chemical monograph and physical properties",
+      "tags": ["semaglutide", "glp", "incretin", "metabolic"],
+      "anchors": [
+        "PubChem monograph for semaglutide",
+        "NCBI chemical profile of semaglutide",
+        "PubChem structural data on semaglutide"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "pubchem-tirzepatide",
+      "domain": "pubchem.ncbi.nlm.nih.gov",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/Tirzepatide",
+      "topic": "Tirzepatide chemical monograph and molecular identifiers",
+      "tags": ["tirzepatide", "glp", "incretin", "metabolic"],
+      "anchors": [
+        "PubChem monograph for tirzepatide",
+        "NCBI structural summary of tirzepatide",
+        "PubChem chemical properties of tirzepatide"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "pubchem-bpc157",
+      "domain": "pubchem.ncbi.nlm.nih.gov",
+      "url": "https://pubchem.ncbi.nlm.nih.gov/compound/BPC-157",
+      "topic": "BPC-157 pentadecapeptide chemical record",
+      "tags": ["bpc", "repair", "blend", "recovery"],
+      "anchors": [
+        "PubChem chemical record for BPC-157",
+        "NCBI compound entry for pentadecapeptide BPC-157",
+        "PubChem molecular profile of BPC-157"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "uniprot",
+      "domain": "www.uniprot.org",
+      "url": "https://www.uniprot.org/",
+      "topic": "Protein sequence and functional annotation reference",
+      "tags": ["protein", "igf", "hgh", "growth", "research", "products"],
+      "anchors": [
+        "UniProt protein sequence database",
+        "Universal Protein Resource annotation index",
+        "UniProtKB sequence and function reference"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "pubmed",
+      "domain": "pubmed.ncbi.nlm.nih.gov",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/",
+      "topic": "Peer-reviewed biomedical and biochemical literature",
+      "tags": ["research", "blog", "products", "general", "peptides"],
+      "anchors": [
+        "PubMed peer-reviewed literature index",
+        "NCBI PubMed biomedical publications",
+        "National Library of Medicine PubMed archive"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "ebi-chebi",
+      "domain": "www.ebi.ac.uk",
+      "url": "https://www.ebi.ac.uk/chebi/",
+      "topic": "EMBL-EBI ontology of chemical entities of biological interest",
+      "tags": ["chemistry", "peptides", "categories", "products", "information"],
+      "anchors": [
+        "EMBL-EBI ChEBI chemical ontology",
+        "European Bioinformatics Institute ChEBI dictionary",
+        "ChEBI molecular classification reference"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "kegg",
+      "domain": "www.genome.jp",
+      "url": "https://www.genome.jp/kegg/",
+      "topic": "Biological signaling and metabolic pathway reference",
+      "tags": ["pathways", "research", "metabolic", "growth", "categories"],
+      "anchors": [
+        "KEGG biological pathway database",
+        "Kyoto Encyclopedia of Genes and Genomes reference",
+        "KEGG molecular signaling pathway maps"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "ncbi-statpearls-peptides",
+      "domain": "www.ncbi.nlm.nih.gov",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK562260/",
+      "topic": "NCBI Bookshelf biochemistry overview of peptide structure",
+      "tags": ["guide", "information", "peptides", "research", "faq"],
+      "anchors": [
+        "NCBI Bookshelf biochemistry review of peptides",
+        "StatPearls monograph on peptide structure",
+        "NIH Bookshelf reference on peptide biochemistry"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "uk-mhra",
+      "domain": "www.gov.uk",
+      "url": "https://www.gov.uk/government/organisations/medicines-and-healthcare-products-regulatory-agency",
+      "topic": "UK MHRA regulatory oversight and non-clinical distinction",
+      "tags": ["compliance", "terms", "about", "faq", "contact", "home", "shop"],
+      "anchors": [
+        "UK Medicines and Healthcare products Regulatory Agency",
+        "GOV.UK MHRA regulatory overview",
+        "MHRA UK regulatory authority guidance"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "uk-hse-coshh",
+      "domain": "www.hse.gov.uk",
+      "url": "https://www.hse.gov.uk/coshh/",
+      "topic": "UK HSE COSHH laboratory chemical handling and safety standards",
+      "tags": ["safety", "guide", "shipping", "lab-supplies", "products", "terms", "calculator"],
+      "anchors": [
+        "UK HSE COSHH laboratory safety guidance",
+        "Health and Safety Executive COSHH framework",
+        "HSE hazardous substance control standards"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "uk-gov-data-protection",
+      "domain": "www.gov.uk",
+      "url": "https://www.gov.uk/data-protection",
+      "topic": "UK GDPR and Data Protection Act 2018 framework",
+      "tags": ["privacy", "policy"],
+      "anchors": [
+        "GOV.UK Data Protection Act overview",
+        "UK GDPR statutory framework on GOV.UK",
+        "UK government data protection rules"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "uk-gov-import-goods",
+      "domain": "www.gov.uk",
+      "url": "https://www.gov.uk/import-goods-into-uk",
+      "topic": "UK customs and international shipping import regulations",
+      "tags": ["shipping", "logistics", "contact"],
+      "anchors": [
+        "GOV.UK customs and import procedures",
+        "UK government import compliance guide",
+        "HMRC and GOV.UK goods import rules"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "uk-gov-consumer-rights",
+      "domain": "www.gov.uk",
+      "url": "https://www.gov.uk/consumer-protection-rights",
+      "topic": "UK commercial and returns regulatory context",
+      "tags": ["refund-returns", "terms", "policy"],
+      "anchors": [
+        "GOV.UK commercial and returns guidance",
+        "UK statutory trading rights overview",
+        "GOV.UK buyer protection framework"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "wiki-peptide-synthesis",
+      "domain": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Peptide_synthesis",
+      "topic": "Solid-phase peptide synthesis (SPPS) principles",
+      "tags": ["information", "guide", "about", "blog"],
+      "anchors": [
+        "solid-phase peptide synthesis methodology",
+        "overview of chemical peptide synthesis",
+        "technical reference on peptide synthesis"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "wiki-hplc",
+      "domain": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/High-performance_liquid_chromatography",
+      "topic": "HPLC analytical purity verification",
+      "tags": ["coas", "purity", "information", "about", "home"],
+      "anchors": [
+        "high-performance liquid chromatography analysis",
+        "HPLC analytical purity methodology",
+        "chromatographic separation overview"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "wiki-mass-spec",
+      "domain": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Mass_spectrometry",
+      "topic": "Mass spectrometry molecular weight confirmation",
+      "tags": ["coas", "purity", "information"],
+      "anchors": [
+        "mass spectrometry molecular verification",
+        "MS analytical identification principles",
+        "mass-to-charge analytical reference"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    },
+    {
+      "id": "wiki-lyophilization",
+      "domain": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Lyophilization",
+      "topic": "Freeze-drying and lyophilized compound stability",
+      "tags": ["guide", "calculator", "shipping", "lab-supplies", "faq"],
+      "anchors": [
+        "lyophilization and freeze-drying principles",
+        "freeze-dried powder stability overview",
+        "lyophilized storage reference"
+      ],
+      "lastVerified": "2026-12-30",
+      "status": 200
+    }
+  ]
+}

@@ -205,3 +205,30 @@ SUPABASE_SERVICE_ROLE_KEY=...   # server-only; enables product + blog fetch
 - Unlinked brand mentions → template in `seo/email_templates.md`
 - UK lab / biotech resource pages that link to competitors → polite resource inclusion pitch
 - Google Business Profile (if you have a physical presence) — NAP consistency with site footer
+
+
+---
+
+## 11. GA4 AI Search Referral Channel Group
+
+Segment referrals from AI search and assistant engines separately from classic Organic Search:
+
+1. In GA4, open **Admin → Data display → Channel groups → Create new channel group** (copy Default Channel Group).
+2. Add a channel named **AI Search & Assistants** above **Referral**.
+3. Match **Session source** with regex (case-insensitive):
+   ```regex
+   (chatgpt\.com|chat\.openai\.com|perplexity\.ai|gemini\.google\.com|copilot\.microsoft\.com|claude\.ai|you\.com|phind\.com|kagi\.com)
+   ```
+4. Save and apply the channel group in **Reports → Acquisition → Traffic acquisition** and **Explore**.
+5. Pair this monthly with manual prompt checks logged in `seo/ai_citation_log.csv`.
+
+---
+
+## 12. Bing Webmaster Tools & IndexNow
+
+Bing's index feeds Microsoft Copilot and several AI retrieval systems.
+
+1. Verify `https://www.researchpeptide.uk` in [Bing Webmaster Tools](https://www.bing.com/webmasters) (fastest: import directly from Google Search Console).
+2. Submit `https://www.researchpeptide.uk/sitemap.xml` and inspect `/`, `/shop`, and top product pages.
+3. Optional: enable **IndexNow** by generating a verification key, placing `<key>.txt` in `public/`, and pinging `https://api.indexnow.org/indexnow` after catalog/content updates.
+4. Submit `https://www.researchpeptide.uk/product-feed.xml` to Google Merchant Center (and review compliance policies for research-chemical listings before enabling paid surfaces).
