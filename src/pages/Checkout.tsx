@@ -6,7 +6,7 @@ import { formatCurrency } from '../lib/utils';
 import { supabase } from '../supabase';
 import { CheckCircle, Loader2, Truck, Package, Globe, Shield, Landmark, Bitcoin } from 'lucide-react';
 import { europeanLocations } from '../data/europeanCountries';
-import { postOrderCreatedEmail, postPsilioCreateInvoice } from '../lib/transactionalEmailApi';
+import { postOrderCreatedEmail } from '../lib/transactionalEmailApi';
 import { CheckoutSkeleton } from '../components/Skeleton';
 import { PRIMARY_PROMO_CODE, PROMO_DISCOUNT_PERCENT, isValidPromoCode } from '../lib/promoCodes';
 import { trackBeginCheckout, trackPurchase } from '../lib/analytics';
@@ -285,23 +285,7 @@ export default function Checkout() {
       if (emailDispatchFailed) {
         setCheckoutMessage('Order placed, but one or more transactional emails failed. Please contact support with your order ID.');
       } else if (activePaymentMethod === 'crypto') {
-        try {
-          const result = await postPsilioCreateInvoice({
-            order_id: orderId,
-            amount: finalTotalValue,
-            currency: 'GBP',
-            email: shipping.email,
-            name: shipping.fullName
-          });
-          clearCart();
-          window.location.assign(result.paymentUrl);
-          return;
-        } catch (psilioError: any) {
-          console.error('Psilio redirect failed:', psilioError);
-          setCheckoutMessage(
-            `Order created, but automatic crypto redirect failed. ${psilioError?.message || 'Please contact support with your order ID.'}`
-          );
-        }
+        setCheckoutMessage('Order created successfully. Admin and customer emails were sent. Crypto payment instructions will follow by email.');
       } else {
         setCheckoutMessage('Order created successfully. Admin and customer emails were sent. Bank transfer instructions will follow by email.');
       }
