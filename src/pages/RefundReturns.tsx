@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { RotateCcw, AlertTriangle, ShieldCheck, Mail } from 'lucide-react';
+import { GeoAnswerCapsule } from '../components/seo/GeoAnswerCapsule';
 
 export default function RefundReturns() {
   return (
@@ -20,6 +21,8 @@ export default function RefundReturns() {
             Clear guidance for damaged shipments, order issues, and refund eligibility under our research-only handling model.
           </p>
         </motion.div>
+
+        <GeoAnswerCapsule className="mb-10" />
 
         <div className="space-y-10">
           <section className="bg-red-50/60 border border-red-100 rounded-3xl p-8">

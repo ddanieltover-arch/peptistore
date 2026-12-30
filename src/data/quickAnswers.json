@@ -1,0 +1,581 @@
+{
+  "contentHash": "eeafe99e39ca1e56fdfed7aee6d46c24d19392dce6e469d120394f846a265062",
+  "pages": {
+    "/": {
+      "question": "What is Research Peptides UK and what does it supply?",
+      "answer": "Research Peptides UK is a UK-based supplier of laboratory research peptides, peptide blends, and reconstitution supplies for qualified non-clinical teams. Orders placed before 12:00 PM UK time Monday to Friday dispatch same day with tracked 1 to 3 business day UK delivery and published batch verification in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/shop": {
+      "question": "How can UK laboratories buy peptides online from Research Peptides UK?",
+      "answer": "Qualified UK laboratories can buy peptides UK directly through this catalogue by filtering by category, pathway, or price range, selecting a vial specification, and completing research-only checkout. Multi-unit orders qualify for 10% off on 3 to 4 units or 15% off on 5+ units, with tracked UK dispatch and COA documentation.",
+      "linkTo": "/shop",
+      "linkAnchor": "buy peptides UK"
+    },
+    "/categories": {
+      "question": "Which research peptide categories are available in the UK catalogue?",
+      "answer": "Research Peptides UK organises its catalogue into Peptides, Peptide Blends, Research Chemicals, Melanotan Peptides, IGF-1 Proteins, Supplements, and Lab Supplies including bacteriostatic water. Grouping compounds by research class helps laboratories compare single vials against multi-peptide blends before reviewing specifications and pricing in the full peptides UK catalogue.",
+      "linkTo": "/shop",
+      "linkAnchor": "peptides UK"
+    },
+    "/blog": {
+      "question": "What laboratory topics does the Research Peptides UK journal cover?",
+      "answer": "The Research Peptides UK journal publishes non-clinical laboratory reference briefs covering solid-phase synthesis, HPLC and Mass Spectrometry COA interpretation, lyophilized cold storage, reconstitution calculations, and pathway research notes. Content is strictly educational for qualified researchers rather than clinical advice; explore our core peptide research UK hub for pathway summaries.",
+      "linkTo": "/peptide-research",
+      "linkAnchor": "peptide research UK"
+    },
+    "/faq": {
+      "question": "What questions does Research Peptides UK answer most often?",
+      "answer": "This FAQ hub covers research-only buyer eligibility, HPLC and Mass Spectrometry batch verification, lyophilized storage at minus 20°C to minus 80°C, same-day dispatch before 12:00 PM UK time, discreet tracked 1 to 3 business day UK delivery, cryptocurrency and bank transfer payment rules, and our 7-day transit issue review process.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/shipping": {
+      "question": "Where does Research Peptides UK deliver and how long does shipping take?",
+      "answer": "Research Peptides UK ships across England, Scotland, Wales, Northern Ireland, Europe, and international destinations in plain, unmarked, vacuum-sealed tracked packaging. Orders completed before 12:00 PM UK time Monday to Friday dispatch same day, arriving in 1 to 3 business days within the UK or 3 to 14 days internationally. Review our research peptides FAQ for customs notes.",
+      "linkTo": "/faq",
+      "linkAnchor": "research peptides FAQ"
+    },
+    "/contact": {
+      "question": "How can laboratories in Oxford and the UK contact Research Peptides UK?",
+      "answer": "Qualified researchers in Oxford, Oxfordshire, London, and across the UK can contact Research Peptides UK through the liaison form on this page or by emailing info@researchpeptide.uk. Support assists with batch COA requests, institutional bulk inquiries, shipping documentation, and order follow-ups; browse published batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/about-us": {
+      "question": "Who is Research Peptides UK and what laboratory standards does it follow?",
+      "answer": "Research Peptides UK is a dedicated UK research-compound supplier serving qualified non-clinical laboratories with catalogued peptides, HPLC and Mass Spectrometry batch verification references, and tracked discreet UK dispatch. Products are never marketed for human or veterinary use; compare live compound listings and vial specifications inside our peptides UK shop.",
+      "linkTo": "/shop",
+      "linkAnchor": "peptides UK"
+    },
+    "/peptide-guide": {
+      "question": "How should laboratories handle and store lyophilized research peptides?",
+      "answer": "Lyophilized research peptides remain stable at ambient temperatures during short courier transit, while long-term laboratory storage typically uses minus 20°C to minus 80°C conditions protected from light and moisture. Always verify batch purity before preparation and estimate dilution volumes using our peptide calculator UK tool alongside your internal SOP.",
+      "linkTo": "/peptide-calculator",
+      "linkAnchor": "peptide calculator UK"
+    },
+    "/peptide-calculator": {
+      "question": "How does the Research Peptides UK reconstitution calculator work?",
+      "answer": "The Research Peptides UK reconstitution calculator estimates solution concentration and aliquot volume from your lyophilized vial mass in milligrams and diluent volume in millilitres. It is built strictly for non-clinical laboratory planning and should always be checked against batch documentation and handling notes in our peptide guide.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/coas": {
+      "question": "How can UK researchers verify batch purity in the COA library?",
+      "answer": "The Research Peptides UK COA library publishes batch verification references summarizing HPLC chromatographic purity and Mass Spectrometry molecular identity checks prior to research release. Laboratories reviewing documentation before procurement can cross-check batch IDs here, then browse live compound specifications inside our peptides UK catalogue.",
+      "linkTo": "/shop",
+      "linkAnchor": "peptides UK"
+    },
+    "/peptide-information": {
+      "question": "What analytical fundamentals matter when evaluating research peptide purity?",
+      "answer": "Evaluating research peptides starts with solid-phase synthesis accuracy, HPLC chromatographic purity profiles, Mass Spectrometry molecular-weight confirmation, and proper lyophilized storage. Research Peptides UK compiles these chemistry fundamentals for non-clinical laboratory teams alongside batch verification records published in our tested peptides UK COA library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/peptide-research": {
+      "question": "Which research peptide pathways are documented for UK laboratory teams?",
+      "answer": "Research Peptides UK documents non-clinical pathway context across incretin GLP-1, GLP-2, and GLP-3 studies, GHRP secretagogues, KPV tripeptides, IGF axis analogues, and multi-peptide repair blends. Review these briefs to compare compound classes before checking live vial sizes and GBP pricing in our uk research peptides category hub.",
+      "linkTo": "/categories",
+      "linkAnchor": "uk research peptides"
+    },
+    "/refund-returns": {
+      "question": "How do returns and refunds work on Research Peptides UK orders?",
+      "answer": "Because of chain-of-custody and storage controls, Research Peptides UK does not accept change-of-mind returns once compounds are dispatched. If an order arrives damaged, incomplete, or incorrect, contact support via our Oxford peptides contact desk within 7 days of delivery with photos for a replacement, store credit, or refund within 5 to 10 business days.",
+      "linkTo": "/contact",
+      "linkAnchor": "Oxford peptides"
+    },
+    "/product/5-amino-1mq": {
+      "question": "How much does 5-Amino-1MQ cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists 5-Amino-1MQ under peptides at £30.81 to £67.15 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/ace-031": {
+      "question": "What is ACE-031 and where can UK labs order it?",
+      "answer": "ACE-031 is a laboratory peptides compound supplied by Research Peptides UK at £63.99 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/adamax": {
+      "question": "What is Adamax and where can UK labs order it?",
+      "answer": "Adamax is a laboratory peptides compound supplied by Research Peptides UK at £135.88 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/adipotide": {
+      "question": "What specifications and storage practices apply to Adipotide in UK labs?",
+      "answer": "Adipotide is catalogued by Research Peptides UK under peptides at £75.05 to £161.16 GBP across 2 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/ahk-cu": {
+      "question": "What specifications and storage practices apply to AHK-CU in UK labs?",
+      "answer": "AHK-CU is catalogued by Research Peptides UK under peptides at £81.37 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/aicar": {
+      "question": "How much does AICAR cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists AICAR under peptides at £56.09 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/alprostadil": {
+      "question": "How can UK labs order Alprostadil and verify batch documentation?",
+      "answer": "UK laboratories can order Alprostadil directly from Research Peptides UK (£104.28 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/aod9604": {
+      "question": "How can UK labs order AOD9604 and verify batch documentation?",
+      "answer": "UK laboratories can order AOD9604 directly from Research Peptides UK (£41.87 to £165.90 GBP across 3 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/ara-290": {
+      "question": "How much does Ara-290 cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Ara-290 under peptides at £60.04 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/bacteriostatic-water": {
+      "question": "What specifications and storage practices apply to Bacteriostatic Water in UK labs?",
+      "answer": "Bacteriostatic Water is catalogued by Research Peptides UK under lab supplies at £6.32 to £9.48 GBP across 4 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/botulinum-toxin-100iu": {
+      "question": "How much does Botulinum Toxin (100iu) cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Botulinum Toxin (100iu) under peptides at £162.74 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/bpc-157": {
+      "question": "What specifications and storage practices apply to BPC 157 in UK labs?",
+      "answer": "BPC 157 is catalogued by Research Peptides UK under peptides at £20.54 to £105.07 GBP across 4 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/bpc-157-ghk-cu-tb500-blend-70mg": {
+      "question": "How can UK labs order BPC-157 + GHK-CU + TB500 Blend (70mg) and verify batch documentation?",
+      "answer": "UK laboratories can order BPC-157 + GHK-CU + TB500 Blend (70mg) directly from Research Peptides UK (£188.81 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/bpc-157-ghk-cu-tb500-kpv-blend-80mg": {
+      "question": "What is BPC-157 + GHK-CU + TB500 + KPV Blend (80mg) and where can UK labs order it?",
+      "answer": "BPC-157 + GHK-CU + TB500 + KPV Blend (80mg) is a laboratory peptide blends compound supplied by Research Peptides UK at £237.00 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/bpc-tb-blend-powder": {
+      "question": "How much does BPC + TB Blend (Powder) cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists BPC + TB Blend (Powder) under peptide blends at £60.04 to £203.82 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/cagrilintide": {
+      "question": "How can UK labs order Cagrilintide and verify batch documentation?",
+      "answer": "UK laboratories can order Cagrilintide directly from Research Peptides UK (£86.11 to £276.50 GBP across 3 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/cagrilintide-semaglutide-blend": {
+      "question": "How much does Cagrilintide + Semaglutide Blend cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Cagrilintide + Semaglutide Blend under peptide blends at £135.88 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/cerebrolysin": {
+      "question": "What specifications and storage practices apply to Cerebrolysin in UK labs?",
+      "answer": "Cerebrolysin is catalogued by Research Peptides UK under peptides at £33.97 to £38.71 GBP across 2 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/cjc-1295-no-dac-ipamorelin-blend": {
+      "question": "What is CJC-1295 (No DAC) + Ipamorelin Blend and where can UK labs order it?",
+      "answer": "CJC-1295 (No DAC) + Ipamorelin Blend is a laboratory peptide blends compound supplied by Research Peptides UK at £96.38 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/cjc-1295-with-dac": {
+      "question": "What is CJC-1295 (With DAC) and where can UK labs order it?",
+      "answer": "CJC-1295 (With DAC) is a laboratory peptides compound supplied by Research Peptides UK at £96.38 to £182.49 GBP across 2 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/cjc-1295-without-dac": {
+      "question": "How much does CJC-1295 (Without DAC) cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists CJC-1295 (Without DAC) under peptides at £33.18 to £154.05 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/dermorphin": {
+      "question": "How much does Dermorphin cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Dermorphin under peptides at £28.44 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/dsip": {
+      "question": "How much does DSIP cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists DSIP under peptides at £21.33 to £86.11 GBP across 4 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/epithalon": {
+      "question": "How much does Epithalon cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Epithalon under peptides at £40.29 to £181.70 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/epo": {
+      "question": "What is EPO and where can UK labs order it?",
+      "answer": "EPO is a laboratory peptides compound supplied by Research Peptides UK at £96.38 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/follistatin": {
+      "question": "How can UK labs order Follistatin and verify batch documentation?",
+      "answer": "UK laboratories can order Follistatin directly from Research Peptides UK (£340.49 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/foxo4-dri": {
+      "question": "What is FOXO4-DRI and where can UK labs order it?",
+      "answer": "FOXO4-DRI is a laboratory peptides compound supplied by Research Peptides UK at £340.49 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/gdf-8-myostatin": {
+      "question": "What specifications and storage practices apply to GDF-8 (Myostatin) in UK labs?",
+      "answer": "GDF-8 (Myostatin) is catalogued by Research Peptides UK under peptides at £156.42 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/ghk-cu": {
+      "question": "How can UK labs order GHK-CU and verify batch documentation?",
+      "answer": "UK laboratories can order GHK-CU directly from Research Peptides UK (£26.07 to £47.40 GBP across 2 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/ghrp-2-acetate": {
+      "question": "How much does GHRP-2 Acetate cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists GHRP-2 Acetate under peptides at £21.33 to £42.66 GBP across 2 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/ghrp-6-acetate": {
+      "question": "How much does GHRP-6 Acetate cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists GHRP-6 Acetate under peptides at £21.33 to £42.66 GBP across 2 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/glp-1-5mg-vial": {
+      "question": "How much does GLP-1 (5mg/vial) cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists GLP-1 (5mg/vial) under peptides at £86.11 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/glutathione": {
+      "question": "How much does Glutathione cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Glutathione under supplements at £107.44 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/gonadorelin-acetate": {
+      "question": "How much does Gonadorelin Acetate cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Gonadorelin Acetate under peptides at £26.07 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/hcg": {
+      "question": "What is HCG and where can UK labs order it?",
+      "answer": "HCG is a laboratory peptides compound supplied by Research Peptides UK at £75.05 to £150.10 GBP across 2 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/hexarelin-acetate": {
+      "question": "What is Hexarelin Acetate and where can UK labs order it?",
+      "answer": "Hexarelin Acetate is a laboratory peptides compound supplied by Research Peptides UK at £42.66 to £86.11 GBP across 2 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/hgh-191aa-somatropin": {
+      "question": "What is HGH 191AA (Somatropin) and where can UK labs order it?",
+      "answer": "HGH 191AA (Somatropin) is a laboratory peptides compound supplied by Research Peptides UK at £36.34 to £155.63 GBP across 7 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/hgh-fragment-176-191": {
+      "question": "What specifications and storage practices apply to HGH Fragment 176-191 in UK labs?",
+      "answer": "HGH Fragment 176-191 is catalogued by Research Peptides UK under peptides at £41.87 to £156.42 GBP across 3 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/hmg": {
+      "question": "How much does HMG cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists HMG under peptides at £53.72 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/hyaluronic-acid": {
+      "question": "What is Hyaluronic Acid and where can UK labs order it?",
+      "answer": "Hyaluronic Acid is a laboratory supplements compound supplied by Research Peptides UK at £156.42 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/igf-1-lr3": {
+      "question": "What is IGF-1 LR3 and where can UK labs order it?",
+      "answer": "IGF-1 LR3 is a laboratory igf 1 proteins compound supplied by Research Peptides UK at £35.55 to £208.56 GBP across 2 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/igf-des": {
+      "question": "How can UK labs order IGF-DES and verify batch documentation?",
+      "answer": "UK laboratories can order IGF-DES directly from Research Peptides UK (£49.77 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/insulin-3ml": {
+      "question": "How can UK labs order Insulin (3ml) and verify batch documentation?",
+      "answer": "UK laboratories can order Insulin (3ml) directly from Research Peptides UK (£188.81 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/ipamorelin": {
+      "question": "How much does Ipamorelin cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Ipamorelin under peptides at £20.54 to £58.46 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/kisspeptin-10": {
+      "question": "How much does Kisspeptin-10 cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Kisspeptin-10 under peptides at £42.66 to £63.99 GBP across 2 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/kpv": {
+      "question": "How can UK labs order KPV and verify batch documentation?",
+      "answer": "UK laboratories can order KPV directly from Research Peptides UK (£52.14 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/lemon-bottle": {
+      "question": "What is Lemon Bottle and where can UK labs order it?",
+      "answer": "Lemon Bottle is a laboratory lab supplies compound supplied by Research Peptides UK at £86.11 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/ll-37": {
+      "question": "What specifications and storage practices apply to LL-37 in UK labs?",
+      "answer": "LL-37 is catalogued by Research Peptides UK under peptides at £77.42 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/mazdutide": {
+      "question": "How can UK labs order Mazdutide and verify batch documentation?",
+      "answer": "UK laboratories can order Mazdutide directly from Research Peptides UK (£94.01 to £177.75 GBP across 2 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/melatonin": {
+      "question": "What specifications and storage practices apply to Melatonin in UK labs?",
+      "answer": "Melatonin is catalogued by Research Peptides UK under supplements at £52.14 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/mgf": {
+      "question": "What is MGF and where can UK labs order it?",
+      "answer": "MGF is a laboratory peptides compound supplied by Research Peptides UK at £30.02 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/mots-c": {
+      "question": "What specifications and storage practices apply to MOTS-c in UK labs?",
+      "answer": "MOTS-c is catalogued by Research Peptides UK under peptides at £56.09 to £214.09 GBP across 2 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/mt-1": {
+      "question": "How can UK labs order MT-1 and verify batch documentation?",
+      "answer": "UK laboratories can order MT-1 directly from Research Peptides UK (£40.29 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/mt-2-melanotan-2-acetate": {
+      "question": "How can UK labs order MT-2 (Melanotan 2 Acetate) and verify batch documentation?",
+      "answer": "UK laboratories can order MT-2 (Melanotan 2 Acetate) directly from Research Peptides UK (£24.49 to £40.29 GBP across 2 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/n-acetyl-epitalon-amidate": {
+      "question": "How much does N-Acetyl Epitalon Amidate cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists N-Acetyl Epitalon Amidate under peptides at £42.66 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/nad": {
+      "question": "How can UK labs order NAD+ and verify batch documentation?",
+      "answer": "UK laboratories can order NAD+ directly from Research Peptides UK (£37.92 to £113.76 GBP across 3 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/oxytocin-acetate": {
+      "question": "What specifications and storage practices apply to Oxytocin Acetate in UK labs?",
+      "answer": "Oxytocin Acetate is catalogued by Research Peptides UK under peptides at £21.33 to £59.25 GBP across 3 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/p21": {
+      "question": "What specifications and storage practices apply to P21 in UK labs?",
+      "answer": "P21 is catalogued by Research Peptides UK under peptides at £67.15 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/pe-22-28": {
+      "question": "How can UK labs order PE 22-28 and verify batch documentation?",
+      "answer": "UK laboratories can order PE 22-28 directly from Research Peptides UK (£58.46 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/peg-mgf": {
+      "question": "How can UK labs order PEG MGF and verify batch documentation?",
+      "answer": "UK laboratories can order PEG MGF directly from Research Peptides UK (£75.05 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/pinealon": {
+      "question": "What is Pinealon and where can UK labs order it?",
+      "answer": "Pinealon is a laboratory peptides compound supplied by Research Peptides UK at £38.71 to £81.37 GBP across 3 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/pnc-27": {
+      "question": "What specifications and storage practices apply to PNC-27 in UK labs?",
+      "answer": "PNC-27 is catalogued by Research Peptides UK under peptides at £86.11 to £139.83 GBP across 2 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/pt-141": {
+      "question": "What specifications and storage practices apply to PT-141 in UK labs?",
+      "answer": "PT-141 is catalogued by Research Peptides UK under melanotan peptides at £56.09 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/retatrutide": {
+      "question": "How can UK labs order Retatrutide and verify batch documentation?",
+      "answer": "UK laboratories can order Retatrutide directly from Research Peptides UK (£66.36 to £417.91 GBP across 6 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/retatrutide-cagrilintide-blend": {
+      "question": "How can UK labs order Retatrutide + Cagrilintide Blend and verify batch documentation?",
+      "answer": "UK laboratories can order Retatrutide + Cagrilintide Blend directly from Research Peptides UK (£144.57 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/selank": {
+      "question": "How much does Selank cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Selank under peptides at £32.39 to £150.10 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/semaglutide": {
+      "question": "How much does Semaglutide cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Semaglutide under peptides at £28.44 to £106.65 GBP across 6 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/semax": {
+      "question": "What is Semax and where can UK labs order it?",
+      "answer": "Semax is a laboratory peptides compound supplied by Research Peptides UK at £32.39 to £150.10 GBP across 3 specifications. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/sermorelin-acetate": {
+      "question": "How much does Sermorelin Acetate cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Sermorelin Acetate under peptides at £38.71 to £128.77 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/slu-pp-332": {
+      "question": "How much does SLU-PP-332 cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists SLU-PP-332 under peptides at £95.59 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/snap-8": {
+      "question": "What specifications and storage practices apply to SNAP-8 in UK labs?",
+      "answer": "SNAP-8 is catalogued by Research Peptides UK under peptides at £42.66 GBP and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/ss-31": {
+      "question": "What specifications and storage practices apply to SS-31 in UK labs?",
+      "answer": "SS-31 is catalogued by Research Peptides UK under peptides at £75.05 to £332.59 GBP across 2 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/survodutide": {
+      "question": "What is Survodutide and where can UK labs order it?",
+      "answer": "Survodutide is a laboratory peptides compound supplied by Research Peptides UK at £214.09 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/tb500-frag": {
+      "question": "How much does TB500 (Frag) cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists TB500 (Frag) under peptides at £82.95 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/tb500-thymosin-beta-4-acetate": {
+      "question": "How can UK labs order TB500 (Thymosin Beta-4 Acetate) and verify batch documentation?",
+      "answer": "UK laboratories can order TB500 (Thymosin Beta-4 Acetate) directly from Research Peptides UK (£36.34 to £276.50 GBP across 4 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/tesamorelin": {
+      "question": "What specifications and storage practices apply to Tesamorelin in UK labs?",
+      "answer": "Tesamorelin is catalogued by Research Peptides UK under peptides at £45.82 to £344.44 GBP across 4 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/testagen": {
+      "question": "How can UK labs order Testagen and verify batch documentation?",
+      "answer": "UK laboratories can order Testagen directly from Research Peptides UK (£117.71 GBP) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/thymalin": {
+      "question": "How much does Thymalin cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Thymalin under peptides at £60.04 GBP, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/thymosin-alpha-1": {
+      "question": "How much does Thymosin Alpha-1 cost in the UK and how is it shipped?",
+      "answer": "Research Peptides UK lists Thymosin Alpha-1 under peptides at £42.66 to £171.43 GBP across 3 specifications, with 10% off 3–4 units and 15% off 5+ units. Currently in stock for 1–3 day UK dispatch across England, Scotland, Wales, and Northern Ireland for research-only use; see our research peptide shipping UK guide for delivery terms.",
+      "linkTo": "/shipping",
+      "linkAnchor": "research peptide shipping UK"
+    },
+    "/product/tirzepatide": {
+      "question": "What specifications and storage practices apply to Tirzepatide in UK labs?",
+      "answer": "Tirzepatide is catalogued by Research Peptides UK under peptides at £37.92 to £289.14 GBP across 9 specifications and is in stock for 1–3 day UK dispatch. Supplied strictly for non-clinical scientific research, lyophilized vials are typically stored at -20°C to -80°C after arrival; review handling basics in our peptide guide before preparing dilutions.",
+      "linkTo": "/peptide-guide",
+      "linkAnchor": "peptide guide"
+    },
+    "/product/vilon": {
+      "question": "What is VILON and where can UK labs order it?",
+      "answer": "VILON is a laboratory peptides compound supplied by Research Peptides UK at £101.91 GBP. Currently in stock for 1–3 day UK dispatch in plain, unmarked packaging, it is strictly for non-clinical research with 10% to 15% multi-unit savings. Review batch records in our tested peptides UK library.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    },
+    "/product/vip": {
+      "question": "How can UK labs order VIP and verify batch documentation?",
+      "answer": "UK laboratories can order VIP directly from Research Peptides UK (£79.79 to £135.88 GBP across 2 specifications) with same-day dispatch before 12:00 PM UK time Monday to Friday. Supplied strictly for non-clinical research, every order ships discreetly and pairs with our tested peptides UK COA verification hub.",
+      "linkTo": "/coas",
+      "linkAnchor": "tested peptides UK"
+    }
+  }
+}

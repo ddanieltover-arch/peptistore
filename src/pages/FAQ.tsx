@@ -4,7 +4,7 @@ import { HelpCircle, ChevronDown, FlaskConical, Truck, CreditCard, BookOpen } fr
 import { motion, AnimatePresence } from 'motion/react';
 import Seo from '../components/Seo';
 import { buildFaqPageJsonLd } from '../lib/seo';
-import { GeoAnswerCapsule } from '../components/seo/GeoAnswerCapsule';
+import { GeoAnswerCapsule, getQuickAnswerForPath } from '../components/seo/GeoAnswerCapsule';
 import { geoCommonQuestions } from '../lib/geoContent';
 import { HubBuyerQuestionsPanel } from '../components/seo/HubBuyerQuestionsPanel';
 
@@ -28,7 +28,14 @@ export const faqs = [
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<string | null>('0-0');
-  const faqJsonLd = React.useMemo(() => buildFaqPageJsonLd(faqs.flatMap((group) => group.questions)), []);
+  const faqJsonLd = React.useMemo(() => {
+    const qa = getQuickAnswerForPath('/faq');
+    const items = [
+      ...(qa ? [{ q: qa.question, a: qa.answer }] : []),
+      ...faqs.flatMap((group) => group.questions),
+    ].filter((item, idx, all) => all.findIndex((x) => x.q === item.q) === idx);
+    return buildFaqPageJsonLd(items);
+  }, []);
 
   const toggle = (idx: string) => {
     setOpenIndex(openIndex === idx ? null : idx);

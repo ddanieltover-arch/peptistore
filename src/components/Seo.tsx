@@ -14,6 +14,7 @@ import {
   normalizePath,
 } from '../lib/seo';
 import { getQuestionPlanForPath } from './seo/QuestionFaqSection';
+import { getQuickAnswerForPath } from './seo/GeoAnswerCapsule';
 
 type SeoProps = {
   title?: string;
@@ -129,9 +130,14 @@ export default function Seo(props: SeoProps) {
       !robots.includes('noindex') && !hasFaqSchema && path !== '/faq' && !path.startsWith('/product/')
         ? getQuestionPlanForPath(path)
         : null;
+    const quickAnswer = !robots.includes('noindex') && !hasFaqSchema ? getQuickAnswerForPath(path) : null;
+    const mergedFaqItems = [
+      ...(quickAnswer ? [{ q: quickAnswer.question, a: quickAnswer.answer }] : []),
+      ...(autoQuestionSet?.items || []),
+    ].filter((item, idx, all) => all.findIndex((x) => x.q === item.q) === idx);
     const autoFaqJsonLd =
-      autoQuestionSet && autoQuestionSet.items.length > 0
-        ? buildFaqPageJsonLd(autoQuestionSet.items, base, path)
+      mergedFaqItems.length > 0
+        ? buildFaqPageJsonLd(mergedFaqItems, base, path)
         : null;
     applyJsonLd([buildOrganizationJsonLd(base), buildWebsiteJsonLd(base), webPage, breadcrumb, ...pageJson, autoFaqJsonLd]);
   }, [base, canonical, description, image, path, props.jsonLd, props.preloadImage, revised, robots, route.pageType, title, type]);

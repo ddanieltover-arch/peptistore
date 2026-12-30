@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'motion/react';
 import { Calculator } from 'lucide-react';
 import { InteractiveReconstitutionCalculator } from '../components/ui/InteractiveReconstitutionCalculator';
+import { GeoAnswerCapsule } from '../components/seo/GeoAnswerCapsule';
 
 export default function PeptideCalculator() {
   return (
@@ -19,6 +20,7 @@ export default function PeptideCalculator() {
         </motion.div>
 
         <div className="max-w-4xl mx-auto">
+          <GeoAnswerCapsule className="mb-10" />
           <InteractiveReconstitutionCalculator />
         </div>
       </div>

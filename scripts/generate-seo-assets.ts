@@ -458,6 +458,45 @@ function buildQuestionFaqPrerenderHtml(routePath: string): string {
   ].join('');
 }
 
+let cachedQuickAnswers: Record<string, { question: string; answer: string; linkTo: string; linkAnchor: string }> | null = null;
+
+function getRuntimeQuickAnswers() {
+  if (cachedQuickAnswers) return cachedQuickAnswers;
+  if (!existsSync('src/data/quickAnswers.json')) {
+    cachedQuickAnswers = {};
+    return cachedQuickAnswers;
+  }
+  const parsed = JSON.parse(readFileSync('src/data/quickAnswers.json', 'utf8')) as {
+    pages?: typeof cachedQuickAnswers;
+  };
+  cachedQuickAnswers = parsed.pages || {};
+  return cachedQuickAnswers;
+}
+
+function renderQuickAnswerHtml(routePath: string): string {
+  const qa = getRuntimeQuickAnswers()[routePath];
+  if (!qa) return '';
+  const headingId = 'qa-' + (routePath.replace(/[^a-z0-9]+/gi, '-').replace(/^-|-$/g, '') || 'home');
+  let answerHtml = htmlEscape(qa.answer);
+  if (qa.linkTo && qa.linkAnchor) {
+    const escapedAnchor = htmlEscape(qa.linkAnchor);
+    const idx = answerHtml.toLowerCase().indexOf(escapedAnchor.toLowerCase());
+    if (idx !== -1) {
+      const matched = answerHtml.slice(idx, idx + escapedAnchor.length);
+      answerHtml =
+        answerHtml.slice(0, idx) +
+        `<a href='${htmlEscape(qa.linkTo)}'>${matched}</a>` +
+        answerHtml.slice(idx + escapedAnchor.length);
+    }
+  }
+  return [
+    `<section id='answer' data-quick-answer='1' aria-labelledby='${headingId}'>`,
+    `<h2 id='${headingId}'>Quick answer: ${htmlEscape(qa.question)}</h2>`,
+    `<p>${answerHtml}</p>`,
+    `</section>`,
+  ].join('');
+}
+
 function getPrerenderTemplate() {
   if (prerenderTemplate) return prerenderTemplate;
   if (!existsSync('dist/index.html')) return null;
@@ -495,13 +534,12 @@ function prerenderPage(options: {
   });
   const prerenderHideStyle =
     'position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0';
+  const quickAnswerHtml = renderQuickAnswerHtml(options.path);
   const body = [
     '<main id=\'seo-prerender\' style=\'' + prerenderHideStyle + '\'>',
     '<article>',
     '<h1>' + htmlEscape(options.h1) + '</h1>',
-    '<section id=\'answer\' aria-label=\'Quick Answer\'>',
-    '<p><strong>Quick Answer:</strong> ' + htmlEscape(options.answer) + '</p>',
-    '</section>',
+    quickAnswerHtml,
     options.bodyHtml,
     buildAutoLinksPrerenderHtml(options.path),
     '<nav aria-label=\'Related pages\'>',
@@ -670,13 +708,25 @@ function prerenderStaticRoute(
       ...coreFaqItems.map((item) => '<h2>' + htmlEscape(item.q) + '</h2><p>' + htmlEscape(item.a) + '</p>'),
       '</section>',
     ].join('');
-    extraJsonLd.push(buildFaqPageJsonLd(coreFaqItems, siteUrl, '/faq'));
+    const qaFaq = getRuntimeQuickAnswers()['/faq'];
+    const mergedFaq = [
+      ...(qaFaq ? [{ q: qaFaq.question, a: qaFaq.answer }] : []),
+      ...coreFaqItems,
+    ].filter((item, idx, all) => all.findIndex((x) => x.q === item.q) === idx);
+    extraJsonLd.push(buildFaqPageJsonLd(mergedFaq, siteUrl, '/faq'));
   }
 
   const questionSet = getRuntimeQuestionPlan()[route.path];
   const questionHtml = route.path !== '/faq' ? buildQuestionFaqPrerenderHtml(route.path) : '';
-  if (route.path !== '/faq' && questionSet && questionSet.items.length > 0) {
-    extraJsonLd.push(buildFaqPageJsonLd(questionSet.items, siteUrl, route.path));
+  const staticQa = route.path !== '/faq' ? getRuntimeQuickAnswers()[route.path] : undefined;
+  if (route.path !== '/faq') {
+    const mergedItems = [
+      ...(staticQa ? [{ q: staticQa.question, a: staticQa.answer }] : []),
+      ...(questionSet?.items || []),
+    ].filter((item, idx, all) => all.findIndex((x) => x.q === item.q) === idx);
+    if (mergedItems.length > 0) {
+      extraJsonLd.push(buildFaqPageJsonLd(mergedItems, siteUrl, route.path));
+    }
   }
 
   return prerenderPage({
@@ -762,7 +812,12 @@ function prerenderProduct(product: ProductRow) {
   const heroImage = productOgImage(product);
   const plannedQa = getRuntimeQuestionPlan()[path];
   const activeFaqs = plannedQa && plannedQa.items.length > 0 ? plannedQa.items : pageSeo.faqs;
-  const faqJsonLd = activeFaqs.length > 0 ? buildFaqPageJsonLd(activeFaqs, siteUrl, path) : null;
+  const prodQuickAnswer = getRuntimeQuickAnswers()[path];
+  const mergedProdFaqs = [
+    ...(prodQuickAnswer ? [{ q: prodQuickAnswer.question, a: prodQuickAnswer.answer }] : []),
+    ...activeFaqs,
+  ].filter((item, idx, all) => all.findIndex((x) => x.q === item.q) === idx);
+  const faqJsonLd = mergedProdFaqs.length > 0 ? buildFaqPageJsonLd(mergedProdFaqs, siteUrl, path) : null;
   const qaHtml = plannedQa ? buildQuestionFaqPrerenderHtml(path) : '';
   return prerenderPage({
     path,

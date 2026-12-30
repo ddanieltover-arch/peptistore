@@ -20,7 +20,7 @@ import { fetchProductDetail, SHOP_PRODUCT_COLUMNS } from '../lib/shopCatalogQuer
 import { getPrerenderProductHint } from '../lib/prerenderHint';
 import { trackViewItem } from '../lib/analytics';
 import { ScientificTextRenderer } from '../components/ui/ScientificHoverCard';
-import { GeoAnswerCapsule } from '../components/seo/GeoAnswerCapsule';
+import { GeoAnswerCapsule, getQuickAnswerForPath } from '../components/seo/GeoAnswerCapsule';
 import { RelatedResearchLinks } from '../components/seo/RelatedResearchLinks';
 import { getProductWhatsAppUrl } from '../lib/whatsapp';
 import { WhatsAppIcon } from '../components/common/WhatsAppIcon';
@@ -259,7 +259,12 @@ export default function ProductDetails() {
     excerpt(String(product.title || 'Research peptide') + ' research peptide for laboratory research use. ' + String(product.description || ''), 155);
   const plannedQa = getQuestionPlanForPath(productPath(product));
   const activeFaqs = plannedQa && plannedQa.items.length > 0 ? plannedQa.items : pageSeo.faqs;
-  const productFaqJsonLd = buildFaqPageJsonLd(activeFaqs, undefined, productPath(product));
+  const quickAnswer = getQuickAnswerForPath(productPath(product));
+  const schemaFaqs = [
+    ...(quickAnswer ? [{ q: quickAnswer.question, a: quickAnswer.answer }] : []),
+    ...activeFaqs,
+  ].filter((item, idx, all) => all.findIndex((x) => x.q === item.q) === idx);
+  const productFaqJsonLd = buildFaqPageJsonLd(schemaFaqs, undefined, productPath(product));
 
   const parsedMassMatch = product.title?.match(/(\d+)mg/i);
   const initialMass = parsedMassMatch ? Number(parsedMassMatch[1]) : 10;
