@@ -14,7 +14,7 @@ import { productPath } from '../lib/productUrl';
 import Seo from '../components/Seo';
 import { buildFaqPageJsonLd, buildProductJsonLd, excerpt } from '../lib/seo';
 import { resolveProductPageSeo } from '../lib/ukBuyerQuestions';
-import { ProductUkBuyerSection } from '../components/seo/ProductUkBuyerSection';
+import { QuestionFaqSection, getQuestionPlanForPath } from '../components/seo/QuestionFaqSection';
 import { getProductSeoEnhancement } from '../lib/productSeoEnhancements';
 import { fetchProductDetail, SHOP_PRODUCT_COLUMNS } from '../lib/shopCatalogQuery';
 import { getPrerenderProductHint } from '../lib/prerenderHint';
@@ -257,7 +257,9 @@ export default function ProductDetails() {
   const seoDescription =
     pageSeo.seoDescription ||
     excerpt(String(product.title || 'Research peptide') + ' research peptide for laboratory research use. ' + String(product.description || ''), 155);
-  const productFaqJsonLd = buildFaqPageJsonLd(pageSeo.faqs, undefined, productPath(product));
+  const plannedQa = getQuestionPlanForPath(productPath(product));
+  const activeFaqs = plannedQa && plannedQa.items.length > 0 ? plannedQa.items : pageSeo.faqs;
+  const productFaqJsonLd = buildFaqPageJsonLd(activeFaqs, undefined, productPath(product));
 
   const parsedMassMatch = product.title?.match(/(\d+)mg/i);
   const initialMass = parsedMassMatch ? Number(parsedMassMatch[1]) : 10;
@@ -574,7 +576,11 @@ export default function ProductDetails() {
             }
           />
 
-          <ProductUkBuyerSection faqs={pageSeo.faqs} />
+          <QuestionFaqSection
+            heading={plannedQa?.heading || `${product.title}: Frequently Asked Questions`}
+            items={activeFaqs}
+            className="mt-12 rounded-[2rem] border border-gray-100"
+          />
 
           <RelatedResearchLinks className="mt-6 mb-2" />
 

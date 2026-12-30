@@ -429,6 +429,35 @@ function buildAutoLinksPrerenderHtml(routePath: string): string {
   ].join('');
 }
 
+let cachedQuestionPlan: Record<string, { heading: string; items: Array<{ q: string; a: string }> }> | null = null;
+
+function getRuntimeQuestionPlan() {
+  if (cachedQuestionPlan) return cachedQuestionPlan;
+  if (!existsSync('src/data/questionPlan.json')) {
+    cachedQuestionPlan = {};
+    return cachedQuestionPlan;
+  }
+  const parsed = JSON.parse(readFileSync('src/data/questionPlan.json', 'utf8')) as {
+    pages?: typeof cachedQuestionPlan;
+  };
+  cachedQuestionPlan = parsed.pages || {};
+  return cachedQuestionPlan;
+}
+
+function buildQuestionFaqPrerenderHtml(routePath: string): string {
+  const plan = getRuntimeQuestionPlan()[routePath];
+  if (!plan || !plan.items.length) return '';
+  return [
+    `<section data-qa-auto='1' aria-label='${htmlEscape(plan.heading)}'>`,
+    `<h2>${htmlEscape(plan.heading)}</h2>`,
+    ...plan.items.map(
+      (item, idx) =>
+        `<details${idx === 0 ? ' open' : ''}><summary>${htmlEscape(item.q)}</summary><p>${htmlEscape(item.a)}</p></details>`,
+    ),
+    `</section>`,
+  ].join('');
+}
+
 function getPrerenderTemplate() {
   if (prerenderTemplate) return prerenderTemplate;
   if (!existsSync('dist/index.html')) return null;
@@ -644,6 +673,12 @@ function prerenderStaticRoute(
     extraJsonLd.push(buildFaqPageJsonLd(coreFaqItems, siteUrl, '/faq'));
   }
 
+  const questionSet = getRuntimeQuestionPlan()[route.path];
+  const questionHtml = route.path !== '/faq' ? buildQuestionFaqPrerenderHtml(route.path) : '';
+  if (route.path !== '/faq' && questionSet && questionSet.items.length > 0) {
+    extraJsonLd.push(buildFaqPageJsonLd(questionSet.items, siteUrl, route.path));
+  }
+
   return prerenderPage({
     path: route.path,
     title: route.title,
@@ -652,7 +687,7 @@ function prerenderStaticRoute(
     answer: route.answer,
     ogImage: isHome ? heroImage : undefined,
     preloadImage: isHome ? heroImage : undefined,
-    bodyHtml,
+    bodyHtml: bodyHtml + questionHtml,
     jsonLd: [
       buildOrganizationJsonLd(siteUrl),
       buildWebsiteJsonLd(siteUrl),
@@ -725,7 +760,10 @@ function prerenderProduct(product: ProductRow) {
     pageSeo.seoDescription ||
     excerpt(product.description || 'Research-use peptide product listing for laboratory workflows.', 155);
   const heroImage = productOgImage(product);
-  const faqJsonLd = pageSeo.faqs.length > 0 ? buildFaqPageJsonLd(pageSeo.faqs, siteUrl, path) : null;
+  const plannedQa = getRuntimeQuestionPlan()[path];
+  const activeFaqs = plannedQa && plannedQa.items.length > 0 ? plannedQa.items : pageSeo.faqs;
+  const faqJsonLd = activeFaqs.length > 0 ? buildFaqPageJsonLd(activeFaqs, siteUrl, path) : null;
+  const qaHtml = plannedQa ? buildQuestionFaqPrerenderHtml(path) : '';
   return prerenderPage({
     path,
     title,
@@ -737,7 +775,7 @@ function prerenderProduct(product: ProductRow) {
     ogImage: heroImage,
     ogType: 'product',
     preloadImage: heroImage,
-    bodyHtml: productPrerenderBody(product, pageSeo.faqs),
+    bodyHtml: productPrerenderBody(product, plannedQa ? [] : activeFaqs) + qaHtml,
     jsonLd: [
       buildOrganizationJsonLd(siteUrl),
       buildWebPageJsonLd(path, title, description, 'Product Page', siteUrl, product.created_at || today),

@@ -13,6 +13,7 @@ import { postNewsletterSubscribe } from '../lib/transactionalEmailApi';
 import { trackEvent } from '../lib/analytics';
 import { WHATSAPP_URL } from '../lib/seo';
 import { SmartInternalLinks } from './seo/SmartInternalLinks';
+import { QuestionFaqSection } from './seo/QuestionFaqSection';
 
 const LiveTicker = React.lazy(() => import('./ticker/LiveTicker'));
 const SalesNotification = React.lazy(() => import('./SalesNotification'));
@@ -339,6 +340,7 @@ export default function Layout() {
       {/* Main Content - ensure padding on mobile to clear bottom nav */}
       <main id="main-content" className="flex-grow pb-20 md:pb-0 relative" tabIndex={-1}>
         <Outlet />
+        <QuestionFaqSection skipDedicatedPages />
         <SmartInternalLinks />
       </main>
 

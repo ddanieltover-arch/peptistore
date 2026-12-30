@@ -1,0 +1,57 @@
+{
+  "updatedAt": "2026-12-30T19:35:00.000Z",
+  "brand": {
+    "name": "Research Peptides UK",
+    "url": "https://www.researchpeptide.uk",
+    "about": "Research Peptides UK supplies research-grade peptide compounds, COA documentation references, and laboratory-handling resources for qualified UK and international research buyers.",
+    "compliance": "All products are supplied strictly for laboratory research and scientific use only. They are not intended for human or veterinary consumption, diagnosis, or treatment.",
+    "contact": {
+      "email": "info@researchpeptide.uk",
+      "contactPage": "/contact"
+    }
+  },
+  "shipping": {
+    "areas": ["England", "Scotland", "Wales", "Northern Ireland", "Europe", "International"],
+    "ukDeliveryTime": "1–3 business days via tracked UK courier",
+    "internationalDeliveryTime": "3–14 days depending on regional customs clearance",
+    "cutoff": "12:00 PM UK time (Monday–Friday) for same-day dispatch",
+    "packaging": "Plain, unmarked, vacuum-sealed discreet packaging",
+    "freeThresholdUkEurope": "£500",
+    "freeThresholdInternational": "£1,000",
+    "customsNote": "International buyers are responsible for verifying that imported research compounds comply with local laws and institutional rules."
+  },
+  "payments": {
+    "methods": ["Cryptocurrency (with 5% crypto discount)", "Bank transfer (available on orders at or above £300)"],
+    "cryptoOnlyThreshold": "Orders under £300 are cryptocurrency-only; orders of £300 or more support cryptocurrency or bank transfer.",
+    "cryptoDiscount": "5% discount applied automatically when paying by cryptocurrency.",
+    "instructions": "Payment instructions are sent by email after order confirmation."
+  },
+  "returns": {
+    "policySummary": "Because of chain-of-custody and controlled storage requirements, change-of-mind returns are not accepted after dispatch.",
+    "eligibleWindow": "7 days from delivery for damaged, incomplete, or incorrect items (with order ID, shipping label photo, and clear product images).",
+    "resolutionTime": "Approved claims are resolved via replacement, store credit, or refund within 5–10 business days."
+  },
+  "bulk": {
+    "tiers": [
+      { "quantity": "1–2 units", "discount": "Standard catalogue price" },
+      { "quantity": "3–4 units", "discount": "10% bulk discount applied automatically in cart" },
+      { "quantity": "5+ units", "discount": "15% bulk discount applied automatically in cart" }
+    ],
+    "institutionalSupport": "Institutional or larger volume inquiries can be arranged via info@researchpeptide.uk or /contact."
+  },
+  "quality": {
+    "testing": "Batches are reviewed against HPLC purity and Mass Spectrometry identity checks prior to research release.",
+    "coaLibrary": "Batch COA references and verification notes are published in the COA library at /coas.",
+    "storage": "Lyophilized peptides remain stable at ambient temperatures during short transit, while long-term laboratory storage typically uses -20°C to -80°C conditions protected from light and moisture.",
+    "reconstitution": "Laboratory dilution and concentration estimates can be planned with the Peptide Calculator at /peptide-calculator and verified against your internal SOP."
+  },
+  "tools": {
+    "calculator": "/peptide-calculator",
+    "guide": "/peptide-guide",
+    "information": "/peptide-information",
+    "research": "/peptide-research",
+    "coas": "/coas",
+    "shop": "/shop",
+    "categories": "/categories"
+  }
+}

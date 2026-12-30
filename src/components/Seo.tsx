@@ -6,12 +6,14 @@ import {
   assetUrl,
   absoluteUrl,
   buildBreadcrumbJsonLd,
+  buildFaqPageJsonLd,
   buildOrganizationJsonLd,
   buildWebPageJsonLd,
   buildWebsiteJsonLd,
   getSeoForPath,
   normalizePath,
 } from '../lib/seo';
+import { getQuestionPlanForPath } from './seo/QuestionFaqSection';
 
 type SeoProps = {
   title?: string;
@@ -120,7 +122,18 @@ export default function Seo(props: SeoProps) {
       ? null
       : buildWebPageJsonLd(path, title, description, route.pageType, base, revised);
     const pageJson = Array.isArray(props.jsonLd) ? props.jsonLd : props.jsonLd ? [props.jsonLd] : [];
-    applyJsonLd([buildOrganizationJsonLd(base), buildWebsiteJsonLd(base), webPage, breadcrumb, ...pageJson]);
+    const hasFaqSchema = pageJson.some(
+      (entry) => Boolean(entry) && typeof entry === 'object' && (entry as Record<string, unknown>)['@type'] === 'FAQPage',
+    );
+    const autoQuestionSet =
+      !robots.includes('noindex') && !hasFaqSchema && path !== '/faq' && !path.startsWith('/product/')
+        ? getQuestionPlanForPath(path)
+        : null;
+    const autoFaqJsonLd =
+      autoQuestionSet && autoQuestionSet.items.length > 0
+        ? buildFaqPageJsonLd(autoQuestionSet.items, base, path)
+        : null;
+    applyJsonLd([buildOrganizationJsonLd(base), buildWebsiteJsonLd(base), webPage, breadcrumb, ...pageJson, autoFaqJsonLd]);
   }, [base, canonical, description, image, path, props.jsonLd, props.preloadImage, revised, robots, route.pageType, title, type]);
 
   return null;
