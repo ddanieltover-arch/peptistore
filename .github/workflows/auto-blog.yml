@@ -1,0 +1,74 @@
+name: Auto Blog Engine (3x Weekly)
+
+on:
+  schedule:
+    # Weekly topic planner: Sunday 20:00 UTC
+    - cron: '0 20 * * 0'
+    # Publish slots: Monday, Wednesday, Friday at 09:00 UTC (Europe/London)
+    - cron: '0 9 * * 1,3,5'
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'Run mode (plan, dry-run, or publish)'
+        required: true
+        default: 'dry-run'
+        type: choice
+        options:
+          - plan
+          - dry-run
+          - publish
+
+permissions:
+  contents: write
+
+jobs:
+  auto-blog:
+    runs-on: ubuntu-latest
+    if: vars.BLOG_AUTOMATION_ENABLED != 'false'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh 12-week topic plan & content calendar
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          VITE_SUPABASE_URL: ${{ secrets.VITE_SUPABASE_URL }}
+          VITE_SUPABASE_ANON_KEY: ${{ secrets.VITE_SUPABASE_ANON_KEY }}
+        run: npm run blog:plan
+
+      - name: Generate and publish scheduled post (Mon/Wed/Fri or manual)
+        if: github.event_name == 'workflow_dispatch' && inputs.mode != 'plan' || (github.event_name == 'schedule' && github.event.schedule == '0 9 * * 1,3,5')
+        env:
+          BLOG_AUTOMATION_ENABLED: ${{ vars.BLOG_AUTOMATION_ENABLED || 'true' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BLOG_LLM_MODEL: ${{ vars.BLOG_LLM_MODEL || 'gemini-2.5-flash' }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          if [ "${{ inputs.mode }}" = "dry-run" ]; then
+            npm run blog:generate -- --dry-run --count=1
+          else
+            npm run blog:publish
+          fi
+
+      - name: Commit updated calendar, manifests, and images
+        if: inputs.mode != 'dry-run'
+        run: |
+          git config user.name "auto-blog-bot"
+          git config user.email "bot@researchpeptide.uk"
+          git add seo/topic-queue.json seo/content-calendar.json seo/image-manifest.json seo/keyword-changes.log CONTENT_CALENDAR.md src/data/blogCalendar.json public/blog/ || true
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(blog): update automated content calendar and published assets"
+            git push
+          fi

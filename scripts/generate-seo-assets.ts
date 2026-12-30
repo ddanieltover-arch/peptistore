@@ -889,6 +889,45 @@ function validateSchemasLocally(schemas: unknown[]) {
   return { passed: errors.length === 0, errors };
 }
 
+function rssXml(posts: BlogRow[]) {
+  const buildDate = new Date().toUTCString();
+  const items = posts
+    .slice()
+    .sort((a, b) => new Date(b.created_at || 0).getTime() - new Date(a.created_at || 0).getTime())
+    .slice(0, 50)
+    .map((post) => {
+      const link = absoluteUrl(blogPath(post), siteUrl);
+      const pubDate = new Date(post.created_at || Date.now()).toUTCString();
+      const summary = stripMarkdown(post.content || '').slice(0, 280);
+      return [
+        '    <item>',
+        `      <title>${xmlEscape(post.title)}</title>`,
+        `      <link>${xmlEscape(link)}</link>`,
+        `      <guid isPermaLink="true">${xmlEscape(link)}</guid>`,
+        `      <pubDate>${xmlEscape(pubDate)}</pubDate>`,
+        `      <description>${xmlEscape(summary)}</description>`,
+        '    </item>',
+      ].join('\n');
+    })
+    .join('\n');
+
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    '  <channel>',
+    `    <title>${xmlEscape(BRAND_NAME + ' Blog')}</title>`,
+    `    <link>${xmlEscape(siteUrl + '/blog')}</link>`,
+    `    <atom:link href="${xmlEscape(siteUrl + '/rss.xml')}" rel="self" type="application/rss+xml" />`,
+    `    <description>${xmlEscape('Research-only laboratory peptide guides, COA verification notes, and UK storage explainers from ' + BRAND_NAME + '.')}</description>`,
+    '    <language>en-gb</language>',
+    `    <lastBuildDate>${xmlEscape(buildDate)}</lastBuildDate>`,
+    items,
+    '  </channel>',
+    '</rss>',
+    '',
+  ].join('\n');
+}
+
 async function main() {
   const fetchedProducts = await supabaseRows<ProductRow>('products', 'id,slug,title,description,price,images,categories,inventory,variants,specifications,created_at');
   const fetchedCategories = await supabaseRows<CategoryRow>('categories', 'id,name,slug,description', 'name.asc');
@@ -916,6 +955,11 @@ async function main() {
   write('public/robots.txt', robotsTxt());
   write('public/sitemap.xml', sitemapXml(products, posts));
   write('public/llms.txt', llmsTxt(products, posts));
+  const rssContent = rssXml(posts);
+  write('public/rss.xml', rssContent);
+  if (writeDist && existsSync('dist')) {
+    write('dist/rss.xml', rssContent);
+  }
   ensureDir('seo/content_briefs');
   write('seo/audit_report.json', JSON.stringify({ generatedAt: new Date().toISOString(), target: siteUrl, stack: 'Vite React SPA with build-time SEO prerender', crawlInventoryCount: routes(products, posts).length, highPriorityFindings: ['Monitor Core Web Vitals on production URLs after prerender deploy.', 'Validate prerender HTML in GSC URL Inspection for product and blog samples.', 'Ahrefs/SEMrush keyword volumes and GBP remain optional follow-ups.'], publicRoutes: staticSeoRoutes.map((r) => ({ path: r.path, title: r.title, indexable: r.index, primaryKeyword: r.primaryKeyword })), dynamicRoutes: { products: products.length, blogPosts: posts.length } }, null, 2));
   write('seo/crawl_inventory.csv', crawlInventory(products, posts));

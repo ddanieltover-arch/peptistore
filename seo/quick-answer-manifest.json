@@ -1,7 +1,7 @@
 {
   "siteUrl": "https://www.researchpeptide.uk",
   "contentHash": "eeafe99e39ca1e56fdfed7aee6d46c24d19392dce6e469d120394f846a265062",
-  "generatedAt": "2026-12-30T18:42:48.094Z",
+  "generatedAt": "2026-12-30T18:48:44.450Z",
   "summary": {
     "totalUrls": 106,
     "done": 96,
@@ -22,7 +22,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "facts.json (brand + shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/shop",
@@ -37,7 +37,7 @@
       "linkAnchor": "buy peptides UK",
       "source": "facts.json (bulk + shipping) + shop catalog",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/categories",
@@ -52,7 +52,7 @@
       "linkAnchor": "peptides UK",
       "source": "facts.json + live categories table",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/blog",
@@ -67,7 +67,7 @@
       "linkAnchor": "peptide research UK",
       "source": "facts.json (tools + quality) + blog hub",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/faq",
@@ -82,7 +82,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "facts.json (all verified policy sections)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/shipping",
@@ -97,7 +97,7 @@
       "linkAnchor": "research peptides FAQ",
       "source": "facts.json (shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/contact",
@@ -112,7 +112,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "facts.json (brand.contact + bulk)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/about-us",
@@ -127,7 +127,7 @@
       "linkAnchor": "peptides UK",
       "source": "facts.json (brand + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/peptide-guide",
@@ -142,7 +142,7 @@
       "linkAnchor": "peptide calculator UK",
       "source": "facts.json (quality.storage + tools)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/peptide-calculator",
@@ -157,7 +157,7 @@
       "linkAnchor": "peptide guide",
       "source": "facts.json (quality.reconstitution + tools)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/coas",
@@ -172,7 +172,7 @@
       "linkAnchor": "peptides UK",
       "source": "facts.json (quality.testing + quality.coaLibrary)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/peptide-information",
@@ -187,7 +187,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "facts.json (quality) + peptide-information",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/peptide-research",
@@ -202,7 +202,7 @@
       "linkAnchor": "uk research peptides",
       "source": "facts.json (tools.research) + peptide-research",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/terms",
@@ -217,7 +217,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/privacy",
@@ -232,7 +232,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/refund-returns",
@@ -247,7 +247,7 @@
       "linkAnchor": "Oxford peptides",
       "source": "facts.json (returns + brand.contact)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/5-amino-1mq",
@@ -262,7 +262,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ace-031",
@@ -277,7 +277,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/adamax",
@@ -292,7 +292,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/adipotide",
@@ -307,7 +307,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ahk-cu",
@@ -322,7 +322,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/aicar",
@@ -337,7 +337,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/alprostadil",
@@ -352,7 +352,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/aod9604",
@@ -367,7 +367,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ara-290",
@@ -382,7 +382,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/bacteriostatic-water",
@@ -397,7 +397,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/botulinum-toxin-100iu",
@@ -412,7 +412,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/bpc-157",
@@ -427,7 +427,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/bpc-157-ghk-cu-tb500-blend-70mg",
@@ -442,7 +442,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/bpc-157-ghk-cu-tb500-kpv-blend-80mg",
@@ -457,7 +457,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/bpc-tb-blend-powder",
@@ -472,7 +472,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/cagrilintide",
@@ -487,7 +487,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/cagrilintide-semaglutide-blend",
@@ -502,7 +502,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/cerebrolysin",
@@ -517,7 +517,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/cjc-1295-no-dac-ipamorelin-blend",
@@ -532,7 +532,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/cjc-1295-with-dac",
@@ -547,7 +547,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/cjc-1295-without-dac",
@@ -562,7 +562,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/dermorphin",
@@ -577,7 +577,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/dsip",
@@ -592,7 +592,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/epithalon",
@@ -607,7 +607,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/epo",
@@ -622,7 +622,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/follistatin",
@@ -637,7 +637,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/foxo4-dri",
@@ -652,7 +652,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/gdf-8-myostatin",
@@ -667,7 +667,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ghk-cu",
@@ -682,7 +682,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ghrp-2-acetate",
@@ -697,7 +697,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ghrp-6-acetate",
@@ -712,7 +712,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/glp-1-5mg-vial",
@@ -727,7 +727,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/glutathione",
@@ -742,7 +742,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/gonadorelin-acetate",
@@ -757,7 +757,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/hcg",
@@ -772,7 +772,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/hexarelin-acetate",
@@ -787,7 +787,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/hgh-191aa-somatropin",
@@ -802,7 +802,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/hgh-fragment-176-191",
@@ -817,7 +817,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/hmg",
@@ -832,7 +832,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/hyaluronic-acid",
@@ -847,7 +847,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/igf-1-lr3",
@@ -862,7 +862,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/igf-des",
@@ -877,7 +877,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/insulin-3ml",
@@ -892,7 +892,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ipamorelin",
@@ -907,7 +907,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/kisspeptin-10",
@@ -922,7 +922,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/kpv",
@@ -937,7 +937,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/lemon-bottle",
@@ -952,7 +952,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ll-37",
@@ -967,7 +967,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/mazdutide",
@@ -982,7 +982,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/melatonin",
@@ -997,7 +997,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/mgf",
@@ -1012,7 +1012,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/mots-c",
@@ -1027,7 +1027,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/mt-1",
@@ -1042,7 +1042,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/mt-2-melanotan-2-acetate",
@@ -1057,7 +1057,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/n-acetyl-epitalon-amidate",
@@ -1072,7 +1072,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/nad",
@@ -1087,7 +1087,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/oxytocin-acetate",
@@ -1102,7 +1102,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/p21",
@@ -1117,7 +1117,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/pe-22-28",
@@ -1132,7 +1132,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/peg-mgf",
@@ -1147,7 +1147,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/pinealon",
@@ -1162,7 +1162,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/pnc-27",
@@ -1177,7 +1177,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/pt-141",
@@ -1192,7 +1192,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/retatrutide",
@@ -1207,7 +1207,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/retatrutide-cagrilintide-blend",
@@ -1222,7 +1222,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/selank",
@@ -1237,7 +1237,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/semaglutide",
@@ -1252,7 +1252,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/semax",
@@ -1267,7 +1267,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/sermorelin-acetate",
@@ -1282,7 +1282,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/slu-pp-332",
@@ -1297,7 +1297,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/snap-8",
@@ -1312,7 +1312,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/ss-31",
@@ -1327,7 +1327,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/survodutide",
@@ -1342,7 +1342,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/tb500-frag",
@@ -1357,7 +1357,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/tb500-thymosin-beta-4-acetate",
@@ -1372,7 +1372,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/tesamorelin",
@@ -1387,7 +1387,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/testagen",
@@ -1402,7 +1402,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/thymalin",
@@ -1417,7 +1417,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/thymosin-alpha-1",
@@ -1432,7 +1432,7 @@
       "linkAnchor": "research peptide shipping UK",
       "source": "product row + facts.json (bulk + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/tirzepatide",
@@ -1447,7 +1447,7 @@
       "linkAnchor": "peptide guide",
       "source": "product row + facts.json (quality.storage + shipping)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/vilon",
@@ -1462,7 +1462,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + bulk + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/product/vip",
@@ -1477,7 +1477,7 @@
       "linkAnchor": "tested peptides UK",
       "source": "product row + facts.json (shipping + quality)",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/cart",
@@ -1492,7 +1492,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/checkout",
@@ -1507,7 +1507,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/admin",
@@ -1522,7 +1522,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/login",
@@ -1537,7 +1537,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/profile",
@@ -1552,7 +1552,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/orders",
@@ -1567,7 +1567,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/wishlist",
@@ -1582,7 +1582,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     },
     {
       "url": "https://www.researchpeptide.uk/search",
@@ -1597,7 +1597,7 @@
       "linkAnchor": "",
       "source": "",
       "schemaOk": true,
-      "lastGenerated": "2026-12-30T18:42:48.094Z"
+      "lastGenerated": "2026-12-30T18:48:44.450Z"
     }
   ]
 }

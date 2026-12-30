@@ -3,7 +3,8 @@ import { useNavigate, Link } from 'react-router-dom';
 import { supabase } from '../supabase';
 import { useAuthStore, isConfiguredAdminEmail } from '../store/useAuthStore';
 import { formatCurrency } from '../lib/utils';
-import { Plus, Trash2, LayoutDashboard, ShoppingBag, Package, Settings, TrendingUp, AlertTriangle, CheckCircle2, Clock, Pencil, X, RefreshCw, Search } from 'lucide-react';
+import { Plus, Trash2, LayoutDashboard, ShoppingBag, Package, Settings, TrendingUp, AlertTriangle, CheckCircle2, Clock, Pencil, X, RefreshCw, Search, Calendar } from 'lucide-react';
+import AutoBlogDashboardTab from '../components/admin/AutoBlogDashboardTab';
 import { motion, AnimatePresence } from 'motion/react';
 import { DashboardSkeleton, StatSkeleton } from '../components/DashboardSkeleton';
 import {
@@ -68,7 +69,7 @@ export default function AdminDashboard() {
   const [orderSearch, setOrderSearch] = useState('');
   const [orderStatusFilter, setOrderStatusFilter] = useState<string>('all');
   const [loading, setLoading] = useState(true);
-  const [activeTab, setActiveTab] = useState<'overview' | 'products' | 'orders' | 'system'>('overview');
+  const [activeTab, setActiveTab] = useState<'overview' | 'products' | 'orders' | 'blog' | 'system'>('overview');
   const addToast = useToastStore(state => state.addToast);
 
   const [title, setTitle] = useState('');
@@ -646,6 +647,7 @@ export default function AdminDashboard() {
              { id: 'overview', icon: LayoutDashboard, label: 'Overview' },
              { id: 'products', icon: ShoppingBag, label: 'Products' },
              { id: 'orders', icon: Package, label: 'Orders' },
+             { id: 'blog', icon: Calendar, label: 'Auto Blog' },
              { id: 'system', icon: Settings, label: 'System' }
            ].map((tab) => (
              <button
@@ -1088,6 +1090,8 @@ export default function AdminDashboard() {
                </div>
             </motion.div>
           )}
+
+          {activeTab === 'blog' && <AutoBlogDashboardTab />}
 
           {activeTab === 'system' && (
              <motion.div 

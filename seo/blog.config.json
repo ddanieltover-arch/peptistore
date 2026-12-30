@@ -1,0 +1,37 @@
+{
+  "enabled": true,
+  "requireApproval": false,
+  "postsPerWeek": 3,
+  "publishDays": ["Monday", "Wednesday", "Friday"],
+  "publishTime": "09:00",
+  "timezone": "Europe/London",
+  "generateLeadDays": 2,
+  "language": "en-GB",
+  "minWords": 1200,
+  "maxWords": 2000,
+  "maxPostsPerRun": 1,
+  "refreshAfterDays": 270,
+  "aiDisclosure": "Drafted with AI research assistance and verified against Research Peptides UK laboratory documentation.",
+  "author": {
+    "name": "Research Peptides UK Editorial Desk",
+    "role": "Technical Documentation & Quality Team",
+    "url": "/about-us"
+  },
+  "providers": {
+    "llm": "gemini",
+    "llmModelEnv": "BLOG_LLM_MODEL",
+    "defaultLlmModel": "gemini-2.5-flash",
+    "image": "gemini-imagen",
+    "imageFallback": "branded-sharp-webp",
+    "search": "optional"
+  },
+  "weeklyMix": ["commercial", "informational", "comparison"],
+  "caps": {
+    "maxWeeklyTokens": 120000,
+    "maxWeeklyImages": 9,
+    "maxWeeklyApiCalls": 30,
+    "maxRegenerationsPerTopic": 2,
+    "featuredImageMaxKb": 250,
+    "inPostImageMaxKb": 150
+  }
+}
